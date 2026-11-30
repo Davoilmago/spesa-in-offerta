@@ -110,20 +110,6 @@
     "indirizzo": "https://deco.volantinopiu.com/ws/pv003499.php"
   },
   {
-    "file": "lazio/anzio/ins.pdf",
-    "regione": "Lazio",
-    "citta": "Anzio",
-    "cap": "00042",
-    "catena": "ins",
-    "negozio": "iN's Mercato Via di Villa Claudia 7",
-    "sha256": "c9116397a9ce865b2c2469e0b16a23cda9b0404c94733783b03a5bd7e43968ca",
-    "byte": 13918343,
-    "scaricato_il": "2026-11-27T13:22:34",
-    "titolo": "Volantino 24",
-    "valido_dal": "2026-11-20",
-    "valido_al": "2026-11-21"
-  },
-  {
     "file": "lazio/anzio/md.pdf",
     "regione": "Lazio",
     "citta": "Anzio",
@@ -135,19 +121,6 @@
     "scaricato_il": "2026-11-27T13:22:15",
     "titolo": "Volantino MD",
     "indirizzo": "https://www.1leadermarketing.it/volantino/volantino.pdf"
-  },
-  {
-    "file": "lazio/anzio/tigre.pdf",
-    "regione": "Lazio",
-    "citta": "Anzio",
-    "cap": "00042",
-    "catena": "tigre",
-    "negozio": "Tigre Amico Via Matteotti 18",
-    "sha256": "6071a617e9efc298ca78789469955c30bf11e7e77eec41ad0dfb9b4dc9f917e8",
-    "byte": 2924764,
-    "scaricato_il": "2026-11-27T13:23:29",
-    "titolo": "Volantino Tigre Amico A25_2026",
-    "indirizzo": "https://www.calameo.com/read/0019400027706faf26616"
   },
   {
     "file": "lazio/anzio/todis.pdf",
@@ -274,30 +247,6 @@
     "valido_al": "2026-12-15"
   },
   {
-    "file": "lazio/latina/conad.pdf",
-    "regione": "Lazio",
-    "citta": "Latina",
-    "cap": "04100",
-    "catena": "conad",
-    "negozio": "Conad City Via F.lli Bandiera 15",
-    "sha256": "015b42fe6469b52e151d5d46c65a03e9d7715996078921383d687ba37adeee04",
-    "byte": 2484005,
-    "scaricato_il": "2026-11-28T12:37:13",
-    "indirizzo": "https://www.conad.it/volantini/Integrativa24-Lazio?anacanId=001223"
-  },
-  {
-    "file": "lazio/latina/conad_2.pdf",
-    "regione": "Lazio",
-    "citta": "Latina",
-    "cap": "04100",
-    "catena": "conad",
-    "negozio": "Conad City Via F.lli Bandiera 15",
-    "sha256": "ceca64e1a351224e29fc5f02161feca02b087a275c0a8c5db4d86a21e46a51a6",
-    "byte": 2363320,
-    "scaricato_il": "2026-11-28T12:37:13",
-    "indirizzo": "https://www.conad.it/volantini/Offerte24-City-Lazio?anacanId=001223"
-  },
-  {
     "file": "lazio/latina/conad_3.pdf",
     "regione": "Lazio",
     "citta": "Latina",
@@ -322,18 +271,6 @@
     "indirizzo": "https://www.conad.it/volantini/Catalogo-Gourmet-Natale-Lazio?anacanId=008038"
   },
   {
-    "file": "lazio/latina/conad_5.pdf",
-    "regione": "Lazio",
-    "citta": "Latina",
-    "cap": "04100",
-    "catena": "conad",
-    "negozio": "Conad Superstore Via Ezio 47",
-    "sha256": "b0c9ba414713b2b5a4d178e2fdcb1eef5fd32ef8bcbdd12be7e4a8e44c9a7528",
-    "byte": 9858089,
-    "scaricato_il": "2026-11-28T12:37:50",
-    "indirizzo": "https://www.conad.it/volantini/Offerte24-Superstore-Lazio?anacanId=008038"
-  },
-  {
     "file": "lazio/latina/conad_6.pdf",
     "regione": "Lazio",
     "citta": "Latina",
@@ -346,18 +283,6 @@
     "indirizzo": "https://www.conad.it/volantini/Catalogo-Giocattolo-2026?anacanId=008038"
   },
   {
-    "file": "lazio/latina/conad_7.pdf",
-    "regione": "Lazio",
-    "citta": "Latina",
-    "cap": "04100",
-    "catena": "conad",
-    "negozio": "Conad Via Don Carlo Torello 51",
-    "sha256": "9c51638c96c8f8d13f8cb05f57bca04868f4c6942076eb171de3a8f7bb03f150",
-    "byte": 5316636,
-    "scaricato_il": "2026-11-28T12:38:27",
-    "indirizzo": "https://www.conad.it/volantini/Offerte24-Conad-Lazio?anacanId=006232"
-  },
-  {
     "file": "lazio/latina/conad_8.pdf",
     "regione": "Lazio",
     "citta": "Latina",
@@ -368,21 +293,6 @@
     "byte": 544203,
     "scaricato_il": "2026-11-28T12:38:27",
     "indirizzo": "https://www.conad.it/volantini/Lazio-conad-piuofferte?anacanId=006232"
-  },
-  {
-    "file": "lazio/latina/dpiu.pdf",
-    "regione": "Lazio",
-    "citta": "Latina",
-    "cap": "04100",
-    "catena": "dpiu",
-    "negozio": "Dpiù Borgo Sabotino, Via G. Bortolotti 3",
-    "sha256": "8554257722af6c507a3937b51b396de28f447b246cd1f354c18c9533d04742f1",
-    "byte": 3429222,
-    "scaricato_il": "2026-11-27T13:38:08",
-    "titolo": "Volantino Dpiù",
-    "indirizzo": "https://www.d-piu.com/flyer/flyer-1.pdf",
-    "valido_dal": "2026-11-16",
-    "valido_al": "2026-11-29"
   },
   {
     "file": "lazio/latina/elite_2.pdf",
@@ -536,30 +446,6 @@
     "indirizzo": "https://www.conad.it/volantini/Catalogo-Gourmet-Natale-Lazio?anacanId=010443"
   },
   {
-    "file": "lazio/nettuno/conad_2.pdf",
-    "regione": "Lazio",
-    "citta": "Nettuno",
-    "cap": "00048",
-    "catena": "conad",
-    "negozio": "Conad Via Carlo Cattaneo 22",
-    "sha256": "015b42fe6469b52e151d5d46c65a03e9d7715996078921383d687ba37adeee04",
-    "byte": 2484005,
-    "scaricato_il": "2026-11-28T12:45:50",
-    "indirizzo": "https://www.conad.it/volantini/Integrativa24-Lazio?anacanId=010443"
-  },
-  {
-    "file": "lazio/nettuno/conad_3.pdf",
-    "regione": "Lazio",
-    "citta": "Nettuno",
-    "cap": "00048",
-    "catena": "conad",
-    "negozio": "Conad Via Carlo Cattaneo 22",
-    "sha256": "9c51638c96c8f8d13f8cb05f57bca04868f4c6942076eb171de3a8f7bb03f150",
-    "byte": 5316636,
-    "scaricato_il": "2026-11-28T12:45:50",
-    "indirizzo": "https://www.conad.it/volantini/Offerte24-Conad-Lazio?anacanId=010443"
-  },
-  {
     "file": "lazio/nettuno/conad_4.pdf",
     "regione": "Lazio",
     "citta": "Nettuno",
@@ -609,20 +495,6 @@
     "indirizzo": "https://superelite.it/promozioni/spesa-difesa-selex-prezzi-bloccati-gennaio",
     "valido_dal": "2026-09-01",
     "valido_al": "2026-12-31"
-  },
-  {
-    "file": "lazio/nettuno/ins.pdf",
-    "regione": "Lazio",
-    "citta": "Nettuno",
-    "cap": "00048",
-    "catena": "ins",
-    "negozio": "iN's Mercato Via Ugo La Malfa 9",
-    "sha256": "c9116397a9ce865b2c2469e0b16a23cda9b0404c94733783b03a5bd7e43968ca",
-    "byte": 13918343,
-    "scaricato_il": "2026-11-27T13:44:13",
-    "titolo": "Volantino 24",
-    "valido_dal": "2026-11-20",
-    "valido_al": "2026-11-21"
   },
   {
     "file": "lazio/nettuno/lidl.pdf",
