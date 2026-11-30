@@ -92,7 +92,7 @@
     "negozio": "Crai Via delle Cinque Miglia 58/60",
     "sha256": "ff2cc654a8d121a074dfafce62c81be4a788a14c4c22ecdf1133713144140b75",
     "byte": 2725241,
-    "scaricato_il": "2026-11-27T13:23:47",
+    "scaricato_il": "2026-11-30T14:47:19",
     "titolo": "Volantino Crai",
     "indirizzo": "https://strapi.crai.it/uploads/LR_AP_26_EXTRA_BASE_TIRRENO_d0fb746725.pdf"
   },
@@ -103,11 +103,36 @@
     "cap": "00042",
     "catena": "deco",
     "negozio": "Decò Via di Valle Schioia 67",
-    "sha256": "3de1a7ab4d38b695ed23d24a9c0cccbb129ceb321037536e288bfa5f414b8b4c",
+    "sha256": "9733ba362823a6fc6bcd54d21e38122884aafb11d05295caeb5725039b90a06c",
     "byte": 14381894,
-    "scaricato_il": "2026-11-27T13:23:05",
+    "scaricato_il": "2026-11-30T14:46:54",
     "titolo": "Volantino Decò",
     "indirizzo": "https://deco.volantinopiu.com/ws/pv003499.php"
+  },
+  {
+    "file": "lazio/anzio/eurospin.pdf",
+    "regione": "Lazio",
+    "citta": "Anzio",
+    "cap": "00042",
+    "catena": "eurospin",
+    "negozio": "Via Nerone 15",
+    "sha256": "74600475170c1c2f08c0d87c5ceaaa8b25f818e648709c8d3bed5d46012dd1f6",
+    "byte": 16062057,
+    "scaricato_il": "2026-11-30T14:45:32"
+  },
+  {
+    "file": "lazio/anzio/ins.pdf",
+    "regione": "Lazio",
+    "citta": "Anzio",
+    "cap": "00042",
+    "catena": "ins",
+    "negozio": "iN's Mercato Via di Villa Claudia 7",
+    "sha256": "df80da5c631121922c38f972e52bc8a7b90092b17a8fdbcb102b8089f9bd1328",
+    "byte": 7976923,
+    "scaricato_il": "2026-11-30T14:46:23",
+    "titolo": "Volantino 25",
+    "valido_dal": "2026-12-02",
+    "valido_al": "2026-12-13"
   },
   {
     "file": "lazio/anzio/md.pdf",
@@ -118,7 +143,7 @@
     "negozio": "MD Via Goldoni 62",
     "sha256": "415f9bbb41f6d0d221891a6b3d7b89387a394ddf5490b0a709832fc358636435",
     "byte": 24880646,
-    "scaricato_il": "2026-11-27T13:22:15",
+    "scaricato_il": "2026-11-30T14:46:06",
     "titolo": "Volantino MD",
     "indirizzo": "https://www.1leadermarketing.it/volantino/volantino.pdf"
   },
@@ -295,6 +320,21 @@
     "indirizzo": "https://www.conad.it/volantini/Lazio-conad-piuofferte?anacanId=006232"
   },
   {
+    "file": "lazio/latina/dpiu.pdf",
+    "regione": "Lazio",
+    "citta": "Latina",
+    "cap": "04100",
+    "catena": "dpiu",
+    "negozio": "Dpiù Borgo Sabotino, Via G. Bortolotti 3",
+    "sha256": "3807c87599f35c9879d6ebd2ea867056d8e2b3f9ea819ff02bbd76f7a4e805ac",
+    "byte": 3228826,
+    "scaricato_il": "2026-11-30T14:51:38",
+    "titolo": "Volantino Dpiù",
+    "indirizzo": "https://www.d-piu.com/flyer/flyer-1.pdf",
+    "valido_dal": "2026-11-30",
+    "valido_al": "2026-12-13"
+  },
+  {
     "file": "lazio/latina/elite_2.pdf",
     "regione": "Lazio",
     "citta": "Latina",
@@ -325,6 +365,17 @@
     "valido_al": "2026-12-31"
   },
   {
+    "file": "lazio/latina/eurospin.pdf",
+    "regione": "Lazio",
+    "citta": "Latina",
+    "cap": "04100",
+    "catena": "eurospin",
+    "negozio": "Eurospin Via Epitaffio 6",
+    "sha256": "74600475170c1c2f08c0d87c5ceaaa8b25f818e648709c8d3bed5d46012dd1f6",
+    "byte": 16062057,
+    "scaricato_il": "2026-11-30T14:47:49"
+  },
+  {
     "file": "lazio/latina/lidl.pdf",
     "regione": "Lazio",
     "citta": "Latina",
@@ -347,7 +398,7 @@
     "negozio": "MD Viale Le Corbusier snc",
     "sha256": "415f9bbb41f6d0d221891a6b3d7b89387a394ddf5490b0a709832fc358636435",
     "byte": 24880646,
-    "scaricato_il": "2026-11-27T13:24:47",
+    "scaricato_il": "2026-11-30T14:47:26",
     "titolo": "Volantino MD",
     "indirizzo": "https://www.1leadermarketing.it/volantino/volantino.pdf"
   },
@@ -495,6 +546,31 @@
     "indirizzo": "https://superelite.it/promozioni/spesa-difesa-selex-prezzi-bloccati-gennaio",
     "valido_dal": "2026-09-01",
     "valido_al": "2026-12-31"
+  },
+  {
+    "file": "lazio/nettuno/eurospin.pdf",
+    "regione": "Lazio",
+    "citta": "Nettuno",
+    "cap": "00048",
+    "catena": "eurospin",
+    "negozio": "Via Scipione Borghese 35",
+    "sha256": "74600475170c1c2f08c0d87c5ceaaa8b25f818e648709c8d3bed5d46012dd1f6",
+    "byte": 16062057,
+    "scaricato_il": "2026-11-30T14:52:01"
+  },
+  {
+    "file": "lazio/nettuno/ins.pdf",
+    "regione": "Lazio",
+    "citta": "Nettuno",
+    "cap": "00048",
+    "catena": "ins",
+    "negozio": "iN's Mercato Via Ugo La Malfa 9",
+    "sha256": "df80da5c631121922c38f972e52bc8a7b90092b17a8fdbcb102b8089f9bd1328",
+    "byte": 7976923,
+    "scaricato_il": "2026-11-30T14:52:17",
+    "titolo": "Volantino 25",
+    "valido_dal": "2026-12-02",
+    "valido_al": "2026-12-13"
   },
   {
     "file": "lazio/nettuno/lidl.pdf",
