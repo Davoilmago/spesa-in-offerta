@@ -135,19 +135,6 @@
     "valido_al": "2026-12-13"
   },
   {
-    "file": "lazio/anzio/md.pdf",
-    "regione": "Lazio",
-    "citta": "Anzio",
-    "cap": "00042",
-    "catena": "md",
-    "negozio": "MD Via Goldoni 62",
-    "sha256": "415f9bbb41f6d0d221891a6b3d7b89387a394ddf5490b0a709832fc358636435",
-    "byte": 24880646,
-    "scaricato_il": "2026-11-30T14:46:06",
-    "titolo": "Volantino MD",
-    "indirizzo": "https://www.1leadermarketing.it/volantino/volantino.pdf"
-  },
-  {
     "file": "lazio/anzio/todis.pdf",
     "regione": "Lazio",
     "citta": "Anzio",
@@ -388,19 +375,6 @@
     "valido_dal": "2026-11-26",
     "valido_al": "2026-12-02",
     "indirizzo": "https://www.lidl.it/l/it/volantini/offerte-valide-dal-26-11-al-2-12-volantino-settimanale-NAZ/view/flyer/page/1"
-  },
-  {
-    "file": "lazio/latina/md.pdf",
-    "regione": "Lazio",
-    "citta": "Latina",
-    "cap": "04100",
-    "catena": "md",
-    "negozio": "MD Viale Le Corbusier snc",
-    "sha256": "415f9bbb41f6d0d221891a6b3d7b89387a394ddf5490b0a709832fc358636435",
-    "byte": 24880646,
-    "scaricato_il": "2026-11-30T14:47:26",
-    "titolo": "Volantino MD",
-    "indirizzo": "https://www.1leadermarketing.it/volantino/volantino.pdf"
   },
   {
     "file": "lazio/latina/todis.pdf",
