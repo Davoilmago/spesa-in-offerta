@@ -133,7 +133,7 @@ R(r"^(?!.*(spinaciotto|spinacine))spinaci", "Spinaci", FRUTTA, "kg", "🥬", g="
 R(r"minestrone|contorno|tris mediterraneo|verdurì|rosette|piselli|^fave|prezzemolo|cicoria|verdure surgelate", "Verdure surgelate", SURG, "kg", "🥦", g="Sur")
 R(r"zuppe|virtù di zuppa|zuppa pronta", "Zuppe surgelate", SURG, "kg", "🍲", g="Sur")
 R(r"^patatine", "Patatine surgelate", SURG, "kg", "🍟", g="Sur")
-R(r"gelato|coni gelato|sorbett|biscotti gelato|mochi|gelati|coni miniature|magnum", "Gelati e sorbetti", SURG, "kg", "🍦", g="Sur")
+R(r"(?<!sur)gelato|coni gelato|sorbett|biscotti gelato|mochi|(?<!sur)gelati|coni miniature|magnum", "Gelati e sorbetti", SURG, "kg", "🍦", g="Sur")
 R(r"^pizz(a |ette)", "Pizza surgelata", SURG, "kg", "🍕")
 
 # ---------------- PASTA, OLIO, CONSERVE ----------------
@@ -148,7 +148,7 @@ R(r"^(sugo|sughi|gran sugo)|il mio gran rag", "Sugo pronto", PASTA, "kg", "🍅"
 R(r"^pesto", "Pesto", PASTA, "kg", "🌿")
 R(r"extra ?vergine", "Olio extravergine di oliva", PASTA, "l", "🫒")
 R(r"^olio di oliva", "Olio di oliva", PASTA, "l", "🫒")
-R(r"fagioli in scatola|ceci e fagioli|legumi in vaso|lenticchie a vapore|legumi lessati|fagioli alla|ceci|(?<!pasta e )fagioli|cannellini|legumi cotti|legumi bio|legumi al naturale", "Legumi in scatola e vaso", PASTA, "kg", "🫘")
+R(r"fagioli in scatola|ceci e fagioli|legumi in vaso|lenticchie a vapore|legumi lessati|fagioli alla|ceci|(?<!pasta e )fagioli|cannellini|legumi cotti|legumi bio|legumi in scatola|legumi al naturale", "Legumi in scatola e vaso", PASTA, "kg", "🫘")
 R(r"lenticchie di|^ceci italia|fagioli borlotti", "Legumi secchi", PASTA, "kg", "🫘")
 R(r"^olive", "Olive", PASTA, "kg", "🫒")
 R(r"carciof", "Carciofini sott'olio", PASTA, "kg", "🥫", g="Pasta")
@@ -213,7 +213,7 @@ R(r"anticalcare|calgon", "Anticalcare", ALTRO, "l", "🧴", "Casa & pulizia")
 R(r"^sacch|sacco immondizia|pattumiera|condominiali", "Sacchi immondizia", ALTRO, "pezzo", "🗑️", "Casa & pulizia")
 R(r"cattura ?polvere|catturapolvere|duster", "Panni cattura polvere", ALTRO, "pezzo", "🧹", "Casa & pulizia")
 R(r"acchiappacolore|assorbicolori", "Foglietti catturacolore", ALTRO, "pezzo", "🧺", "Casa & pulizia")
-R(r"^panni|^panno|spugna|tonkita panni|brilla", "Panni e spugne", ALTRO, "pezzo", "🧽", "Casa & pulizia")
+R(r"^panni\b|^panno\b|spugna|tonkita panni|brilla", "Panni e spugne", ALTRO, "pezzo", "🧽", "Casa & pulizia")
 R(r"^fazzoletti|veline", "Fazzoletti", ALTRO, "pezzo", "🤧", "Casa & pulizia")
 R(r"profumatore|deodorante per ambienti|ambipur|diffusore|elixir", "Profumatore ambiente e bucato", ALTRO, "pezzo", "🌸", "Casa & pulizia")
 R(r"^guanti (universali|in lattice)|smilex", "Guanti per pulizie", ALTRO, "pezzo", "🧤", "Casa & pulizia")
@@ -233,7 +233,7 @@ R(r"detergente intimo", "Detergente intimo", ALTRO, "l", "🧴", "Igiene & perso
 R(r"crema viso|revitalift|q10|svr|hyalu", "Crema viso", ALTRO, "l", "🧴", "Igiene & persona")
 R(r"crema mani|cream corpo|equilibra|scrub corpo|crema corpo|glysolid", "Crema mani e corpo", ALTRO, "l", "🧴", "Igiene & persona")
 R(r"colorazione", "Colorazione capelli", ALTRO, "pezzo", "💇", "Igiene & persona")
-R(r"assorbenti|proteggi slip|salvaslip|mutandina mestruale", "Assorbenti", ALTRO, "pezzo", "🧴", "Igiene & persona")
+R(r"^(?!tappetini).*assorbenti|proteggi slip|salvaslip|mutandina mestruale", "Assorbenti", ALTRO, "pezzo", "🧴", "Igiene & persona")
 R(r"pannolini", "Pannolini", ALTRO, "pezzo", "👶", "Igiene & persona")
 
 # ---------------- ANIMALI ----------------
@@ -349,7 +349,7 @@ R(r"scarpa|scarpe|anfibio|stivaletto", "Scarpe", ALTRO, "pezzo", "👟", "Abbigl
 R(r"completo letto|parure|copripiumino|trapunta|coperta|guanciale|topper|federe|linea letto|accappatoio", "Biancheria letto e bagno", ALTRO, "pezzo", "🛏️", "Abbigliamento & tessile")
 R(r"costumi halloween", "Costumi Halloween", ALTRO, "pezzo", "🎃", "Giocattoli")
 R(r"tovaglia|canovaccio", "Tovaglie e canovacci", ALTRO, "pezzo", "🍽️", "Casalinghi & bazar")
-R(r"natalizi|albero di natale|schiaccianoci|gnomo|palline|decorazione led|lampada decorativa|tazza di natale", "Decorazioni natalizie", ALTRO, "pezzo", "🎄", "Casalinghi & bazar")
+R(r"^(?!cest).*natalizi|albero di natale|schiaccianoci|gnomo|palline|decorazione led|lampada decorativa|tazza di natale", "Decorazioni natalizie", ALTRO, "pezzo", "🎄", "Casalinghi & bazar")
 R(r"halloween|zucca di plastica|ready fluo|porta scherzetti|portadolcetti|zucca porta", "Articoli Halloween", ALTRO, "pezzo", "🎃", "Casalinghi & bazar")
 R(r"\bcero|\bceri|lumino", "Ceri e lumini votivi", ALTRO, "pezzo", "🕯️", "Casalinghi & bazar")
 R(r"contenitor|organizer|scatola|scatole|custodi|box sottoletto|pouf|portabiancheria|cesta|sottovuoto|divisori|appendiabiti|grucce|stender|cassettiera", "Contenitori e organizer", ALTRO, "pezzo", "📦", "Casalinghi & bazar")
@@ -395,6 +395,7 @@ RINOMINE = {
     "panna fresca": "Panna",
     "merendine al latte": "Merendine",
     "fagioli in scatola": "Legumi in scatola e vaso",
+    "cesti natalizi": "Confezioni regalo",
     "pannolini pampers baby dry": "Pannolini",
     "mele golden": "Mele",
     "whiskey": "Superalcolici",
