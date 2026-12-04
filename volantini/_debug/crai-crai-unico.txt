@@ -55,28 +55,29 @@
 53: tag=A title=None aria-label=None testo='Leggi il volantino' box={'x': 880, 'y': 436.375, 'width': 172.203125, 'height': 42.5}
 54: tag=A title=None aria-label=None testo='Condividi' box={'x': 885, 'y': 507.875, 'width': 97, 'height': 21}
 55: tag=A title=None aria-label=None testo='Scarica' box={'x': 1024, 'y': 507.875, 'width': 80, 'height': 21}
-56: tag=A title=None aria-label=None testo='Scopri di più' box={'x': 28, 'y': 1109.359375, 'width': 138.203125, 'height': 40.5}
-57: tag=BUTTON title=None aria-label=None testo='Indicazioni stradali' box={'x': 28, 'y': 1525.859375, 'width': 185, 'height': 40.5}
-58: tag=A title=None aria-label=None testo='Scopri cosa facciamo' box={'x': 153.96875, 'y': 2588.046875, 'width': 130, 'height': 17}
-59: tag=A title=None aria-label=None testo='Scopri la filiera garantita CRAI' box={'x': 583.625, 'y': 2588.046875, 'width': 182, 'height': 17}
-60: tag=A title=None aria-label=None testo='Leggi i nostri comunicati' box={'x': 1079.640625, 'y': 2588.046875, 'width': 152, 'height': 17}
-61: tag=A title=None aria-label=None testo='' box={'x': 639, 'y': 2797.953125, 'width': 30, 'height': 34}
-62: tag=A title=None aria-label=None testo='' box={'x': 685, 'y': 2797.953125, 'width': 30, 'height': 34}
-63: tag=A title=None aria-label=None testo='' box={'x': 731, 'y': 2797.953125, 'width': 30, 'height': 34}
-64: tag=A title=None aria-label=None testo='' box={'x': 1070.65625, 'y': 2762.953125, 'width': 40, 'height': 44}
-65: tag=A title=None aria-label=None testo='' box={'x': 1034.65625, 'y': 2822.953125, 'width': 120, 'height': 44}
-66: tag=A title=None aria-label=None testo='' box={'x': 1162.65625, 'y': 2822.953125, 'width': 120, 'height': 44}
-67: tag=A title=None aria-label=None testo='Piaceri Italiani' box={'x': 32, 'y': 3002.859375, 'width': 77.8125, 'height': 18}
-68: tag=A title=None aria-label=None testo='Crai Sport' box={'x': 32, 'y': 3024.859375, 'width': 57.140625, 'height': 18}
-69: tag=A title=None aria-label=None testo='Crai Proteico' box={'x': 32, 'y': 3046.859375, 'width': 74.46875, 'height': 18}
-70: tag=A title=None aria-label=None testo='Linea Bio' box={'x': 32, 'y': 3068.859375, 'width': 51.015625, 'height': 18}
-71: tag=A title=None aria-label=None testo='Linea Eco' box={'x': 32, 'y': 3090.859375, 'width': 53.015625, 'height': 18}
-72: tag=A title=None aria-label=None testo='Linea In Armonia' box={'x': 32, 'y': 3112.859375, 'width': 93.8125, 'height': 18}
-73: tag=A title=None aria-label=None testo='Linea In Armonia corpo e capelli' box={'x': 32, 'y': 3134.859375, 'width': 175.609375, 'height': 18}
-74: tag=A title=None aria-label=None testo='Filiera Ortofrutta' box={'x': 32, 'y': 3156.859375, 'width': 96.03125, 'height': 18}
-75: tag=A title=None aria-label=None testo='Filiera Carni' box={'x': 32, 'y': 3178.859375, 'width': 67.46875, 'height': 18}
-76: tag=A title=None aria-label=None testo='La nostra storia' box={'x': 447.140625, 'y': 3002.859375, 'width': 86.8125, 'height': 18}
-77: tag=A title=None aria-label=None testo='Identità e valori' box={'x': 447.140625, 'y': 3024.859375, 'width': 85.921875, 'height': 18}
-78: tag=A title=None aria-label=None testo='Bilancio di sostenibilità' box={'x': 447.140625, 'y': 3046.859375, 'width': 127.828125, 'height': 18}
-79: tag=A title=None aria-label=None testo='Il nostro impegno' box={'x': 447.140625, 'y': 3068.859375, 'width': 97.921875, 'height': 18}
+56: tag=BUTTON title=None aria-label=None testo='Indicazioni stradali' box={'x': 28, 'y': 912.125, 'width': 185, 'height': 40.5}
+57: tag=BUTTON title='Scorciatoie da tastiera' aria-label='Scorciatoie da tastiera' testo='' box={'x': 1372, 'y': 1246.125, 'width': 0, 'height': 0}
+58: tag=GMP-ADVANCED-MARKER title=None aria-label=None testo='' box={'x': 1034, 'y': 971.125, 'width': 0, 'height': 0}
+59: tag=BUTTON title='Attiva/disattiva vista schermo intero' aria-label='Attiva/disattiva vista schermo intero' testo='' box=None
+60: tag=A title='Visualizza questa zona in Google Maps (in una nuova finestra)' aria-label='Visualizza questa zona in Google Maps (in una nuova finestra)' testo='' box={'x': 701, 'y': 1220.125, 'width': 66, 'height': 26}
+61: tag=BUTTON title='Scorciatoie da tastiera' aria-label='Scorciatoie da tastiera' testo='Scorciatoie da tastiera' box={'x': 949, 'y': 1233.3125, 'width': 94, 'height': 14}
+62: tag=BUTTON title='Dati mappa' aria-label='Dati mappa' testo='Dati mappa' box=None
+63: tag=BUTTON title='Scala della mappa: 20 m = 45 pixel' aria-label='Scala della mappa: 20 m = 45 pixel' testo='20 m\xa0Fai clic per passare dal sistema me' box=None
+64: tag=A title=None aria-label='Termini (si apre in una nuova scheda)' testo='Termini' box={'x': 1189, 'y': 1233.3125, 'width': 34, 'height': 13}
+65: tag=A title='Segnala errori nella mappa stradale o nelle altre mappe di Google' aria-label='Segnala un errore nella mappa (si apre in una nuova scheda)' testo='Segnala un errore nella mappa' box={'x': 1235, 'y': 1234.3125, 'width': 131, 'height': 11}
+66: tag=A title=None aria-label=None testo='Scopri cosa facciamo' box={'x': 153.96875, 'y': 2267.8125, 'width': 130, 'height': 17}
+67: tag=A title=None aria-label=None testo='Scopri la filiera garantita CRAI' box={'x': 583.625, 'y': 2267.8125, 'width': 182, 'height': 17}
+68: tag=A title=None aria-label=None testo='Leggi i nostri comunicati' box={'x': 1079.640625, 'y': 2267.8125, 'width': 152, 'height': 17}
+69: tag=A title=None aria-label=None testo='' box={'x': 639, 'y': 2477.71875, 'width': 30, 'height': 34}
+70: tag=A title=None aria-label=None testo='' box={'x': 685, 'y': 2477.71875, 'width': 30, 'height': 34}
+71: tag=A title=None aria-label=None testo='' box={'x': 731, 'y': 2477.71875, 'width': 30, 'height': 34}
+72: tag=A title=None aria-label=None testo='' box={'x': 1070.65625, 'y': 2442.71875, 'width': 40, 'height': 44}
+73: tag=A title=None aria-label=None testo='' box={'x': 1034.65625, 'y': 2502.71875, 'width': 120, 'height': 44}
+74: tag=A title=None aria-label=None testo='' box={'x': 1162.65625, 'y': 2502.71875, 'width': 120, 'height': 44}
+75: tag=A title=None aria-label=None testo='Piaceri Italiani' box={'x': 32, 'y': 2682.625, 'width': 77.8125, 'height': 18}
+76: tag=A title=None aria-label=None testo='Crai Sport' box={'x': 32, 'y': 2704.625, 'width': 57.140625, 'height': 18}
+77: tag=A title=None aria-label=None testo='Crai Proteico' box={'x': 32, 'y': 2726.625, 'width': 74.46875, 'height': 18}
+78: tag=A title=None aria-label=None testo='Linea Bio' box={'x': 32, 'y': 2748.625, 'width': 51.015625, 'height': 18}
+79: tag=A title=None aria-label=None testo='Linea Eco' box={'x': 32, 'y': 2770.625, 'width': 53.015625, 'height': 18}
 --- frame: about:srcdoc
+--- frame: about:blank
