@@ -92,7 +92,7 @@
     "negozio": "Crai Via delle Cinque Miglia 58/60",
     "sha256": "a0431371b2290f56161b2cda29120b5730d71c8f824ae976d21e61e9ba7893c9",
     "byte": 5630618,
-    "scaricato_il": "2026-12-04T04:58:00",
+    "scaricato_il": "2026-12-07T14:31:06",
     "titolo": "Volantino Crai",
     "indirizzo": "https://strapi.crai.it/uploads/LR_AP_27_EXTRA_BASE_TIRRENO_62c381c319.pdf"
   },
@@ -103,9 +103,9 @@
     "cap": "00042",
     "catena": "deco",
     "negozio": "Decò Via di Valle Schioia 67",
-    "sha256": "ccd3b7e1b650c317208b9829ecbc5de4cdbb1cb96836d9a01dc86d4932c0c9ac",
+    "sha256": "c6ae6029636f457d66726b71a44bdab95070c3ad1039ca0d3ad128bb1b5bf1bd",
     "byte": 15897298,
-    "scaricato_il": "2026-12-04T04:57:34",
+    "scaricato_il": "2026-12-07T14:30:05",
     "titolo": "Volantino Decò",
     "indirizzo": "https://deco.volantinopiu.com/ws/pv003499.php"
   },
@@ -118,7 +118,7 @@
     "negozio": "Via Nerone 15",
     "sha256": "74600475170c1c2f08c0d87c5ceaaa8b25f818e648709c8d3bed5d46012dd1f6",
     "byte": 16062057,
-    "scaricato_il": "2026-12-01T22:06:13"
+    "scaricato_il": "2026-12-07T14:28:40"
   },
   {
     "file": "lazio/anzio/ins.pdf",
@@ -129,7 +129,7 @@
     "negozio": "iN's Mercato Via di Villa Claudia 7",
     "sha256": "df80da5c631121922c38f972e52bc8a7b90092b17a8fdbcb102b8089f9bd1328",
     "byte": 7976923,
-    "scaricato_il": "2026-12-04T04:56:58",
+    "scaricato_il": "2026-12-07T14:29:33",
     "titolo": "Volantino 25",
     "valido_dal": "2026-12-02",
     "valido_al": "2026-12-13"
@@ -143,7 +143,7 @@
     "negozio": "MD Via Goldoni 62",
     "sha256": "8c252882e62048c59a1deaa7d82b4586f1af32489005eb486ff42924163c7a57",
     "byte": 22459236,
-    "scaricato_il": "2026-12-04T04:56:40",
+    "scaricato_il": "2026-12-07T14:29:14",
     "titolo": "Volantino MD",
     "indirizzo": "https://www.1leadermarketing.it/volantino/volantino.pdf"
   },
@@ -334,7 +334,7 @@
     "negozio": "Dpiù Borgo Sabotino, Via G. Bortolotti 3",
     "sha256": "3807c87599f35c9879d6ebd2ea867056d8e2b3f9ea819ff02bbd76f7a4e805ac",
     "byte": 3228826,
-    "scaricato_il": "2026-12-04T05:08:49",
+    "scaricato_il": "2026-12-07T14:35:27",
     "titolo": "Volantino Dpiù",
     "indirizzo": "https://www.d-piu.com/flyer/flyer-1.pdf",
     "valido_dal": "2026-11-30",
@@ -347,9 +347,9 @@
     "cap": "04100",
     "catena": "elite",
     "negozio": "Elite Via Priverno 28",
-    "sha256": "e1a795bdf0f340d692a2aefb0d039ac91db7a0cc2d749be0efee8246efe0ead4",
-    "byte": 4625914,
-    "scaricato_il": "2026-12-04T05:07:42",
+    "sha256": "7b57f75258627b1a2c949fe34e0e28d1ee74d674ffa406caad7db90dab14ebf5",
+    "byte": 4625926,
+    "scaricato_il": "2026-12-07T14:35:14",
     "titolo": "Grandi Marche Al Costo",
     "indirizzo": "https://superelite.it/promozioni/grandi-marche-al-costo",
     "valido_dal": "2026-11-27",
@@ -394,7 +394,7 @@
     "negozio": "Eurospin Via Epitaffio 6",
     "sha256": "74600475170c1c2f08c0d87c5ceaaa8b25f818e648709c8d3bed5d46012dd1f6",
     "byte": 16062057,
-    "scaricato_il": "2026-12-01T22:13:42"
+    "scaricato_il": "2026-12-07T14:31:36"
   },
   {
     "file": "lazio/latina/lidl.pdf",
@@ -419,7 +419,7 @@
     "negozio": "MD Viale Le Corbusier snc",
     "sha256": "8c252882e62048c59a1deaa7d82b4586f1af32489005eb486ff42924163c7a57",
     "byte": 22459236,
-    "scaricato_il": "2026-12-04T04:59:05",
+    "scaricato_il": "2026-12-07T14:31:13",
     "titolo": "Volantino MD",
     "indirizzo": "https://www.1leadermarketing.it/volantino/volantino.pdf"
   },
@@ -556,11 +556,26 @@
     "cap": "00048",
     "catena": "elite",
     "negozio": "Elite Via De Gasperi 14",
-    "sha256": "97916db7c30f78f706a0f7f3126797f1f6409e0376065293ea999f327cffc814",
-    "byte": 4625922,
-    "scaricato_il": "2026-12-04T05:14:05",
+    "sha256": "525023e18253840957cee0c1000fa3aeb6b812058d61ac53761acfe73520a382",
+    "byte": 4625928,
+    "scaricato_il": "2026-12-07T14:36:47",
     "titolo": "Grandi Marche Al Costo",
     "indirizzo": "https://superelite.it/promozioni/grandi-marche-al-costo",
+    "valido_dal": "2026-11-27",
+    "valido_al": "2026-12-10"
+  },
+  {
+    "file": "lazio/nettuno/elite_2.pdf",
+    "regione": "Lazio",
+    "citta": "Nettuno",
+    "cap": "00048",
+    "catena": "elite",
+    "negozio": "Elite Via De Gasperi 14",
+    "sha256": "d6dd5a549b07e5b36be0768d4f4152a36f0d1de82e3748ec982c0e5132492f0a",
+    "byte": 1664424,
+    "scaricato_il": "2026-12-07T14:36:47",
+    "titolo": "Convenienza Continua",
+    "indirizzo": "https://superelite.it/promozioni/novembre-conveniente-2",
     "valido_dal": "2026-11-27",
     "valido_al": "2026-12-10"
   },
@@ -571,9 +586,9 @@
     "cap": "00048",
     "catena": "elite",
     "negozio": "Elite Via De Gasperi 14",
-    "sha256": "43aa3ca7f2b2406e5d8fb1eb57dedca9479cf6d40e31faa65879600dbb62f156",
-    "byte": 2759168,
-    "scaricato_il": "2026-11-23T05:10:05",
+    "sha256": "b8bb51f118e508bfd0bd4027d2b6edfbcbdc0ba2b1bf9b0664be2ef73b3f7cee",
+    "byte": 2759190,
+    "scaricato_il": "2026-12-07T14:36:47",
     "titolo": "Spesa Difesa Selex - Prezzi Bloccati - Settembre",
     "indirizzo": "https://superelite.it/promozioni/spesa-difesa-selex-prezzi-bloccati-gennaio",
     "valido_dal": "2026-09-01",
@@ -588,7 +603,7 @@
     "negozio": "Via Scipione Borghese 35",
     "sha256": "74600475170c1c2f08c0d87c5ceaaa8b25f818e648709c8d3bed5d46012dd1f6",
     "byte": 16062057,
-    "scaricato_il": "2026-12-01T22:17:36"
+    "scaricato_il": "2026-12-07T14:35:51"
   },
   {
     "file": "lazio/nettuno/ins.pdf",
@@ -599,7 +614,7 @@
     "negozio": "iN's Mercato Via Ugo La Malfa 9",
     "sha256": "df80da5c631121922c38f972e52bc8a7b90092b17a8fdbcb102b8089f9bd1328",
     "byte": 7976923,
-    "scaricato_il": "2026-12-04T05:13:36",
+    "scaricato_il": "2026-12-07T14:36:07",
     "titolo": "Volantino 25",
     "valido_dal": "2026-12-02",
     "valido_al": "2026-12-13"
