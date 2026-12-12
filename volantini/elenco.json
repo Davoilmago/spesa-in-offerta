@@ -60,42 +60,6 @@
     "indirizzo": "https://www.conad.it/volantini/Catalogo-Giocattolo-2026?anacanId=006228"
   },
   {
-    "file": "lazio/anzio/conad_6.pdf",
-    "regione": "Lazio",
-    "citta": "Anzio",
-    "cap": "00042",
-    "catena": "conad",
-    "negozio": "Conad Superstore, Via delle Fonderie (Lo Zodiaco)",
-    "sha256": "19d1cbd9e57bf914a65a58627966a0e177c6cda7e5ee6d28d9cd9f9544e9b224",
-    "byte": 6162234,
-    "scaricato_il": "2026-12-09T17:35:34",
-    "indirizzo": "https://www.conad.it/volantini/Catalogo-Gourmet-Natale-Lazio?anacanId=006228"
-  },
-  {
-    "file": "lazio/anzio/conad_7.pdf",
-    "regione": "Lazio",
-    "citta": "Anzio",
-    "cap": "00042",
-    "catena": "conad",
-    "negozio": "Conad Superstore, Via delle Fonderie (Lo Zodiaco)",
-    "sha256": "7dd56b4969abd9c11b2ab50753f171ad5433a3696b698c3af1fba97a70859fca",
-    "byte": 4353579,
-    "scaricato_il": "2026-12-09T17:35:34",
-    "indirizzo": "https://www.conad.it/volantini/Catalogo-Ceste-Regalo-Lazio?anacanId=006228"
-  },
-  {
-    "file": "lazio/anzio/conad_8.pdf",
-    "regione": "Lazio",
-    "citta": "Anzio",
-    "cap": "00042",
-    "catena": "conad",
-    "negozio": "Conad Superstore, Via delle Fonderie (Lo Zodiaco)",
-    "sha256": "3eec638ec3eb6e662b8255573c420d5f657a0c7a9f1e81287b87174aa7e2f65e",
-    "byte": 10237067,
-    "scaricato_il": "2026-12-09T17:35:34",
-    "indirizzo": "https://www.conad.it/volantini/Catalogo-Giocattolo-2026?anacanId=006228"
-  },
-  {
     "file": "lazio/anzio/crai.pdf",
     "regione": "Lazio",
     "citta": "Anzio",
@@ -120,17 +84,6 @@
     "scaricato_il": "2026-12-11T20:22:16",
     "titolo": "Volantino Decò",
     "indirizzo": "https://deco.volantinopiu.com/ws/pv003499.php"
-  },
-  {
-    "file": "lazio/anzio/eurospin.pdf",
-    "regione": "Lazio",
-    "citta": "Anzio",
-    "cap": "00042",
-    "catena": "eurospin",
-    "negozio": "Via Nerone 15",
-    "sha256": "74600475170c1c2f08c0d87c5ceaaa8b25f818e648709c8d3bed5d46012dd1f6",
-    "byte": 16062057,
-    "scaricato_il": "2026-12-08T15:02:32"
   },
   {
     "file": "lazio/anzio/ins.pdf",
@@ -360,17 +313,6 @@
     "valido_al": "2026-12-31"
   },
   {
-    "file": "lazio/latina/eurospin.pdf",
-    "regione": "Lazio",
-    "citta": "Latina",
-    "cap": "04100",
-    "catena": "eurospin",
-    "negozio": "Eurospin Via Epitaffio 6",
-    "sha256": "74600475170c1c2f08c0d87c5ceaaa8b25f818e648709c8d3bed5d46012dd1f6",
-    "byte": 16062057,
-    "scaricato_il": "2026-12-08T15:11:59"
-  },
-  {
     "file": "lazio/latina/lidl.pdf",
     "regione": "Lazio",
     "citta": "Latina",
@@ -501,21 +443,6 @@
     "valido_al": "2026-12-24"
   },
   {
-    "file": "lazio/nettuno/elite_2.pdf",
-    "regione": "Lazio",
-    "citta": "Nettuno",
-    "cap": "00048",
-    "catena": "elite",
-    "negozio": "Elite Via De Gasperi 14",
-    "sha256": "d6dd5a549b07e5b36be0768d4f4152a36f0d1de82e3748ec982c0e5132492f0a",
-    "byte": 1664424,
-    "scaricato_il": "2026-12-07T14:36:47",
-    "titolo": "Convenienza Continua",
-    "indirizzo": "https://superelite.it/promozioni/novembre-conveniente-2",
-    "valido_dal": "2026-11-27",
-    "valido_al": "2026-12-10"
-  },
-  {
     "file": "lazio/nettuno/elite_3.pdf",
     "regione": "Lazio",
     "citta": "Nettuno",
@@ -529,17 +456,6 @@
     "indirizzo": "https://superelite.it/promozioni/spesa-difesa-selex-prezzi-bloccati-gennaio",
     "valido_dal": "2026-09-01",
     "valido_al": "2026-12-31"
-  },
-  {
-    "file": "lazio/nettuno/eurospin.pdf",
-    "regione": "Lazio",
-    "citta": "Nettuno",
-    "cap": "00048",
-    "catena": "eurospin",
-    "negozio": "Via Scipione Borghese 35",
-    "sha256": "74600475170c1c2f08c0d87c5ceaaa8b25f818e648709c8d3bed5d46012dd1f6",
-    "byte": 16062057,
-    "scaricato_il": "2026-12-08T15:15:33"
   },
   {
     "file": "lazio/nettuno/ins.pdf",
