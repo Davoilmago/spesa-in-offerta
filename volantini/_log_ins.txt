@@ -1,6 +1,6 @@
-    PDF: https://insmercato-cdn.it/insmercato/volantino/25/ploqaw/pdf/volantino-A.pdf
-    date lette dalla copertina: 2026-12-02 - 2026-12-13
-[ok] ins_anzio: PDF scaricato (7789 KB)
-    PDF: https://insmercato-cdn.it/insmercato/volantino/25/ploqaw/pdf/volantino-A.pdf
-    date lette dalla copertina: 2026-12-02 - 2026-12-13
-[ok] ins_nettuno: PDF scaricato (7789 KB)
+    PDF: https://insmercato-cdn.it/insmercato/volantino/26/asdfgh/pdf/volantino-A.pdf
+    date non trovate nella copertina: 'fan > S =  . an hd q ‘ALTROCONSUMO )\nfe fae .\newes = & Ye. rey\nwe Lav : u a a <5 be\n'
+[ok] ins_anzio: PDF scaricato (11687 KB)
+    PDF: https://insmercato-cdn.it/insmercato/volantino/26/asdfgh/pdf/volantino-A.pdf
+    date non trovate nella copertina: 'fan > S =  . an hd q ‘ALTROCONSUMO )\nfe fae .\newes = & Ye. rey\nwe Lav : u a a <5 be\n'
+[ok] ins_nettuno: PDF scaricato (11687 KB)
