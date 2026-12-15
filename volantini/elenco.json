@@ -98,19 +98,6 @@
     "titolo": "Volantino 26"
   },
   {
-    "file": "lazio/anzio/md.pdf",
-    "regione": "Lazio",
-    "citta": "Anzio",
-    "cap": "00042",
-    "catena": "md",
-    "negozio": "MD Via Goldoni 62",
-    "sha256": "8c252882e62048c59a1deaa7d82b4586f1af32489005eb486ff42924163c7a57",
-    "byte": 22459236,
-    "scaricato_il": "2026-12-14T20:18:19",
-    "titolo": "Volantino MD",
-    "indirizzo": "https://www.1leadermarketing.it/volantino/volantino.pdf"
-  },
-  {
     "file": "lazio/anzio/tigre.pdf",
     "regione": "Lazio",
     "citta": "Anzio",
@@ -338,19 +325,6 @@
     "indirizzo": "https://www.lidl.it/l/it/volantini/offerte-valide-dal-10-12-al-16-12-volantino-settimanale-NAZ/view/flyer/page/1"
   },
   {
-    "file": "lazio/latina/md.pdf",
-    "regione": "Lazio",
-    "citta": "Latina",
-    "cap": "04100",
-    "catena": "md",
-    "negozio": "MD Viale Le Corbusier snc",
-    "sha256": "8c252882e62048c59a1deaa7d82b4586f1af32489005eb486ff42924163c7a57",
-    "byte": 22459236,
-    "scaricato_il": "2026-12-14T20:20:00",
-    "titolo": "Volantino MD",
-    "indirizzo": "https://www.1leadermarketing.it/volantino/volantino.pdf"
-  },
-  {
     "file": "lazio/latina/todis.pdf",
     "regione": "Lazio",
     "citta": "Latina",
@@ -505,20 +479,6 @@
     "byte": 6301292,
     "scaricato_il": "2026-12-12T19:17:19",
     "titolo": "Offerte valide dal 3 al 16 Dicembre"
-  },
-  {
-    "file": "lazio/nettuno/pam_2.pdf",
-    "regione": "Lazio",
-    "citta": "Nettuno",
-    "cap": "00048",
-    "catena": "pam",
-    "negozio": "Pam Via Ugo La Malfa 48",
-    "sha256": "b0144920b90e6e023c921d56fd3ffc00cc97060c0fd12261ded9ae5fce12f423",
-    "byte": 2181,
-    "scaricato_il": "2026-12-12T19:17:19",
-    "titolo": "Offerte valide dal 19 Novembre al 6 Gennaio",
-    "valido_dal": "2026-11-19",
-    "valido_al": "2027-01-06"
   },
   {
     "file": "lazio/nettuno/pam_3.pdf",
