@@ -5,8 +5,6 @@ Catene previste per oggi: conad
     --- elementi visibili
     tag=BUTTON title=None aria-label='Salta al contenuto' testo='Salta al contenuto' box={'x': 16, 'y': -72, 'width': 211.609375, 'height': 56}
     tag=A title=None aria-label=None testo='Seleziona il punto vendita per scoprire ' box={'x': 68.203125, 'y': 15.421875, 'width': 278, 'height': 17.15625}
-    tag=BUTTON title=None aria-label='Salta al contenuto' testo='Salta al contenuto' box={'x': 16, 'y': -72, 'width': 211.609375, 'height': 56}
-    tag=A title=None aria-label=None testo='Seleziona il punto vendita per scoprire ' box={'x': 68.203125, 'y': 15.421875, 'width': 278, 'height': 17.15625}
     tag=A title=None aria-label=None testo='Spesa Online' box={'x': 960.75, 'y': 15.515625, 'width': 119.8125, 'height': 16.953125}
     tag=A title='Assicurazioni' aria-label=None testo='Assicurazioni' box={'x': 1080.5625, 'y': 15.515625, 'width': 119.015625, 'height': 16.953125}
     tag=A title='Viaggi' aria-label=None testo='Viaggi' box={'x': 1199.578125, 'y': 15.515625, 'width': 79.609375, 'height': 16.953125}
@@ -30,6 +28,10 @@ Catene previste per oggi: conad
     tag=A title='Clicca qui per visitare il sito Hey Conad Viaggi' aria-label=None testo='Viaggi' box={'x': 648, 'y': 338, 'width': 144, 'height': 90}
     tag=A title=None aria-label=None testo='Privacy Policy' box={'x': 440, 'y': 548, 'width': 243, 'height': 14}
     tag=A title=None aria-label=None testo='Cookie Policy' box={'x': 440, 'y': 586, 'width': 243, 'height': 14}
+    tag=A title=None aria-label=None testo='Impostazioni Cookie' box={'x': 440, 'y': 624, 'width': 243, 'height': 14}
+    tag=A title=None aria-label=None testo='Accessibilità' box={'x': 440, 'y': 662, 'width': 243, 'height': 14}
+    tag=A title='D&I e Parità di Genere' aria-label=None testo='D&I e Parità di Genere' box={'x': 440, 'y': 700, 'width': 243, 'height': 14}
+    tag=A title='Strategia Fiscale' aria-label=None testo='Strategia Fiscale' box={'x': 440, 'y': 738, 'width': 243, 'height': 14}
     tag=A title=None aria-label=None testo='Impostazioni Cookie' box={'x': 440, 'y': 624, 'width': 243, 'height': 14}
     tag=A title=None aria-label=None testo='Accessibilità' box={'x': 440, 'y': 662, 'width': 243, 'height': 14}
     tag=A title='D&I e Parità di Genere' aria-label=None testo='D&I e Parità di Genere' box={'x': 440, 'y': 700, 'width': 243, 'height': 14}
@@ -197,42 +199,8 @@ Catene previste per oggi: conad
 [uguale] Latina conad (Conad Superstore Via Pier Luigi Nervi 76 (Le Torri)): stesso volantino di conad_3.pdf, non lo duplico
 [uguale] Latina conad (Conad Superstore Via Pier Luigi Nervi 76 (Le Torri)): stesso volantino di conad_4.pdf, non lo duplico
     apro la scheda del negozio https://www.conad.it/ricerca-negozi/conad-superstore-viale-pier-luigi-nervi-snc-04100-latina--010397
-      indirizzo trovato: https://www.conad.it/volantini/Offerte26-Superstore-Lazio?anacanId=010397
-      indirizzo trovato: https://www.conad.it/volantini/Catalogo-Gourmet-Natale-Lazio?anacanId=010397
-      indirizzo trovato: https://www.conad.it/volantini/Catalogo-Giocattolo-2026?anacanId=010397
-    apro https://www.conad.it/volantini/Offerte26-Superstore-Lazio?anacanId=010397
-    altri indirizzi 'volantini' nella pagina (2):
-      https://www.conad.it/volantini/Catalogo-Gourmet-Natale-Lazio?anacanId=010397
-      https://www.conad.it/volantini/Catalogo-Giocattolo-2026?anacanId=010397
-[ok] conad_010397_Offerte26-Superstore-Lazio: pulsante trovato (testo 'Download PDF')
-    elemento: tag=SPAN title=None aria-label=None testo='Download PDF' box={'x': 1134, 'y': 188, 'width': 160, 'height': 36}
-    indirizzo del pulsante: https://viewer-whitelabel.shopfully.cloud/flyer/1770890/1?language=it_it&propertyId=5b3b8d85-e7f4-442b-9e52-2046ac1f5264&storeId=010397&originURL=https%3A%2F%2Fwww.conad.it%2Fvolantini%2FOfferte26-Sup
-    l'indirizzo non e' un PDF (stato 200)
-    clic normale: eseguito
-    download partito con: clic normale
-    apro https://www.conad.it/volantini/Catalogo-Gourmet-Natale-Lazio?anacanId=010397
-    altri indirizzi 'volantini' nella pagina (2):
-      https://www.conad.it/volantini/Offerte26-Superstore-Lazio?anacanId=010397
-      https://www.conad.it/volantini/Catalogo-Giocattolo-2026?anacanId=010397
-[ok] conad_010397_Catalogo-Gourmet-Natale-Lazio: pulsante trovato (testo 'Download PDF')
-    elemento: tag=SPAN title=None aria-label=None testo='Download PDF' box={'x': 1134, 'y': 188, 'width': 160, 'height': 36}
-    indirizzo del pulsante: https://viewer-whitelabel.shopfully.cloud/flyer/1758228/1?language=it_it&propertyId=5b3b8d85-e7f4-442b-9e52-2046ac1f5264&storeId=010397&originURL=https%3A%2F%2Fwww.conad.it%2Fvolantini%2FCatalogo-Gour
-    l'indirizzo non e' un PDF (stato 200)
-    clic normale: eseguito
-    download partito con: clic normale
-    apro https://www.conad.it/volantini/Catalogo-Giocattolo-2026?anacanId=010397
-    altri indirizzi 'volantini' nella pagina (2):
-      https://www.conad.it/volantini/Offerte26-Superstore-Lazio?anacanId=010397
-      https://www.conad.it/volantini/Catalogo-Gourmet-Natale-Lazio?anacanId=010397
-[ok] conad_010397_Catalogo-Giocattolo-2026: pulsante trovato (testo 'Download PDF')
-    elemento: tag=SPAN title=None aria-label=None testo='Download PDF' box={'x': 1134, 'y': 188, 'width': 160, 'height': 36}
-    indirizzo del pulsante: https://viewer-whitelabel.shopfully.cloud/flyer/1750542/1?language=it_it&propertyId=5b3b8d85-e7f4-442b-9e52-2046ac1f5264&storeId=010397&originURL=https%3A%2F%2Fwww.conad.it%2Fvolantini%2FCatalogo-Gioc
-    l'indirizzo non e' un PDF (stato 200)
-    clic normale: eseguito
-    download partito con: clic normale
-[uguale] Latina conad (Conad Superstore Viale Pier Luigi Nervi snc): stesso volantino di conad_2.pdf, non lo duplico
-[uguale] Latina conad (Conad Superstore Viale Pier Luigi Nervi snc): stesso volantino di conad_3.pdf, non lo duplico
-[uguale] Latina conad (Conad Superstore Viale Pier Luigi Nervi snc): stesso volantino di conad_4.pdf, non lo duplico
+    scheda non trovata (stato 404)
+[ERRORE] conad_010397: non riesco a leggere i volantini dalla scheda del negozio
     apro la scheda del negozio https://www.conad.it/ricerca-negozi/conad-via-isonzo-157-04100-latina--009866
       indirizzo trovato: https://www.conad.it/volantini/Offerte26-Conad-Lazio?anacanId=009866
       indirizzo trovato: https://www.conad.it/volantini/Catalogo-Gourmet-Natale-Lazio?anacanId=009866
@@ -487,7 +455,5 @@ Catene previste per oggi: conad
     download partito con: clic normale
 [uguale] Nettuno conad (Conad Via Aldo Moro 19): stesso volantino di conad.pdf, non lo duplico
 [uguale] Nettuno conad (Conad Via Aldo Moro 19): stesso volantino di conad_2.pdf, non lo duplico
-[rimosso] lazio/latina/conad_6.pdf (non piu' presente)
-[rimosso] lazio/nettuno/conad_4.pdf (non piu' presente)
 
-Fatto: 12 file salvati, 1 errori.
+Fatto: 12 file salvati, 2 errori.
