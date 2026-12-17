@@ -60,19 +60,6 @@
     "indirizzo": "https://www.conad.it/volantini/Catalogo-Giocattolo-2026?anacanId=006228"
   },
   {
-    "file": "lazio/anzio/crai.pdf",
-    "regione": "Lazio",
-    "citta": "Anzio",
-    "cap": "00042",
-    "catena": "crai",
-    "negozio": "Crai Via delle Cinque Miglia 58/60",
-    "sha256": "a0431371b2290f56161b2cda29120b5730d71c8f824ae976d21e61e9ba7893c9",
-    "byte": 5630618,
-    "scaricato_il": "2026-12-14T20:19:51",
-    "titolo": "Volantino Crai",
-    "indirizzo": "https://strapi.crai.it/uploads/LR_AP_27_EXTRA_BASE_TIRRENO_62c381c319.pdf"
-  },
-  {
     "file": "lazio/anzio/deco.pdf",
     "regione": "Lazio",
     "citta": "Anzio",
@@ -121,62 +108,6 @@
     "byte": 11915352,
     "scaricato_il": "2026-12-11T20:20:32",
     "indirizzo": "https://www.todis.it/volantini/lazio/"
-  },
-  {
-    "file": "lazio/latina/carrefour.pdf",
-    "regione": "Lazio",
-    "citta": "Latina",
-    "cap": "04100",
-    "catena": "carrefour",
-    "negozio": "Carrefour Market Viale Petrarca 41",
-    "sha256": "2821042abb46cacb3aac9519534b02cb4353413e4fd5b9aa15c73158ba96519b",
-    "byte": 1545859,
-    "scaricato_il": "2026-12-12T19:13:12",
-    "titolo": "Speciale Gelati",
-    "valido_dal": "2026-12-01",
-    "valido_al": "2026-12-15"
-  },
-  {
-    "file": "lazio/latina/carrefour_2.pdf",
-    "regione": "Lazio",
-    "citta": "Latina",
-    "cap": "04100",
-    "catena": "carrefour",
-    "negozio": "Carrefour Market Viale Petrarca 41",
-    "sha256": "55b8bf8cac0a182eae3001cac9d7a4cfe435726da6c0c044abb0a7b896249355",
-    "byte": 16766282,
-    "scaricato_il": "2026-12-12T19:13:12",
-    "titolo": "Speciale Henkel",
-    "valido_dal": "2026-12-01",
-    "valido_al": "2026-12-12"
-  },
-  {
-    "file": "lazio/latina/carrefour_3.pdf",
-    "regione": "Lazio",
-    "citta": "Latina",
-    "cap": "04100",
-    "catena": "carrefour",
-    "negozio": "Carrefour Express Strada Macchia Grande 141",
-    "sha256": "869e58407fc2d9583cfc304406aa6b6fb0e97653ab8da3c473009c7fdddda135",
-    "byte": 7058693,
-    "scaricato_il": "2026-12-12T19:14:06",
-    "titolo": "Sconti fino al 40%",
-    "valido_dal": "2026-12-03",
-    "valido_al": "2026-12-15"
-  },
-  {
-    "file": "lazio/latina/carrefour_4.pdf",
-    "regione": "Lazio",
-    "citta": "Latina",
-    "cap": "04100",
-    "catena": "carrefour",
-    "negozio": "Carrefour Express Strada Macchia Grande 141",
-    "sha256": "b0b61ed65c74a2b7d353c6ebdb7e9ea5c5a28834a6c69f5c9664162c5215c388",
-    "byte": 1059389,
-    "scaricato_il": "2026-12-12T19:14:06",
-    "titolo": "Speciale Gelati",
-    "valido_dal": "2026-12-03",
-    "valido_al": "2026-12-15"
   },
   {
     "file": "lazio/latina/conad.pdf",
@@ -299,20 +230,6 @@
     "valido_al": "2026-12-31"
   },
   {
-    "file": "lazio/latina/lidl.pdf",
-    "regione": "Lazio",
-    "citta": "Latina",
-    "cap": "04100",
-    "catena": "lidl",
-    "negozio": "volantino nazionale",
-    "sha256": "e10e34a222a0f07197086f314b6950a3762cf916b51fe5db0f1013bcfeabc8f2",
-    "byte": 31066585,
-    "scaricato_il": "2026-12-11T20:22:54",
-    "valido_dal": "2026-12-10",
-    "valido_al": "2026-12-16",
-    "indirizzo": "https://www.lidl.it/l/it/volantini/offerte-valide-dal-10-12-al-16-12-volantino-settimanale-NAZ/view/flyer/page/1"
-  },
-  {
     "file": "lazio/latina/todis.pdf",
     "regione": "Lazio",
     "citta": "Latina",
@@ -323,34 +240,6 @@
     "byte": 11915352,
     "scaricato_il": "2026-12-11T20:22:54",
     "indirizzo": "https://www.todis.it/volantini/lazio/"
-  },
-  {
-    "file": "lazio/nettuno/carrefour.pdf",
-    "regione": "Lazio",
-    "citta": "Nettuno",
-    "cap": "00048",
-    "catena": "carrefour",
-    "negozio": "Carrefour Market Via Trieste 78",
-    "sha256": "2821042abb46cacb3aac9519534b02cb4353413e4fd5b9aa15c73158ba96519b",
-    "byte": 1545859,
-    "scaricato_il": "2026-12-12T19:17:30",
-    "titolo": "Speciale Gelati",
-    "valido_dal": "2026-12-01",
-    "valido_al": "2026-12-15"
-  },
-  {
-    "file": "lazio/nettuno/carrefour_2.pdf",
-    "regione": "Lazio",
-    "citta": "Nettuno",
-    "cap": "00048",
-    "catena": "carrefour",
-    "negozio": "Carrefour Market Via Trieste 78",
-    "sha256": "55b8bf8cac0a182eae3001cac9d7a4cfe435726da6c0c044abb0a7b896249355",
-    "byte": 16766282,
-    "scaricato_il": "2026-12-12T19:17:30",
-    "titolo": "Speciale Henkel",
-    "valido_dal": "2026-12-01",
-    "valido_al": "2026-12-12"
   },
   {
     "file": "lazio/nettuno/conad.pdf",
@@ -429,44 +318,6 @@
     "byte": 11967919,
     "scaricato_il": "2026-12-14T20:37:29",
     "titolo": "Volantino 26"
-  },
-  {
-    "file": "lazio/nettuno/lidl.pdf",
-    "regione": "Lazio",
-    "citta": "Nettuno",
-    "cap": "00048",
-    "catena": "lidl",
-    "negozio": "volantino nazionale",
-    "sha256": "e10e34a222a0f07197086f314b6950a3762cf916b51fe5db0f1013bcfeabc8f2",
-    "byte": 31066585,
-    "scaricato_il": "2026-12-11T20:30:35",
-    "valido_dal": "2026-12-10",
-    "valido_al": "2026-12-16",
-    "indirizzo": "https://www.lidl.it/l/it/volantini/offerte-valide-dal-10-12-al-16-12-volantino-settimanale-NAZ/view/flyer/page/1"
-  },
-  {
-    "file": "lazio/nettuno/pam.pdf",
-    "regione": "Lazio",
-    "citta": "Nettuno",
-    "cap": "00048",
-    "catena": "pam",
-    "negozio": "Pam Via Ugo La Malfa 48",
-    "sha256": "8761748a54f3e0edb7e0640e28b8c9b6195c2c3c0f37e45d866348e1335ed1ef",
-    "byte": 6301292,
-    "scaricato_il": "2026-12-12T19:17:19",
-    "titolo": "Offerte valide dal 3 al 16 Dicembre"
-  },
-  {
-    "file": "lazio/nettuno/pam_3.pdf",
-    "regione": "Lazio",
-    "citta": "Nettuno",
-    "cap": "00048",
-    "catena": "pam",
-    "negozio": "Pam Via Ugo La Malfa 48",
-    "sha256": "d08efa95913075b4548672a3e7dc2ba3caede6377a3568f77ab100cfd64331e6",
-    "byte": 9025752,
-    "scaricato_il": "2026-12-12T19:17:19",
-    "titolo": "Offerte valide dal 3 al 16 Dicembre"
   },
   {
     "file": "lazio/nettuno/todis.pdf",
