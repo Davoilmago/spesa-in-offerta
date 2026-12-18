@@ -1,5 +1,5 @@
 --- frame: https://www.lidl.it/c/volantino-lidl/s10018048
-0: tag=A title='Offerte | Lidl Italia' aria-label=None testo='' box={'x': 40, 'y': 23, 'width': 40, 'height': 40}
+0: tag=A title=None aria-label=None testo='' box={'x': 40, 'y': 23, 'width': 40, 'height': 40}
 1: tag=BUTTON title='Cerca' aria-label='Cerca' testo='' box={'x': 1192, 'y': 21, 'width': 44, 'height': 44}
 2: tag=A title=None aria-label='Volantino' testo='' box={'x': 1256, 'y': 31, 'width': 24, 'height': 24}
 3: tag=A title=None aria-label='My Lidl' testo='' box={'x': 1296, 'y': 31, 'width': 24, 'height': 24}
@@ -10,7 +10,7 @@
 8: tag=A title=None aria-label=None testo='Edge' box=None
 9: tag=BUTTON title=None aria-label=None testo='' box=None
 10: tag=BUTTON title=None aria-label=None testo='' box=None
-11: tag=A title='Offerte | Lidl Italia' aria-label=None testo='' box=None
+11: tag=A title=None aria-label=None testo='' box=None
 12: tag=BUTTON title=None aria-label='Close menu' testo='' box=None
 13: tag=A title=None aria-label=None testo='Indietro' box=None
 14: tag=A title=None aria-label=None testo='Cibo e bevande' box=None
