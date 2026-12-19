@@ -1,4 +1,4 @@
 --- frame: https://www.carrefour.it/volantino/supermercato-carrefour-market-latina-via-isonzo-39/2253
 0: tag=A title=None aria-label='Cloudflare, si apre in una nuova scheda' testo='Cloudflare' box={'x': 715.984375, 'y': 866, 'width': 61.25, 'height': 18}
 1: tag=A title=None aria-label='Privacy, si apre in una nuova scheda' testo='Privacy' box={'x': 795.234375, 'y': 866, 'width': 43.453125, 'height': 18}
---- frame: https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/tvksw/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto&cpfb=CqH_m1r1RwjP6DuxHe2hBFmsbVs0jkMH5JkseRIMwA9bv-fywheIYpPTi72QeFuZPYLCmFLlADwsbYdPP9pyAyvvYsXc5CR0Nv7EMhErdNk-64Xt-2ovm0SGq2qhLUtkcfBpt9SgV6Grgv1Gt_1qkuCnYMfqiAauOF2KyUDusb1A2M8y
+--- frame: https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/zu37m/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto&cpfb=CuAsRz7hjOhcd8WkzXl20MXIUC-b-085CBYJam-GXtx3ZYND09cROBDHR7NAzqaIApH4rzenJH_heESTeb4VEKSO44Gfy_R1gPc0EviXvJ8APR5BwmYb4O6MA0oaUovBDhTz7FsUxfCb85tp6iz395PcarJ0-UnPFypTIx4j-hAHchcN
