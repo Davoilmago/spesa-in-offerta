@@ -1,6 +1,6 @@
     volantini nella pagina: [['A27_2026', 'https://www.calameo.com/read/0019400021c3a30d607ec', 'Tigre Amico - Anzio Valido fino al 31 dicembre 2026 Sfoglia volantino'], ['6° pacchetto buoni e fissi 2026', 'https://www.calameo.com/read/0019400029923ca8fe266', 'Tigre Amico - Anzio Valido fino al 31 dicembre 2026 Sfoglia volantino']]
     libro 0019400021c3a30d607ec: pagine=16 key=261209120008-2c59a8915369a0b72f62734608a3c69a svgz visti=8
-    token: _token_=exp=1797623352~acl=%2F261209120008-2c59a8915369a0b72f62734608a3c69a%2F%2A~hmac=a2deccdfad28310542d36da34b3507ff06024b50281675a2a7c3fafd6e7a7cdd
+    token: _token_=exp=1797891018~acl=%2F261209120008-2c59a8915369a0b72f62734608a3c69a%2F%2A~hmac=eb8dcbbe769d31a550a0ac0ee58c52af3dfb8804a77ff216bfc872a15ebbcb1f
     pagine SVG scaricate: 16 (5519 KB)
     inizio svg 1: b'<svg viewBox="0 0 1282 1600" version="1.1" preserveAspectRatio="xMinYMin meet" text-rendering="geometricPrecision" class="p1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><defs><style type="text/css">text{white-space:pre;font-size:16px;font-weight:normal;font-style:normal;fill:none;unicode-bidi:bidi-override}</style></defs><image width="1282" height="1600" preserveAspectRatio="none" xlink:href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBw'
     href esterni svg 1: 0; immagini incorporate: 1

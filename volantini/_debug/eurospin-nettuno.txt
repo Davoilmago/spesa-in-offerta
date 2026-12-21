@@ -1,0 +1,173 @@
+--- frame: https://www.eurospin.com/it-it/volantino-store-eurospin/?url=https%3A%2F%2Fwww.eurospin.it%2Fsmt-digitalflyer%2Fpunti-vendita%2Fnettuno%3FSHOPPING_LIST_VISIBLE%3Dfalse%26CLOSE_BUTTON_VISIBLE%3Dfalse%26PRE_OPEN_PANEL_STORE_SELECTOR%3Dfalse
+0: tag=A title=None aria-label=None testo='Passa al contenuto principale' box={'x': 16, 'y': -51, 'width': 326, 'height': 51}
+1: tag=BUTTON title=None aria-label=None testo='Italy |it' box=None
+2: tag=A title=None aria-label=None testo='Italy\n                        \n         ' box=None
+3: tag=A title=None aria-label=None testo='Malta\n                        \n         ' box=None
+4: tag=A title=None aria-label=None testo='Croatia\n                        \n       ' box=None
+5: tag=A title=None aria-label=None testo='Le nostre offerte' box={'x': 16, 'y': 8, 'width': 118, 'height': 41}
+6: tag=A title=None aria-label=None testo='Ricette' box={'x': 158, 'y': 8, 'width': 50, 'height': 41}
+7: tag=A title=None aria-label=None testo='Compra Online' box={'x': 232, 'y': 8, 'width': 107, 'height': 41}
+8: tag=A title=None aria-label=None testo='Seleziona il tuo negozio' box={'x': 939, 'y': 18, 'width': 191, 'height': 21}
+9: tag=BUTTON title=None aria-label=None testo='Il tuo negozio:' box=None
+10: tag=BUTTON title=None aria-label=None testo='Seleziona il tuo negozio' box=None
+11: tag=A title=None aria-label=None testo='Contatti' box={'x': 1163, 'y': 18, 'width': 87, 'height': 21}
+12: tag=BUTTON title=None aria-label=None testo='Italy |\nIT' box={'x': 1283, 'y': 14, 'width': 101, 'height': 29}
+13: tag=A title=None aria-label=None testo='' box={'x': 1147, 'y': 47, 'width': 237, 'height': 61}
+14: tag=A title=None aria-label=None testo='' box={'x': 1147, 'y': 109, 'width': 237, 'height': 61}
+15: tag=A title=None aria-label=None testo='' box={'x': 1147, 'y': 171, 'width': 237, 'height': 61}
+16: tag=A title=None aria-label=None testo='' box={'x': 16, 'y': 73, 'width': 56.5, 'height': 56}
+17: tag=A title=None aria-label=None testo='Volantino' box={'x': 104.5, 'y': 81, 'width': 75, 'height': 40}
+18: tag=A title=None aria-label=None testo='Prodotti' box={'x': 211.5, 'y': 81, 'width': 64, 'height': 40}
+19: tag=BUTTON title=None aria-label=None testo='I nostri marchi' box={'x': 307.5, 'y': 81, 'width': 137, 'height': 40}
+20: tag=A title=None aria-label=None testo='' box={'x': 323.5, 'y': 169, 'width': 168, 'height': 21}
+21: tag=A title=None aria-label=None testo='' box={'x': 323.5, 'y': 200, 'width': 168, 'height': 21}
+22: tag=A title=None aria-label=None testo='' box={'x': 323.5, 'y': 231, 'width': 168, 'height': 21}
+23: tag=A title=None aria-label=None testo='' box={'x': 323.5, 'y': 262, 'width': 168, 'height': 21}
+24: tag=A title=None aria-label=None testo='' box={'x': 323.5, 'y': 293, 'width': 168, 'height': 21}
+25: tag=A title=None aria-label=None testo='' box={'x': 323.5, 'y': 324, 'width': 168, 'height': 21}
+26: tag=A title=None aria-label=None testo='' box={'x': 323.5, 'y': 369, 'width': 147, 'height': 20}
+27: tag=BUTTON title=None aria-label=None testo='Eurospin Family' box={'x': 476.5, 'y': 81, 'width': 146, 'height': 40}
+28: tag=A title=None aria-label=None testo='' box={'x': 492.5, 'y': 169, 'width': 168, 'height': 21}
+29: tag=A title=None aria-label=None testo='' box={'x': 492.5, 'y': 200, 'width': 168, 'height': 21}
+30: tag=A title=None aria-label=None testo='' box={'x': 492.5, 'y': 231, 'width': 168, 'height': 21}
+31: tag=A title=None aria-label=None testo='' box={'x': 492.5, 'y': 276, 'width': 154, 'height': 20}
+32: tag=BUTTON title=None aria-label=None testo='Gruppo Eurospin' box={'x': 654.5, 'y': 81, 'width': 156, 'height': 40}
+33: tag=A title=None aria-label=None testo='' box={'x': 670.5, 'y': 169, 'width': 168, 'height': 21}
+34: tag=A title=None aria-label=None testo='' box={'x': 670.5, 'y': 200, 'width': 168, 'height': 21}
+35: tag=A title=None aria-label=None testo='' box={'x': 670.5, 'y': 231, 'width': 168, 'height': 21}
+36: tag=A title=None aria-label=None testo='' box={'x': 670.5, 'y': 262, 'width': 168, 'height': 21}
+37: tag=A title=None aria-label=None testo='' box={'x': 670.5, 'y': 307, 'width': 161, 'height': 20}
+38: tag=A title=None aria-label=None testo='Scopri Amo Essere' box={'x': 842.5, 'y': 81.046875, 'width': 222, 'height': 39.90625}
+39: tag=BUTTON title=None aria-label='Ricerca' testo='' box={'x': 1229, 'y': 81, 'width': 40, 'height': 40}
+40: tag=BUTTON title=None aria-label='Chiudi' testo='' box=None
+41: tag=BUTTON title=None aria-label='Cancella ricerca' testo='' box=None
+42: tag=BUTTON title=None aria-label=None testo='Cerca' box=None
+43: tag=BUTTON title=None aria-label=None testo='Cancella' box=None
+44: tag=A title=None aria-label=None testo='Volantino' box=None
+45: tag=A title=None aria-label=None testo='Contatti' box=None
+46: tag=A title=None aria-label='Accedi' testo='Accedi' box={'x': 1277, 'y': 82.5, 'width': 107, 'height': 37}
+47: tag=BUTTON title=None aria-label='Menu account' testo='' box=None
+48: tag=BUTTON title=None aria-label='Chiudi menu' testo='' box=None
+49: tag=A title=None aria-label=None testo='Dettaglio profilosi apre in una nuova sc' box=None
+50: tag=A title=None aria-label=None testo='Soglie e Omaggi' box=None
+51: tag=A title=None aria-label=None testo='Liste della spesa' box=None
+52: tag=A title=None aria-label=None testo='Storico Spese' box=None
+53: tag=A title=None aria-label=None testo='Il tuo ricettario' box=None
+54: tag=A title=None aria-label=None testo='Punto vendita e volantino' box=None
+55: tag=A title=None aria-label=None testo='Contatta assistenza' box=None
+56: tag=BUTTON title=None aria-label='Mostra QR code' testo='Il tuo QR Code' box=None
+57: tag=A title=None aria-label=None testo="Usa l'App Eurospin Family\n              " box=None
+58: tag=BUTTON title=None aria-label=None testo='Esci' box=None
+59: tag=BUTTON title=None aria-label='Indietro' testo='' box=None
+60: tag=BUTTON title=None aria-label='Toggle mobile menu' testo='' box=None
+61: tag=A title=None aria-label=None testo='' box=None
+62: tag=BUTTON title=None aria-label='Close menu' testo='' box=None
+63: tag=A title=None aria-label=None testo='Volantino' box=None
+64: tag=A title=None aria-label=None testo='Prodotti' box=None
+65: tag=BUTTON title=None aria-label=None testo='I nostri marchi' box=None
+66: tag=A title=None aria-label=None testo='Pascoli Italiani' box=None
+67: tag=A title=None aria-label=None testo='Tre Mulini' box=None
+68: tag=A title=None aria-label=None testo='Ondina' box=None
+69: tag=A title=None aria-label=None testo='Land' box=None
+70: tag=A title=None aria-label=None testo='Delizie dal Sole' box=None
+71: tag=A title=None aria-label=None testo='Dolciando' box=None
+72: tag=A title=None aria-label=None testo='Scopri I nostri marchi' box=None
+73: tag=BUTTON title=None aria-label=None testo='Eurospin Family' box=None
+74: tag=A title=None aria-label=None testo='Per te' box=None
+75: tag=A title=None aria-label=None testo='Regolamento' box=None
+76: tag=A title=None aria-label=None testo='Faq' box=None
+77: tag=A title=None aria-label=None testo='Scopri Eurospin Family' box=None
+78: tag=BUTTON title=None aria-label=None testo='Gruppo Eurospin' box=None
+79: tag=A title=None aria-label=None testo='Chi siamo' box=None
+--- frame: https://www.eurospin.com/it-it/
+0: tag=A title=None aria-label=None testo='Passa al contenuto principale' box={'x': 16, 'y': -499, 'width': 326, 'height': 51}
+1: tag=BUTTON title=None aria-label=None testo='Italy |it' box=None
+2: tag=A title=None aria-label=None testo='Italy\n                        \n         ' box=None
+3: tag=A title=None aria-label=None testo='Malta\n                        \n         ' box=None
+4: tag=A title=None aria-label=None testo='Croatia\n                        \n       ' box=None
+5: tag=A title=None aria-label=None testo='Le nostre offerte' box={'x': 16, 'y': -440, 'width': 118, 'height': 41}
+6: tag=A title=None aria-label=None testo='Ricette' box={'x': 158, 'y': -440, 'width': 50, 'height': 41}
+7: tag=A title=None aria-label=None testo='Compra Online' box={'x': 232, 'y': -440, 'width': 107, 'height': 41}
+8: tag=A title=None aria-label=None testo='Seleziona il tuo negozio' box={'x': 939, 'y': -430, 'width': 191, 'height': 21}
+9: tag=BUTTON title=None aria-label=None testo='Il tuo negozio:' box=None
+10: tag=BUTTON title=None aria-label=None testo='Seleziona il tuo negozio' box=None
+11: tag=A title=None aria-label=None testo='Contatti' box={'x': 1163, 'y': -430, 'width': 87, 'height': 21}
+12: tag=BUTTON title=None aria-label=None testo='Italy |\nIT' box={'x': 1283, 'y': -434, 'width': 101, 'height': 29}
+13: tag=A title=None aria-label=None testo='' box={'x': 1147, 'y': -401, 'width': 237, 'height': 61}
+14: tag=A title=None aria-label=None testo='' box={'x': 1147, 'y': -339, 'width': 237, 'height': 61}
+15: tag=A title=None aria-label=None testo='' box={'x': 1147, 'y': -277, 'width': 237, 'height': 61}
+16: tag=A title=None aria-label=None testo='' box={'x': 16, 'y': -375, 'width': 56.5, 'height': 56}
+17: tag=A title=None aria-label=None testo='Volantino' box={'x': 104.5, 'y': -367, 'width': 75, 'height': 40}
+18: tag=A title=None aria-label=None testo='Prodotti' box={'x': 211.5, 'y': -367, 'width': 64, 'height': 40}
+19: tag=BUTTON title=None aria-label=None testo='I nostri marchi' box={'x': 307.5, 'y': -367, 'width': 137, 'height': 40}
+20: tag=A title=None aria-label=None testo='' box={'x': 323.5, 'y': -279, 'width': 168, 'height': 21}
+21: tag=A title=None aria-label=None testo='' box={'x': 323.5, 'y': -248, 'width': 168, 'height': 21}
+22: tag=A title=None aria-label=None testo='' box={'x': 323.5, 'y': -217, 'width': 168, 'height': 21}
+23: tag=A title=None aria-label=None testo='' box={'x': 323.5, 'y': -186, 'width': 168, 'height': 21}
+24: tag=A title=None aria-label=None testo='' box={'x': 323.5, 'y': -155, 'width': 168, 'height': 21}
+25: tag=A title=None aria-label=None testo='' box={'x': 323.5, 'y': -124, 'width': 168, 'height': 21}
+26: tag=A title=None aria-label=None testo='' box={'x': 323.5, 'y': -79, 'width': 147, 'height': 20}
+27: tag=BUTTON title=None aria-label=None testo='Eurospin Family' box={'x': 476.5, 'y': -367, 'width': 146, 'height': 40}
+28: tag=A title=None aria-label=None testo='' box={'x': 492.5, 'y': -279, 'width': 168, 'height': 21}
+29: tag=A title=None aria-label=None testo='' box={'x': 492.5, 'y': -248, 'width': 168, 'height': 21}
+30: tag=A title=None aria-label=None testo='' box={'x': 492.5, 'y': -217, 'width': 168, 'height': 21}
+31: tag=A title=None aria-label=None testo='' box={'x': 492.5, 'y': -172, 'width': 154, 'height': 20}
+32: tag=BUTTON title=None aria-label=None testo='Gruppo Eurospin' box={'x': 654.5, 'y': -367, 'width': 156, 'height': 40}
+33: tag=A title=None aria-label=None testo='' box={'x': 670.5, 'y': -279, 'width': 168, 'height': 21}
+34: tag=A title=None aria-label=None testo='' box={'x': 670.5, 'y': -248, 'width': 168, 'height': 21}
+35: tag=A title=None aria-label=None testo='' box={'x': 670.5, 'y': -217, 'width': 168, 'height': 21}
+36: tag=A title=None aria-label=None testo='' box={'x': 670.5, 'y': -186, 'width': 168, 'height': 21}
+37: tag=A title=None aria-label=None testo='' box={'x': 670.5, 'y': -141, 'width': 161, 'height': 20}
+38: tag=A title=None aria-label=None testo='Scopri Amo Essere' box={'x': 842.5, 'y': -366.953125, 'width': 222, 'height': 39.90625}
+39: tag=BUTTON title=None aria-label='Ricerca' testo='' box={'x': 1229, 'y': -367, 'width': 40, 'height': 40}
+40: tag=BUTTON title=None aria-label='Chiudi' testo='' box=None
+41: tag=BUTTON title=None aria-label='Cancella ricerca' testo='' box=None
+42: tag=BUTTON title=None aria-label=None testo='Cerca' box=None
+43: tag=BUTTON title=None aria-label=None testo='Cancella' box=None
+44: tag=A title=None aria-label=None testo='Volantino' box=None
+45: tag=A title=None aria-label=None testo='Contatti' box=None
+46: tag=A title=None aria-label='Accedi' testo='Accedi' box={'x': 1277, 'y': -365.5, 'width': 107, 'height': 37}
+47: tag=BUTTON title=None aria-label='Menu account' testo='' box=None
+48: tag=BUTTON title=None aria-label='Chiudi menu' testo='' box=None
+49: tag=A title=None aria-label=None testo='Dettaglio profilosi apre in una nuova sc' box=None
+50: tag=A title=None aria-label=None testo='Soglie e Omaggi' box=None
+51: tag=A title=None aria-label=None testo='Liste della spesa' box=None
+52: tag=A title=None aria-label=None testo='Storico Spese' box=None
+53: tag=A title=None aria-label=None testo='Il tuo ricettario' box=None
+54: tag=A title=None aria-label=None testo='Punto vendita e volantino' box=None
+55: tag=A title=None aria-label=None testo='Contatta assistenza' box=None
+56: tag=BUTTON title=None aria-label='Mostra QR code' testo='Il tuo QR Code' box=None
+57: tag=A title=None aria-label=None testo="Usa l'App Eurospin Family\n              " box=None
+58: tag=BUTTON title=None aria-label=None testo='Esci' box=None
+59: tag=BUTTON title=None aria-label='Indietro' testo='' box=None
+60: tag=BUTTON title=None aria-label='Toggle mobile menu' testo='' box=None
+61: tag=A title=None aria-label=None testo='' box=None
+62: tag=BUTTON title=None aria-label='Close menu' testo='' box=None
+63: tag=A title=None aria-label=None testo='Volantino' box=None
+64: tag=A title=None aria-label=None testo='Prodotti' box=None
+65: tag=BUTTON title=None aria-label=None testo='I nostri marchi' box=None
+66: tag=A title=None aria-label=None testo='Pascoli Italiani' box=None
+67: tag=A title=None aria-label=None testo='Tre Mulini' box=None
+68: tag=A title=None aria-label=None testo='Ondina' box=None
+69: tag=A title=None aria-label=None testo='Land' box=None
+70: tag=A title=None aria-label=None testo='Delizie dal Sole' box=None
+71: tag=A title=None aria-label=None testo='Dolciando' box=None
+72: tag=A title=None aria-label=None testo='Scopri I nostri marchi' box=None
+73: tag=BUTTON title=None aria-label=None testo='Eurospin Family' box=None
+74: tag=A title=None aria-label=None testo='Per te' box=None
+75: tag=A title=None aria-label=None testo='Regolamento' box=None
+76: tag=A title=None aria-label=None testo='Faq' box=None
+77: tag=A title=None aria-label=None testo='Scopri Eurospin Family' box=None
+78: tag=BUTTON title=None aria-label=None testo='Gruppo Eurospin' box=None
+79: tag=A title=None aria-label=None testo='Chi siamo' box=None
+--- frame: https://js.refiner.io/v001/render/index.html
+--- frame: https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LcpC-UtAAAAAPE1E5VYUyQf-WIzXVnH-9EP2P-b&co=aHR0cHM6Ly93d3cuZXVyb3NwaW4uY29tOjQ0Mw..&hl=it&v=HzvUlBBhftrPtgXS-eyBM8Au&theme=light&size=normal&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=fxk4t059tafu
+--- frame: about:blank
+--- frame: about:blank
+--- frame: https://www.google.com/recaptcha/api2/bframe?hl=it&v=HzvUlBBhftrPtgXS-eyBM8Au&k=6LcpC-UtAAAAAPE1E5VYUyQf-WIzXVnH-9EP2P-b&bft=0dAIVhkDFIeznOS0LdOVfeHlqIkcIRagANqiTLBNmx9xdB18xspboy1aN0kNAoCeEM0gqS8Ce5pt0pWcq_81pS3151O8cT9aK_qw
+--- frame: about:blank
+--- frame: https://js.refiner.io/v001/render/index.html
+--- frame: https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LcpC-UtAAAAAPE1E5VYUyQf-WIzXVnH-9EP2P-b&co=aHR0cHM6Ly93d3cuZXVyb3NwaW4uY29tOjQ0Mw..&hl=it&v=HzvUlBBhftrPtgXS-eyBM8Au&theme=light&size=normal&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=udirni4grw7q
+--- frame: about:blank
+--- frame: about:blank
+--- frame: https://www.google.com/recaptcha/api2/bframe?hl=it&v=HzvUlBBhftrPtgXS-eyBM8Au&k=6LcpC-UtAAAAAPE1E5VYUyQf-WIzXVnH-9EP2P-b&bft=0dAIVhkDFcCi37NOE2mSDhvMBJ9CZwvU1QdkfvOxY8xaie11BiXNqxDkGQ12-Vti8NMcetUyi3DVbjGt7rquLG3VB7ciFI8jAWgA
