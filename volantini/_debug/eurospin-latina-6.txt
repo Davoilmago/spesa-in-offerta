@@ -161,14 +161,12 @@
 78: tag=BUTTON title=None aria-label=None testo='Gruppo Eurospin' box=None
 79: tag=A title=None aria-label=None testo='Chi siamo' box=None
 --- frame: https://js.refiner.io/v001/render/index.html
---- frame: https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LcpC-UtAAAAAPE1E5VYUyQf-WIzXVnH-9EP2P-b&co=aHR0cHM6Ly93d3cuZXVyb3NwaW4uY29tOjQ0Mw..&hl=it&v=HzvUlBBhftrPtgXS-eyBM8Au&theme=light&size=normal&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=o6wiqngou5vu
+--- frame: https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LcpC-UtAAAAAPE1E5VYUyQf-WIzXVnH-9EP2P-b&co=aHR0cHM6Ly93d3cuZXVyb3NwaW4uY29tOjQ0Mw..&hl=it&v=HzvUlBBhftrPtgXS-eyBM8Au&theme=light&size=normal&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=uo01mo9i92si
 --- frame: about:blank
 --- frame: about:blank
---- frame: https://www.google.com/recaptcha/api2/bframe?hl=it&v=HzvUlBBhftrPtgXS-eyBM8Au&k=6LcpC-UtAAAAAPE1E5VYUyQf-WIzXVnH-9EP2P-b&bft=0dAIVhkDGPS0a2LC-dBaZKa8ZtwPqzwkfYSDLQJY77sO9TEVR7VOEVySNI-oP4uZ09R4JQl_Q-Jo7EFF_P1eU7-ypZJI1LXWikOw
---- frame: about:blank
+--- frame: https://www.google.com/recaptcha/api2/bframe?hl=it&v=HzvUlBBhftrPtgXS-eyBM8Au&k=6LcpC-UtAAAAAPE1E5VYUyQf-WIzXVnH-9EP2P-b&bft=0dAIVhkDGwuzNJLmo3sd_bmeO7B6rxoTntUddHSV-rFUU3pswAg124TqxQ06FqbyJsJ3HQqlYI4aNSzla9pvtzvqMO_Zcz1bEi1g
 --- frame: https://js.refiner.io/v001/render/index.html
---- frame: https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LcpC-UtAAAAAPE1E5VYUyQf-WIzXVnH-9EP2P-b&co=aHR0cHM6Ly93d3cuZXVyb3NwaW4uY29tOjQ0Mw..&hl=it&v=HzvUlBBhftrPtgXS-eyBM8Au&theme=light&size=normal&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=s4lgumitxfug
+--- frame: https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LcpC-UtAAAAAPE1E5VYUyQf-WIzXVnH-9EP2P-b&co=aHR0cHM6Ly93d3cuZXVyb3NwaW4uY29tOjQ0Mw..&hl=it&v=HzvUlBBhftrPtgXS-eyBM8Au&theme=light&size=normal&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=hte7pjskxhqu
 --- frame: about:blank
 --- frame: about:blank
---- frame: https://www.google.com/recaptcha/api2/bframe?hl=it&v=HzvUlBBhftrPtgXS-eyBM8Au&k=6LcpC-UtAAAAAPE1E5VYUyQf-WIzXVnH-9EP2P-b&bft=0dAIVhkDENv8W3XpbDBpfuoZ7DSKFDfo_7JXpTbZNcZ1vewIuRqwm90KGfPGPSOexsKwwsJ8eBoq05ZKGiOA0vPyPVX8WcGd3LOw
---- frame: about:blank
+--- frame: https://www.google.com/recaptcha/api2/bframe?hl=it&v=HzvUlBBhftrPtgXS-eyBM8Au&k=6LcpC-UtAAAAAPE1E5VYUyQf-WIzXVnH-9EP2P-b&bft=0dAIVhkDGAKTUE1iCbi01uublaQhLW_VDtTbE9HIN3CGs7UEIsJBVxibLAr4MXIfzUKcyPuGio09JxUsgeWpOZCeGSaYBkwhKV9Q
