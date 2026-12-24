@@ -1,0 +1,48 @@
+--- frame: https://www.pampanorama.it/punti-vendita
+0: tag=A title=None aria-label=None testo='Vai al contenuto principale' box={'x': -1, 'y': -1, 'width': 1, 'height': 1}
+1: tag=BUTTON title=None aria-label='Apri menu' testo='' box={'x': 84.75, 'y': 15.75, 'width': 36, 'height': 36}
+2: tag=A title=None aria-label=None testo='Negozi' box={'x': 138.75, 'y': 24.75, 'width': 69.75, 'height': 18}
+3: tag=A title=None aria-label=None testo='Lavora con noi' box={'x': 231, 'y': 24.75, 'width': 122.75, 'height': 18}
+4: tag=A title=None aria-label='Home' testo='' box={'x': 550, 'y': -1.078125, 'width': 300, 'height': 69.671875}
+5: tag=BUTTON title=None aria-label='Accedi' testo='' box=None
+6: tag=BUTTON title=None aria-label='Search' testo='' box={'x': 1072.09375, 'y': 15.75, 'width': 36, 'height': 36}
+7: tag=A title=None aria-label=None testo='Assistenza' box={'x': 1126.09375, 'y': 24.75, 'width': 93.75, 'height': 18}
+8: tag=BUTTON title=None aria-label=None testo='Accedi' box={'x': 1237.84375, 'y': 15.75, 'width': 77.40625, 'height': 36}
+9: tag=A title=None aria-label=None testo='Home' box={'x': 87, 'y': 85.5, 'width': 38, 'height': 22.5}
+10: tag=A title=None aria-label=None testo='Emilia-Romagna\n33 punti vendita\nBologna\n' box={'x': 87, 'y': 271.6875, 'width': 396.65625, 'height': 142.609375}
+11: tag=A title=None aria-label=None testo='Friuli Venezia Giulia\n12 punti vendita\nP' box={'x': 501.65625, 'y': 271.6875, 'width': 396.671875, 'height': 142.609375}
+12: tag=A title=None aria-label=None testo='Lazio\n85 punti vendita\nFrosinone\nLatina\n' box={'x': 916.328125, 'y': 271.6875, 'width': 396.65625, 'height': 142.609375}
+13: tag=A title=None aria-label=None testo='Liguria\n17 punti vendita\nGenova\nLa Spezi' box={'x': 87, 'y': 432.296875, 'width': 396.65625, 'height': 142.609375}
+14: tag=A title=None aria-label=None testo='Lombardia\n57 punti vendita\nAlessandria\nB' box={'x': 501.65625, 'y': 432.296875, 'width': 396.671875, 'height': 142.609375}
+15: tag=A title=None aria-label=None testo='Piemonte\n44 punti vendita\nAsti\nTorino\nVe' box={'x': 916.328125, 'y': 432.296875, 'width': 396.65625, 'height': 142.609375}
+16: tag=A title=None aria-label=None testo='Reggio Emilia\n3 punti vendita\nCastellara' box={'x': 87, 'y': 592.90625, 'width': 396.65625, 'height': 142.609375}
+17: tag=A title=None aria-label=None testo='Toscana\n45 punti vendita\nArezzo\nFirenze\n' box={'x': 501.65625, 'y': 592.90625, 'width': 396.671875, 'height': 142.609375}
+18: tag=A title=None aria-label=None testo='Trentino-Alto Adige/Südtirol\n1 punto ven' box={'x': 916.328125, 'y': 592.90625, 'width': 396.65625, 'height': 142.609375}
+19: tag=A title=None aria-label=None testo='Umbria\n7 punti vendita\nPerugia\nTerni' box={'x': 87, 'y': 753.515625, 'width': 396.65625, 'height': 142.609375}
+20: tag=A title=None aria-label=None testo='Veneto\n41 punti vendita\nPadova\nTreviso\nu' box={'x': 501.65625, 'y': 753.515625, 'width': 396.671875, 'height': 142.609375}
+21: tag=BUTTON title=None aria-label=None testo='Pam Panorama' box=None
+22: tag=A title=None aria-label=None testo="L'azienda" box={'x': 87, 'y': 1437.5, 'width': 58, 'height': 21}
+23: tag=A title=None aria-label=None testo='Chi siamo' box={'x': 87, 'y': 1464.5, 'width': 60, 'height': 21}
+24: tag=A title=None aria-label=None testo='La nostra storia' box={'x': 87, 'y': 1491.5, 'width': 94, 'height': 21}
+25: tag=A title=None aria-label=None testo='Volantini' box={'x': 87, 'y': 1518.5, 'width': 53, 'height': 21}
+26: tag=A title=None aria-label=None testo='Negozi' box={'x': 87, 'y': 1545.5, 'width': 43, 'height': 21}
+27: tag=A title=None aria-label='Facebook (apre in una nuova finestra)' testo='' box={'x': 87, 'y': 1609, 'width': 40.5, 'height': 40.5}
+28: tag=A title=None aria-label='Instagram (apre in una nuova finestra)' testo='' box={'x': 136.5, 'y': 1609, 'width': 40.5, 'height': 40.5}
+29: tag=A title=None aria-label='YouTube (apre in una nuova finestra)' testo='' box={'x': 186, 'y': 1609, 'width': 40.5, 'height': 40.5}
+30: tag=BUTTON title=None aria-label=None testo='Informazioni e Contatti' box=None
+31: tag=A title=None aria-label=None testo='Lavora con noi' box={'x': 507.65625, 'y': 1437.5, 'width': 90, 'height': 21}
+32: tag=A title=None aria-label=None testo='Assistenza' box={'x': 507.65625, 'y': 1464.5, 'width': 66, 'height': 21}
+33: tag=A title=None aria-label=None testo='Area stampa' box={'x': 507.65625, 'y': 1491.5, 'width': 77, 'height': 21}
+34: tag=A title=None aria-label=None testo='Provvedimenti e richiami' box={'x': 507.65625, 'y': 1518.5, 'width': 151, 'height': 21}
+35: tag=A title=None aria-label=None testo='Accedi al portale fornitori' box={'x': 507.65625, 'y': 1595.5, 'width': 384.671875, 'height': 22.5}
+36: tag=BUTTON title=None aria-label=None testo='Pam Perte Plus e Carta Per Te' box=None
+37: tag=A title=None aria-label=None testo='Scopri Pam Perte Plus' box={'x': 928.328125, 'y': 1437.5, 'width': 138, 'height': 21}
+38: tag=A title=None aria-label=None testo='Richiedi ora la tua Carta Per Te' box={'x': 928.328125, 'y': 1464.5, 'width': 189, 'height': 21}
+39: tag=A title=None aria-label='Scarica su App Store (apre in una nuova finestra)' testo='' box={'x': 928.328125, 'y': 1546, 'width': 148, 'height': 49.46875}
+40: tag=A title=None aria-label='Disponibile su Google Play (apre in una nuova finestra)' testo='' box={'x': 928.328125, 'y': 1604.46875, 'width': 148, 'height': 43.84375}
+41: tag=A title=None aria-label='Modello Organizzativo (apre in una nuova finestra, PDF)' testo='Modello Organizzativo' box={'x': 398.5, 'y': 1695.5, 'width': 139, 'height': 17.984375}
+42: tag=A title=None aria-label='Codice Etico (apre in una nuova finestra, PDF)' testo='Codice Etico' box={'x': 560, 'y': 1695.5, 'width': 83, 'height': 17.984375}
+43: tag=A title=None aria-label=None testo='Legal e Privacy' box={'x': 665.5, 'y': 1695.5, 'width': 82, 'height': 17.984375}
+44: tag=A title=None aria-label=None testo='Whistleblowing' box={'x': 770, 'y': 1695.5, 'width': 87, 'height': 17.984375}
+45: tag=BUTTON title=None aria-label=None testo='Gestisci opzioni cookie' box={'x': 879.5, 'y': 1695.5, 'width': 122, 'height': 17.984375}
+46: tag=A title=None aria-label=None testo='Fornace' box={'x': 715.5, 'y': 1876.40625, 'width': 42, 'height': 18}

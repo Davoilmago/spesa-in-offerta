@@ -1,0 +1,4 @@
+--- frame: https://www.carrefour.it/volantino/supermercato-carrefour-market-latina-via-isonzo-39/2253
+0: tag=A title=None aria-label='Cloudflare, si apre in una nuova scheda' testo='Cloudflare' box={'x': 715.984375, 'y': 866, 'width': 61.25, 'height': 18}
+1: tag=A title=None aria-label='Privacy, si apre in una nuova scheda' testo='Privacy' box={'x': 795.234375, 'y': 866, 'width': 43.453125, 'height': 18}
+--- frame: https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/rvxa8/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto&cpfb=ClHmxziPxHOc0Fs4pkiCsJSaF19MpKFtfE7GPdxgRqJAw7DJ82GvHcPhvsogDqBE7wcHZeRNr2CH_nhXPebhxIbgvyWW13cfZAkZAUwX-V6js2QCJF4xlpUcXVTxaHuoV1rBmxgU1pyKOwAfiP_QV_Vaj68J1x6Iyn33LAH4Ra7hjl1L

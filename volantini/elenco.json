@@ -68,7 +68,7 @@
     "negozio": "Crai Via delle Cinque Miglia 58/60",
     "sha256": "57a346b1a22ad580e136ec32d326af14dd2de96f23ace8f29b46d344f8e68d53",
     "byte": 6488315,
-    "scaricato_il": "2026-12-21T11:28:44",
+    "scaricato_il": "2026-12-24T11:07:24",
     "titolo": "Volantino Crai",
     "indirizzo": "https://strapi.crai.it/uploads/LR_AP_28_EXTRA_BASE_TIRRENO_2d046593cd.pdf"
   },
@@ -79,9 +79,9 @@
     "cap": "00042",
     "catena": "deco",
     "negozio": "Decò Via di Valle Schioia 67",
-    "sha256": "ce56e913deb63c5a23bf2842fe8aa94fa82ea0ae84f27cfd7ba6af70be0d2b0e",
+    "sha256": "858f8d7e1b9f4191837f62c2e4e9fdeb2d5a48cadba6d89ddd6fed15dcba6a7c",
     "byte": 15960341,
-    "scaricato_il": "2026-12-21T11:27:59",
+    "scaricato_il": "2026-12-24T11:06:30",
     "titolo": "Volantino Decò",
     "indirizzo": "https://deco.volantinopiu.com/ws/pv003499.php"
   },
@@ -94,7 +94,7 @@
     "negozio": "iN's Mercato Via di Villa Claudia 7",
     "sha256": "dcad02a574dea66d7963ea79fad5b315619a25e8c697912dc0ea85e933aa8c64",
     "byte": 11967919,
-    "scaricato_il": "2026-12-22T10:59:54",
+    "scaricato_il": "2026-12-24T11:05:56",
     "titolo": "Volantino 26"
   },
   {
@@ -106,7 +106,7 @@
     "negozio": "MD Via Goldoni 62",
     "sha256": "5f86fdd34f3e9371c6f7e773cf193fb7fe670e6a6fa9b0ec11b00c07706cca8e",
     "byte": 26253008,
-    "scaricato_il": "2026-12-21T11:27:06",
+    "scaricato_il": "2026-12-24T11:05:36",
     "titolo": "Volantino MD",
     "indirizzo": "https://www.1leadermarketing.it/volantino/volantino.pdf"
   },
@@ -117,9 +117,9 @@
     "cap": "00042",
     "catena": "tigre",
     "negozio": "Tigre Amico Via Matteotti 18",
-    "sha256": "de0baaf4bea95e59472e88838aca615108f504a3fc1b911fb5c1573e1db40491",
+    "sha256": "ac15a75ca6a5429643c5fbf2befe9e93a697890439066b02eb5c02aee09c5d07",
     "byte": 4053114,
-    "scaricato_il": "2026-12-21T11:28:26",
+    "scaricato_il": "2026-12-24T11:07:05",
     "titolo": "Volantino Tigre Amico A27_2026",
     "indirizzo": "https://www.calameo.com/read/0019400021c3a30d607ec"
   },
@@ -132,7 +132,7 @@
     "negozio": "volantino Lazio",
     "sha256": "972981ab6d914365e5d4492695d33b30350e7067f744224a58bbb2e0fa657d86",
     "byte": 11915352,
-    "scaricato_il": "2026-12-18T10:12:41",
+    "scaricato_il": "2026-12-24T11:05:25",
     "indirizzo": "https://www.todis.it/volantini/lazio/"
   },
   {
@@ -204,7 +204,7 @@
     "negozio": "Dpiù Borgo Sabotino, Via G. Bortolotti 3",
     "sha256": "733f5710c5e9ec1116721e459c28a77f04536df97cd766c120e4fc91a86a4f92",
     "byte": 4169400,
-    "scaricato_il": "2026-12-21T11:44:38",
+    "scaricato_il": "2026-12-24T11:12:09",
     "titolo": "Volantino Dpiù",
     "indirizzo": "https://www.d-piu.com/flyer/flyer-1.pdf",
     "valido_dal": "2026-12-14",
@@ -217,9 +217,9 @@
     "cap": "04100",
     "catena": "elite",
     "negozio": "Elite Via Priverno 28",
-    "sha256": "aa0bbd860987796c73de36f6d1662f90ada136c129aa6a8c8f0bec1615e411a3",
-    "byte": 6016763,
-    "scaricato_il": "2026-12-21T11:44:22",
+    "sha256": "a59fefb3c7e59866a32a9e310e8b7d5cfed10136b82ec485dbbe3f8fba488d46",
+    "byte": 6016808,
+    "scaricato_il": "2026-12-24T11:10:36",
     "titolo": "Buone Feste",
     "indirizzo": "https://superelite.it/promozioni/buone-feste",
     "valido_dal": "2026-12-11",
@@ -264,7 +264,7 @@
     "negozio": "MD Viale Le Corbusier snc",
     "sha256": "5f86fdd34f3e9371c6f7e773cf193fb7fe670e6a6fa9b0ec11b00c07706cca8e",
     "byte": 26253008,
-    "scaricato_il": "2026-12-21T11:28:53",
+    "scaricato_il": "2026-12-24T11:09:24",
     "titolo": "Volantino MD",
     "indirizzo": "https://www.1leadermarketing.it/volantino/volantino.pdf"
   },
@@ -277,7 +277,7 @@
     "negozio": "volantino Lazio",
     "sha256": "972981ab6d914365e5d4492695d33b30350e7067f744224a58bbb2e0fa657d86",
     "byte": 11915352,
-    "scaricato_il": "2026-12-18T10:16:53",
+    "scaricato_il": "2026-12-24T11:09:13",
     "indirizzo": "https://www.todis.it/volantini/lazio/"
   },
   {
@@ -323,9 +323,9 @@
     "cap": "00048",
     "catena": "elite",
     "negozio": "Elite Via De Gasperi 14",
-    "sha256": "f475074898aacf273cca6d60cbc49259df422430017baa2705f8e05f15209c4f",
-    "byte": 6016826,
-    "scaricato_il": "2026-12-21T11:47:05",
+    "sha256": "8651dcb038f32b61217dc243e98436795aecaf85381e2558a708d46bb5993d54",
+    "byte": 6016761,
+    "scaricato_il": "2026-12-24T11:13:13",
     "titolo": "Buone Feste",
     "indirizzo": "https://superelite.it/promozioni/buone-feste",
     "valido_dal": "2026-12-11",
@@ -338,9 +338,9 @@
     "cap": "00048",
     "catena": "elite",
     "negozio": "Elite Via De Gasperi 14",
-    "sha256": "901f5a1d68fcebe487491310c5471718197455d3aa66f43a9d3c595e947c7cb6",
-    "byte": 2759172,
-    "scaricato_il": "2026-12-21T11:47:05",
+    "sha256": "c252a5d3f8f58decc81f11d4d0f18dbc8c22f8301c9f09fb95db73b156eb2d8f",
+    "byte": 2759150,
+    "scaricato_il": "2026-12-24T11:13:13",
     "titolo": "Spesa Difesa Selex - Prezzi Bloccati - Settembre",
     "indirizzo": "https://superelite.it/promozioni/spesa-difesa-selex-prezzi-bloccati-gennaio",
     "valido_dal": "2026-09-01",
@@ -355,7 +355,7 @@
     "negozio": "iN's Mercato Via Ugo La Malfa 9",
     "sha256": "dcad02a574dea66d7963ea79fad5b315619a25e8c697912dc0ea85e933aa8c64",
     "byte": 11967919,
-    "scaricato_il": "2026-12-22T11:21:40",
+    "scaricato_il": "2026-12-24T11:12:44",
     "titolo": "Volantino 26"
   },
   {
@@ -405,7 +405,7 @@
     "negozio": "volantino Lazio",
     "sha256": "972981ab6d914365e5d4492695d33b30350e7067f744224a58bbb2e0fa657d86",
     "byte": 11915352,
-    "scaricato_il": "2026-12-18T10:23:02",
+    "scaricato_il": "2026-12-24T11:12:09",
     "indirizzo": "https://www.todis.it/volantini/lazio/"
   }
 ]
