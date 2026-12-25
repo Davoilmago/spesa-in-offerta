@@ -11,9 +11,9 @@
 9: tag=A title=None aria-label=None testo='Home' box={'x': 87, 'y': 85.5, 'width': 38, 'height': 22.5}
 10: tag=A title=None aria-label=None testo='Emilia-Romagna\n33 punti vendita\nBologna\n' box={'x': 87, 'y': 271.6875, 'width': 396.65625, 'height': 142.609375}
 11: tag=A title=None aria-label=None testo='Friuli Venezia Giulia\n12 punti vendita\nP' box={'x': 501.65625, 'y': 271.6875, 'width': 396.671875, 'height': 142.609375}
-12: tag=A title=None aria-label=None testo='Lazio\n85 punti vendita\nFrosinone\nLatina\n' box={'x': 916.328125, 'y': 271.6875, 'width': 396.65625, 'height': 142.609375}
+12: tag=A title=None aria-label=None testo='Lazio\n84 punti vendita\nFrosinone\nLatina\n' box={'x': 916.328125, 'y': 271.6875, 'width': 396.65625, 'height': 142.609375}
 13: tag=A title=None aria-label=None testo='Liguria\n17 punti vendita\nGenova\nLa Spezi' box={'x': 87, 'y': 432.296875, 'width': 396.65625, 'height': 142.609375}
-14: tag=A title=None aria-label=None testo='Lombardia\n57 punti vendita\nAlessandria\nB' box={'x': 501.65625, 'y': 432.296875, 'width': 396.671875, 'height': 142.609375}
+14: tag=A title=None aria-label=None testo='Lombardia\n56 punti vendita\nAlessandria\nB' box={'x': 501.65625, 'y': 432.296875, 'width': 396.671875, 'height': 142.609375}
 15: tag=A title=None aria-label=None testo='Piemonte\n44 punti vendita\nAsti\nTorino\nVe' box={'x': 916.328125, 'y': 432.296875, 'width': 396.65625, 'height': 142.609375}
 16: tag=A title=None aria-label=None testo='Reggio Emilia\n3 punti vendita\nCastellara' box={'x': 87, 'y': 592.90625, 'width': 396.65625, 'height': 142.609375}
 17: tag=A title=None aria-label=None testo='Toscana\n45 punti vendita\nArezzo\nFirenze\n' box={'x': 501.65625, 'y': 592.90625, 'width': 396.671875, 'height': 142.609375}

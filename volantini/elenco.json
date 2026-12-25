@@ -8,7 +8,7 @@
     "negozio": "Spazio Conad, Viale Antium 4",
     "sha256": "714ab45043c3e5c4b9f8950d29d47f217a1f3897aa78c67761bcabe4b9bd2190",
     "byte": 14448981,
-    "scaricato_il": "2026-12-23T11:04:11",
+    "scaricato_il": "2026-12-25T11:16:25",
     "indirizzo": "https://www.conad.it/volantini/Spazio-Conad-Fascia2?anacanId=008625"
   },
   {
@@ -20,7 +20,7 @@
     "negozio": "Spazio Conad, Viale Antium 4 (secondo volantino)",
     "sha256": "371dcddf050e053f2bfc1de6e1bb50d90bcbcee95726b2e2258c6b5aee55df9d",
     "byte": 16594403,
-    "scaricato_il": "2026-12-23T11:04:18",
+    "scaricato_il": "2026-12-25T11:16:32",
     "indirizzo": "https://www.conad.it/volantini/Spazio-Conad-Fascia2-Bis?anacanId=008625"
   },
   {
@@ -32,7 +32,7 @@
     "negozio": "Conad Superstore, Via delle Fonderie (Lo Zodiaco)",
     "sha256": "d55e6c1be1fc594d1c3705b4e3f06f5823ddd12da6b95cdd5283b95f044e618f",
     "byte": 19159522,
-    "scaricato_il": "2026-12-23T11:04:48",
+    "scaricato_il": "2026-12-25T11:16:52",
     "indirizzo": "https://www.conad.it/volantini/Offerte26-Superstore-Lazio?anacanId=006228"
   },
   {
@@ -44,20 +44,8 @@
     "negozio": "Conad Superstore, Via delle Fonderie (Lo Zodiaco)",
     "sha256": "19d1cbd9e57bf914a65a58627966a0e177c6cda7e5ee6d28d9cd9f9544e9b224",
     "byte": 6162234,
-    "scaricato_il": "2026-12-23T11:04:48",
+    "scaricato_il": "2026-12-25T11:16:52",
     "indirizzo": "https://www.conad.it/volantini/Catalogo-Gourmet-Natale-Lazio?anacanId=006228"
-  },
-  {
-    "file": "lazio/anzio/conad_5.pdf",
-    "regione": "Lazio",
-    "citta": "Anzio",
-    "cap": "00042",
-    "catena": "conad",
-    "negozio": "Conad Superstore, Via delle Fonderie (Lo Zodiaco)",
-    "sha256": "3eec638ec3eb6e662b8255573c420d5f657a0c7a9f1e81287b87174aa7e2f65e",
-    "byte": 10237067,
-    "scaricato_il": "2026-12-23T11:04:48",
-    "indirizzo": "https://www.conad.it/volantini/Catalogo-Giocattolo-2026?anacanId=006228"
   },
   {
     "file": "lazio/anzio/crai.pdf",
@@ -68,7 +56,7 @@
     "negozio": "Crai Via delle Cinque Miglia 58/60",
     "sha256": "57a346b1a22ad580e136ec32d326af14dd2de96f23ace8f29b46d344f8e68d53",
     "byte": 6488315,
-    "scaricato_il": "2026-12-24T11:07:24",
+    "scaricato_il": "2026-12-25T11:18:40",
     "titolo": "Volantino Crai",
     "indirizzo": "https://strapi.crai.it/uploads/LR_AP_28_EXTRA_BASE_TIRRENO_2d046593cd.pdf"
   },
@@ -79,9 +67,9 @@
     "cap": "00042",
     "catena": "deco",
     "negozio": "Decò Via di Valle Schioia 67",
-    "sha256": "858f8d7e1b9f4191837f62c2e4e9fdeb2d5a48cadba6d89ddd6fed15dcba6a7c",
+    "sha256": "b294b18a479e2072cba8862c509e8bced195bb16e977980c597601a6f7640d6a",
     "byte": 15960341,
-    "scaricato_il": "2026-12-24T11:06:30",
+    "scaricato_il": "2026-12-25T11:17:53",
     "titolo": "Volantino Decò",
     "indirizzo": "https://deco.volantinopiu.com/ws/pv003499.php"
   },
@@ -94,7 +82,7 @@
     "negozio": "iN's Mercato Via di Villa Claudia 7",
     "sha256": "dcad02a574dea66d7963ea79fad5b315619a25e8c697912dc0ea85e933aa8c64",
     "byte": 11967919,
-    "scaricato_il": "2026-12-24T11:05:56",
+    "scaricato_il": "2026-12-25T11:17:21",
     "titolo": "Volantino 26"
   },
   {
@@ -106,7 +94,7 @@
     "negozio": "MD Via Goldoni 62",
     "sha256": "5f86fdd34f3e9371c6f7e773cf193fb7fe670e6a6fa9b0ec11b00c07706cca8e",
     "byte": 26253008,
-    "scaricato_il": "2026-12-24T11:05:36",
+    "scaricato_il": "2026-12-25T11:17:02",
     "titolo": "Volantino MD",
     "indirizzo": "https://www.1leadermarketing.it/volantino/volantino.pdf"
   },
@@ -117,9 +105,9 @@
     "cap": "00042",
     "catena": "tigre",
     "negozio": "Tigre Amico Via Matteotti 18",
-    "sha256": "ac15a75ca6a5429643c5fbf2befe9e93a697890439066b02eb5c02aee09c5d07",
+    "sha256": "9a88d9df109f94653123d1a62026516ad5d86513a16f06dfd86264a91d8ebcf9",
     "byte": 4053114,
-    "scaricato_il": "2026-12-24T11:07:05",
+    "scaricato_il": "2026-12-25T11:18:22",
     "titolo": "Volantino Tigre Amico A27_2026",
     "indirizzo": "https://www.calameo.com/read/0019400021c3a30d607ec"
   },
@@ -132,7 +120,7 @@
     "negozio": "volantino Lazio",
     "sha256": "972981ab6d914365e5d4492695d33b30350e7067f744224a58bbb2e0fa657d86",
     "byte": 11915352,
-    "scaricato_il": "2026-12-24T11:05:25",
+    "scaricato_il": "2026-12-25T11:16:16",
     "indirizzo": "https://www.todis.it/volantini/lazio/"
   },
   {
@@ -144,7 +132,7 @@
     "negozio": "Conad City Via F.lli Bandiera 15",
     "sha256": "1c3178649d703a3476155e6527a1cd9887301c57c92e84539f7215ff093b878a",
     "byte": 7516972,
-    "scaricato_il": "2026-12-23T11:05:01",
+    "scaricato_il": "2026-12-25T11:20:49",
     "indirizzo": "https://www.conad.it/volantini/Offerte26-City-Lazio?anacanId=001223"
   },
   {
@@ -153,11 +141,11 @@
     "citta": "Latina",
     "cap": "04100",
     "catena": "conad",
-    "negozio": "Conad Via Don Carlo Torello 51",
-    "sha256": "bf2a128872029c5a3fd76e60886dff10fb6ef68533768ddfa457adb87c05d75a",
-    "byte": 7342143,
-    "scaricato_il": "2026-12-23T11:05:23",
-    "indirizzo": "https://www.conad.it/volantini/Offerte26-Conad-Lazio?anacanId=006232"
+    "negozio": "Conad Superstore Via Ezio 47",
+    "sha256": "d55e6c1be1fc594d1c3705b4e3f06f5823ddd12da6b95cdd5283b95f044e618f",
+    "byte": 19159522,
+    "scaricato_il": "2026-12-25T11:21:08",
+    "indirizzo": "https://www.conad.it/volantini/Offerte26-Superstore-Lazio?anacanId=008038"
   },
   {
     "file": "lazio/latina/conad_3.pdf",
@@ -165,11 +153,11 @@
     "citta": "Latina",
     "cap": "04100",
     "catena": "conad",
-    "negozio": "Conad Via Don Carlo Torello 51",
+    "negozio": "Conad Superstore Via Ezio 47",
     "sha256": "19d1cbd9e57bf914a65a58627966a0e177c6cda7e5ee6d28d9cd9f9544e9b224",
     "byte": 6162234,
-    "scaricato_il": "2026-12-23T11:05:23",
-    "indirizzo": "https://www.conad.it/volantini/Catalogo-Gourmet-Natale-Lazio?anacanId=006232"
+    "scaricato_il": "2026-12-25T11:21:08",
+    "indirizzo": "https://www.conad.it/volantini/Catalogo-Gourmet-Natale-Lazio?anacanId=008038"
   },
   {
     "file": "lazio/latina/conad_4.pdf",
@@ -177,23 +165,11 @@
     "citta": "Latina",
     "cap": "04100",
     "catena": "conad",
-    "negozio": "Conad Superstore Via Pier Luigi Nervi 76 (Le Torri)",
-    "sha256": "d55e6c1be1fc594d1c3705b4e3f06f5823ddd12da6b95cdd5283b95f044e618f",
-    "byte": 19159522,
-    "scaricato_il": "2026-12-23T11:05:48",
-    "indirizzo": "https://www.conad.it/volantini/Offerte26-Superstore-Lazio?anacanId=008449"
-  },
-  {
-    "file": "lazio/latina/conad_5.pdf",
-    "regione": "Lazio",
-    "citta": "Latina",
-    "cap": "04100",
-    "catena": "conad",
-    "negozio": "Conad Superstore Via Pier Luigi Nervi 76 (Le Torri)",
-    "sha256": "3eec638ec3eb6e662b8255573c420d5f657a0c7a9f1e81287b87174aa7e2f65e",
-    "byte": 10237067,
-    "scaricato_il": "2026-12-23T11:05:48",
-    "indirizzo": "https://www.conad.it/volantini/Catalogo-Giocattolo-2026?anacanId=008449"
+    "negozio": "Conad Via Don Carlo Torello 51",
+    "sha256": "bf2a128872029c5a3fd76e60886dff10fb6ef68533768ddfa457adb87c05d75a",
+    "byte": 7342143,
+    "scaricato_il": "2026-12-25T11:21:28",
+    "indirizzo": "https://www.conad.it/volantini/Offerte26-Conad-Lazio?anacanId=006232"
   },
   {
     "file": "lazio/latina/dpiu.pdf",
@@ -204,7 +180,7 @@
     "negozio": "Dpiù Borgo Sabotino, Via G. Bortolotti 3",
     "sha256": "733f5710c5e9ec1116721e459c28a77f04536df97cd766c120e4fc91a86a4f92",
     "byte": 4169400,
-    "scaricato_il": "2026-12-24T11:12:09",
+    "scaricato_il": "2026-12-25T11:26:28",
     "titolo": "Volantino Dpiù",
     "indirizzo": "https://www.d-piu.com/flyer/flyer-1.pdf",
     "valido_dal": "2026-12-14",
@@ -217,39 +193,9 @@
     "cap": "04100",
     "catena": "elite",
     "negozio": "Elite Via Priverno 28",
-    "sha256": "a59fefb3c7e59866a32a9e310e8b7d5cfed10136b82ec485dbbe3f8fba488d46",
-    "byte": 6016808,
-    "scaricato_il": "2026-12-24T11:10:36",
-    "titolo": "Buone Feste",
-    "indirizzo": "https://superelite.it/promozioni/buone-feste",
-    "valido_dal": "2026-12-11",
-    "valido_al": "2026-12-24"
-  },
-  {
-    "file": "lazio/latina/elite_2.pdf",
-    "regione": "Lazio",
-    "citta": "Latina",
-    "cap": "04100",
-    "catena": "elite",
-    "negozio": "Elite Via Priverno 28",
-    "sha256": "75209a8c5c5916a760ba52aadc0d20bcfd6fd2e3c9f815f0fc1c6e41ab51fbf1",
-    "byte": 2759153,
-    "scaricato_il": "2026-11-20T05:00:01",
-    "titolo": "Spesa Difesa Selex - Prezzi Bloccati - Settembre",
-    "indirizzo": "https://superelite.it/promozioni/spesa-difesa-selex-prezzi-bloccati-gennaio",
-    "valido_dal": "2026-09-01",
-    "valido_al": "2026-12-31"
-  },
-  {
-    "file": "lazio/latina/elite_3.pdf",
-    "regione": "Lazio",
-    "citta": "Latina",
-    "cap": "04100",
-    "catena": "elite",
-    "negozio": "Elite Via Priverno 28",
-    "sha256": "27d572f9e4f2f0b39194a320b59d7b3ec1c2c491e69b547264d96757644df3f2",
-    "byte": 2759175,
-    "scaricato_il": "2026-11-19T04:57:09",
+    "sha256": "a065da47451119df9c524fd56d9a111b728069c26fabf7bd4456fceea3d8363a",
+    "byte": 2759145,
+    "scaricato_il": "2026-12-25T11:24:58",
     "titolo": "Spesa Difesa Selex - Prezzi Bloccati - Settembre",
     "indirizzo": "https://superelite.it/promozioni/spesa-difesa-selex-prezzi-bloccati-gennaio",
     "valido_dal": "2026-09-01",
@@ -264,7 +210,7 @@
     "negozio": "MD Viale Le Corbusier snc",
     "sha256": "5f86fdd34f3e9371c6f7e773cf193fb7fe670e6a6fa9b0ec11b00c07706cca8e",
     "byte": 26253008,
-    "scaricato_il": "2026-12-24T11:09:24",
+    "scaricato_il": "2026-12-25T11:20:36",
     "titolo": "Volantino MD",
     "indirizzo": "https://www.1leadermarketing.it/volantino/volantino.pdf"
   },
@@ -277,7 +223,7 @@
     "negozio": "volantino Lazio",
     "sha256": "972981ab6d914365e5d4492695d33b30350e7067f744224a58bbb2e0fa657d86",
     "byte": 11915352,
-    "scaricato_il": "2026-12-24T11:09:13",
+    "scaricato_il": "2026-12-25T11:20:26",
     "indirizzo": "https://www.todis.it/volantini/lazio/"
   },
   {
@@ -289,7 +235,7 @@
     "negozio": "Conad Via Carlo Cattaneo 22",
     "sha256": "bf2a128872029c5a3fd76e60886dff10fb6ef68533768ddfa457adb87c05d75a",
     "byte": 7342143,
-    "scaricato_il": "2026-12-23T11:08:15",
+    "scaricato_il": "2026-12-25T11:26:48",
     "indirizzo": "https://www.conad.it/volantini/Offerte26-Conad-Lazio?anacanId=010443"
   },
   {
@@ -301,20 +247,8 @@
     "negozio": "Conad Via Carlo Cattaneo 22",
     "sha256": "19d1cbd9e57bf914a65a58627966a0e177c6cda7e5ee6d28d9cd9f9544e9b224",
     "byte": 6162234,
-    "scaricato_il": "2026-12-23T11:08:15",
+    "scaricato_il": "2026-12-25T11:26:48",
     "indirizzo": "https://www.conad.it/volantini/Catalogo-Gourmet-Natale-Lazio?anacanId=010443"
-  },
-  {
-    "file": "lazio/nettuno/conad_3.pdf",
-    "regione": "Lazio",
-    "citta": "Nettuno",
-    "cap": "00048",
-    "catena": "conad",
-    "negozio": "Conad Via Scipione Borghese (Le Vele)",
-    "sha256": "3eec638ec3eb6e662b8255573c420d5f657a0c7a9f1e81287b87174aa7e2f65e",
-    "byte": 10237067,
-    "scaricato_il": "2026-12-23T11:08:41",
-    "indirizzo": "https://www.conad.it/volantini/Catalogo-Giocattolo-2026?anacanId=008451"
   },
   {
     "file": "lazio/nettuno/elite.pdf",
@@ -323,24 +257,9 @@
     "cap": "00048",
     "catena": "elite",
     "negozio": "Elite Via De Gasperi 14",
-    "sha256": "8651dcb038f32b61217dc243e98436795aecaf85381e2558a708d46bb5993d54",
-    "byte": 6016761,
-    "scaricato_il": "2026-12-24T11:13:13",
-    "titolo": "Buone Feste",
-    "indirizzo": "https://superelite.it/promozioni/buone-feste",
-    "valido_dal": "2026-12-11",
-    "valido_al": "2026-12-24"
-  },
-  {
-    "file": "lazio/nettuno/elite_2.pdf",
-    "regione": "Lazio",
-    "citta": "Nettuno",
-    "cap": "00048",
-    "catena": "elite",
-    "negozio": "Elite Via De Gasperi 14",
-    "sha256": "c252a5d3f8f58decc81f11d4d0f18dbc8c22f8301c9f09fb95db73b156eb2d8f",
-    "byte": 2759150,
-    "scaricato_il": "2026-12-24T11:13:13",
+    "sha256": "15a5c6482dc685df438af15a2e223014c1a1900552779fc094e1151129c9f307",
+    "byte": 2759165,
+    "scaricato_il": "2026-12-25T11:28:53",
     "titolo": "Spesa Difesa Selex - Prezzi Bloccati - Settembre",
     "indirizzo": "https://superelite.it/promozioni/spesa-difesa-selex-prezzi-bloccati-gennaio",
     "valido_dal": "2026-09-01",
@@ -355,7 +274,7 @@
     "negozio": "iN's Mercato Via Ugo La Malfa 9",
     "sha256": "dcad02a574dea66d7963ea79fad5b315619a25e8c697912dc0ea85e933aa8c64",
     "byte": 11967919,
-    "scaricato_il": "2026-12-24T11:12:44",
+    "scaricato_il": "2026-12-25T11:28:39",
     "titolo": "Volantino 26"
   },
   {
@@ -405,7 +324,7 @@
     "negozio": "volantino Lazio",
     "sha256": "972981ab6d914365e5d4492695d33b30350e7067f744224a58bbb2e0fa657d86",
     "byte": 11915352,
-    "scaricato_il": "2026-12-24T11:12:09",
+    "scaricato_il": "2026-12-25T11:26:29",
     "indirizzo": "https://www.todis.it/volantini/lazio/"
   }
 ]

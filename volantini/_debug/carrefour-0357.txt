@@ -1,4 +1,4 @@
 --- frame: https://www.carrefour.it/volantino/supermercato-carrefour-market-latina-via-capograssa-n-5/0357
 0: tag=A title=None aria-label='Cloudflare, si apre in una nuova scheda' testo='Cloudflare' box={'x': 715.984375, 'y': 866, 'width': 61.25, 'height': 18}
 1: tag=A title=None aria-label='Privacy, si apre in una nuova scheda' testo='Privacy' box={'x': 795.234375, 'y': 866, 'width': 43.453125, 'height': 18}
---- frame: https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/0tcl6/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto&cpfb=CiZRir4qjH5egNXXBzsG-HdFXLQIVPyKcRieuv9cNUHooQXH5hSMmnQdy7Siw1hav4mAVhiT66Tl4Tk0xV2n74XwUArYWTcu6jAHR8I4vfZ-dVtt29-4L7Exomb1sapPe-pB3M7hXH54xht0Y08wSQykVP08YfM6tEqyjlqEsBSXkOfo
+--- frame: https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/tniw0/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto&cpfb=CgFkQ5kAufq24BTS5hCG9elYUS11JrPHwIL88OKPyBq2CFVqFcHnNOflqyb5U_HAsfNOHfnrebKdLN8AZPkXgT0DZpS-Emo2QWWuRqZDYrJ73naxXVMWEbFmms6ou72mMnNi65lNRz04CYgA7Vm1X4Pz0GDo83PJD0QJK2Rt1ST783Vn

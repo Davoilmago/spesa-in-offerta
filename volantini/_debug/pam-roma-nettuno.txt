@@ -27,33 +27,33 @@
 25: tag=BUTTON title=None aria-label='Imposta come preferito' testo='' box={'x': 1272.5, 'y': 187.59375, 'width': 40.5, 'height': 40.5}
 26: tag=A title=None aria-label=None testo='Via Ugo La Malfa, 48, Nettuno' box={'x': 524, 'y': 297.84375, 'width': 203, 'height': 22.5}
 27: tag=A title=None aria-label=None testo='06/9807386' box={'x': 808, 'y': 297.84375, 'width': 203, 'height': 22.5}
-28: tag=BUTTON title=None aria-label='Mese precedente' testo='' box={'x': 461, 'y': 1051.953125, 'width': 36, 'height': 36}
-29: tag=BUTTON title=None aria-label='Mese successivo' testo='' box={'x': 810.5, 'y': 1051.953125, 'width': 36, 'height': 36}
-30: tag=A title=None aria-label=None testo='Vedi volantini disponibili' box={'x': 1020.59375, 'y': 2375.8125, 'width': 247.40625, 'height': 46.890625}
-31: tag=A title=None aria-label=None testo='Vedi i prodotti' box={'x': 1093.25, 'y': 2555.40625, 'width': 191.75, 'height': 46.890625}
+28: tag=BUTTON title=None aria-label='Mese precedente' testo='' box={'x': 461, 'y': 1075.578125, 'width': 36, 'height': 36}
+29: tag=BUTTON title=None aria-label='Mese successivo' testo='' box={'x': 810.5, 'y': 1075.578125, 'width': 36, 'height': 36}
+30: tag=A title=None aria-label=None testo='Vedi volantini disponibili' box={'x': 1020.59375, 'y': 2399.4375, 'width': 247.40625, 'height': 46.890625}
+31: tag=A title=None aria-label=None testo='Vedi i prodotti' box={'x': 1093.25, 'y': 2579.03125, 'width': 191.75, 'height': 46.890625}
 32: tag=BUTTON title=None aria-label=None testo='Pam Panorama' box=None
-33: tag=A title=None aria-label=None testo="L'azienda" box={'x': 87, 'y': 2772.859375, 'width': 58, 'height': 21}
-34: tag=A title=None aria-label=None testo='Chi siamo' box={'x': 87, 'y': 2799.859375, 'width': 60, 'height': 21}
-35: tag=A title=None aria-label=None testo='La nostra storia' box={'x': 87, 'y': 2826.859375, 'width': 94, 'height': 21}
-36: tag=A title=None aria-label=None testo='Volantini' box={'x': 87, 'y': 2853.859375, 'width': 53, 'height': 21}
-37: tag=A title=None aria-label=None testo='Negozi' box={'x': 87, 'y': 2880.859375, 'width': 43, 'height': 21}
-38: tag=A title=None aria-label='Facebook (apre in una nuova finestra)' testo='' box={'x': 87, 'y': 2944.359375, 'width': 40.5, 'height': 40.5}
-39: tag=A title=None aria-label='Instagram (apre in una nuova finestra)' testo='' box={'x': 136.5, 'y': 2944.359375, 'width': 40.5, 'height': 40.5}
-40: tag=A title=None aria-label='YouTube (apre in una nuova finestra)' testo='' box={'x': 186, 'y': 2944.359375, 'width': 40.5, 'height': 40.5}
+33: tag=A title=None aria-label=None testo="L'azienda" box={'x': 87, 'y': 2796.484375, 'width': 58, 'height': 21}
+34: tag=A title=None aria-label=None testo='Chi siamo' box={'x': 87, 'y': 2823.484375, 'width': 60, 'height': 21}
+35: tag=A title=None aria-label=None testo='La nostra storia' box={'x': 87, 'y': 2850.484375, 'width': 94, 'height': 21}
+36: tag=A title=None aria-label=None testo='Volantini' box={'x': 87, 'y': 2877.484375, 'width': 53, 'height': 21}
+37: tag=A title=None aria-label=None testo='Negozi' box={'x': 87, 'y': 2904.484375, 'width': 43, 'height': 21}
+38: tag=A title=None aria-label='Facebook (apre in una nuova finestra)' testo='' box={'x': 87, 'y': 2967.984375, 'width': 40.5, 'height': 40.5}
+39: tag=A title=None aria-label='Instagram (apre in una nuova finestra)' testo='' box={'x': 136.5, 'y': 2967.984375, 'width': 40.5, 'height': 40.5}
+40: tag=A title=None aria-label='YouTube (apre in una nuova finestra)' testo='' box={'x': 186, 'y': 2967.984375, 'width': 40.5, 'height': 40.5}
 41: tag=BUTTON title=None aria-label=None testo='Informazioni e Contatti' box=None
-42: tag=A title=None aria-label=None testo='Lavora con noi' box={'x': 507.65625, 'y': 2772.859375, 'width': 90, 'height': 21}
-43: tag=A title=None aria-label=None testo='Assistenza' box={'x': 507.65625, 'y': 2799.859375, 'width': 66, 'height': 21}
-44: tag=A title=None aria-label=None testo='Area stampa' box={'x': 507.65625, 'y': 2826.859375, 'width': 77, 'height': 21}
-45: tag=A title=None aria-label=None testo='Provvedimenti e richiami' box={'x': 507.65625, 'y': 2853.859375, 'width': 151, 'height': 21}
-46: tag=A title=None aria-label=None testo='Accedi al portale fornitori' box={'x': 507.65625, 'y': 2930.859375, 'width': 384.671875, 'height': 22.5}
+42: tag=A title=None aria-label=None testo='Lavora con noi' box={'x': 507.65625, 'y': 2796.484375, 'width': 90, 'height': 21}
+43: tag=A title=None aria-label=None testo='Assistenza' box={'x': 507.65625, 'y': 2823.484375, 'width': 66, 'height': 21}
+44: tag=A title=None aria-label=None testo='Area stampa' box={'x': 507.65625, 'y': 2850.484375, 'width': 77, 'height': 21}
+45: tag=A title=None aria-label=None testo='Provvedimenti e richiami' box={'x': 507.65625, 'y': 2877.484375, 'width': 151, 'height': 21}
+46: tag=A title=None aria-label=None testo='Accedi al portale fornitori' box={'x': 507.65625, 'y': 2954.484375, 'width': 384.671875, 'height': 22.5}
 47: tag=BUTTON title=None aria-label=None testo='Pam Perte Plus e Carta Per Te' box=None
-48: tag=A title=None aria-label=None testo='Scopri Pam Perte Plus' box={'x': 928.328125, 'y': 2772.859375, 'width': 138, 'height': 21}
-49: tag=A title=None aria-label=None testo='Richiedi ora la tua Carta Per Te' box={'x': 928.328125, 'y': 2799.859375, 'width': 189, 'height': 21}
-50: tag=A title=None aria-label='Scarica su App Store (apre in una nuova finestra)' testo='' box={'x': 928.328125, 'y': 2881.359375, 'width': 148, 'height': 49.46875}
-51: tag=A title=None aria-label='Disponibile su Google Play (apre in una nuova finestra)' testo='' box={'x': 928.328125, 'y': 2939.828125, 'width': 148, 'height': 43.84375}
-52: tag=A title=None aria-label='Modello Organizzativo (apre in una nuova finestra, PDF)' testo='Modello Organizzativo' box={'x': 398.5, 'y': 3030.859375, 'width': 139, 'height': 17.984375}
-53: tag=A title=None aria-label='Codice Etico (apre in una nuova finestra, PDF)' testo='Codice Etico' box={'x': 560, 'y': 3030.859375, 'width': 83, 'height': 17.984375}
-54: tag=A title=None aria-label=None testo='Legal e Privacy' box={'x': 665.5, 'y': 3030.859375, 'width': 82, 'height': 17.984375}
-55: tag=A title=None aria-label=None testo='Whistleblowing' box={'x': 770, 'y': 3030.859375, 'width': 87, 'height': 17.984375}
-56: tag=BUTTON title=None aria-label=None testo='Gestisci opzioni cookie' box={'x': 879.5, 'y': 3030.859375, 'width': 122, 'height': 17.984375}
-57: tag=A title=None aria-label=None testo='Fornace' box={'x': 715.5, 'y': 3211.765625, 'width': 42, 'height': 18}
+48: tag=A title=None aria-label=None testo='Scopri Pam Perte Plus' box={'x': 928.328125, 'y': 2796.484375, 'width': 138, 'height': 21}
+49: tag=A title=None aria-label=None testo='Richiedi ora la tua Carta Per Te' box={'x': 928.328125, 'y': 2823.484375, 'width': 189, 'height': 21}
+50: tag=A title=None aria-label='Scarica su App Store (apre in una nuova finestra)' testo='' box={'x': 928.328125, 'y': 2904.984375, 'width': 148, 'height': 49.46875}
+51: tag=A title=None aria-label='Disponibile su Google Play (apre in una nuova finestra)' testo='' box={'x': 928.328125, 'y': 2963.453125, 'width': 148, 'height': 43.84375}
+52: tag=A title=None aria-label='Modello Organizzativo (apre in una nuova finestra, PDF)' testo='Modello Organizzativo' box={'x': 398.5, 'y': 3054.484375, 'width': 139, 'height': 17.984375}
+53: tag=A title=None aria-label='Codice Etico (apre in una nuova finestra, PDF)' testo='Codice Etico' box={'x': 560, 'y': 3054.484375, 'width': 83, 'height': 17.984375}
+54: tag=A title=None aria-label=None testo='Legal e Privacy' box={'x': 665.5, 'y': 3054.484375, 'width': 82, 'height': 17.984375}
+55: tag=A title=None aria-label=None testo='Whistleblowing' box={'x': 770, 'y': 3054.484375, 'width': 87, 'height': 17.984375}
+56: tag=BUTTON title=None aria-label=None testo='Gestisci opzioni cookie' box={'x': 879.5, 'y': 3054.484375, 'width': 122, 'height': 17.984375}
+57: tag=A title=None aria-label=None testo='Fornace' box={'x': 715.5, 'y': 3235.390625, 'width': 42, 'height': 18}
