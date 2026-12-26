@@ -1,4 +1,4 @@
 --- frame: https://www.carrefour.it/volantino/supermercato-carrefour-express-latina-strada-macchia-grande-141/4336
 0: tag=A title=None aria-label='Cloudflare, si apre in una nuova scheda' testo='Cloudflare' box={'x': 715.984375, 'y': 866, 'width': 61.25, 'height': 18}
 1: tag=A title=None aria-label='Privacy, si apre in una nuova scheda' testo='Privacy' box={'x': 795.234375, 'y': 866, 'width': 43.453125, 'height': 18}
---- frame: https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/vt7ne/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto&cpfb=CobCYoYwx33gN-TJKLJkr1u_1CpWBND2uKMlptFnLpnF5IqDdl-rZVDtR_1UGjyYpbC2kphU7k23OIxpf47oEHMz8mn_V9sxVWhvIHnf0O6rwSG_NDxVM0B0KzXSmwJsePl8xInTcHV186LbX7sn1bdidocHJyQ9DPO4KJHV__yTRvbd
+--- frame: https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/z6yfz/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto&cpfb=CqYxEuxAPSDK3aN0KVaxKWbgPMywQKlParI3hAHv2ew1vT6JTU_OlkBVn_NKjMQTXD7P3OtKL0np9Hk_P6J5TVNkDM2tlEeBIU2fOE22IRg4LP4f9MYPbzBQ7gHQs1_BlE8wwhydbgRKBZ72OfqKluzYuAXtAZXAjz1AARxPIvstP7fd

@@ -1,4 +1,4 @@
 --- frame: https://www.carrefour.it/volantino/supermercato-carrefour-market-latina-via-del-lido-21/3722
 0: tag=A title=None aria-label='Cloudflare, si apre in una nuova scheda' testo='Cloudflare' box={'x': 715.984375, 'y': 866, 'width': 61.25, 'height': 18}
 1: tag=A title=None aria-label='Privacy, si apre in una nuova scheda' testo='Privacy' box={'x': 795.234375, 'y': 866, 'width': 43.453125, 'height': 18}
---- frame: https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/11sig/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto&cpfb=Cn2RQHZdfSVLwsg9tW8ZfZ8s0pFywuxeeQnH-3owNI0bAd-nvalXsstafLGCTwncawTdkodUInl-hiBJ9vFL_n04DafYLYUmj6swtZsOX6MPeYlkL1lKO1oFATueX4KmWl-pZxVJJ_f5zb_jbSX5jZZojqPUYDElFCyQui-Ef0kgfxT6
+--- frame: https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/bln30/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto&cpfb=Cj8XBwqrIpek_j1fR_Zb5a4pe0jxGUdqZrst8tHV4BQtRmylgGVF8zbx6fZ4dcFWn4-VtFPYKPjLihBixQP5XvChmz0nWHZww2fljypm7ZwsUJdzrl77WNnrTkDEINkSfJOoc5UkgyeE2fYb4nvtW2CqxPYtu1xDQd-OfbBv_J5NFsya

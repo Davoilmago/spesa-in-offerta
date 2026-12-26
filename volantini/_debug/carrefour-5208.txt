@@ -1,4 +1,4 @@
 --- frame: https://www.carrefour.it/volantino/supermercato-carrefour-market-nettuno-via-trieste-78/5208
 0: tag=A title=None aria-label='Cloudflare, si apre in una nuova scheda' testo='Cloudflare' box={'x': 715.984375, 'y': 866, 'width': 61.25, 'height': 18}
 1: tag=A title=None aria-label='Privacy, si apre in una nuova scheda' testo='Privacy' box={'x': 795.234375, 'y': 866, 'width': 43.453125, 'height': 18}
---- frame: https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/japmf/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto&cpfb=Chzsogf4o-B3LwiU0pih-P5qd1iJvauInmNlXt_ajuh8E-a-xWsEVa3M0X01QN25iJToQdULAAe65iIabp6TAndXx7lVLfQ0MZqKiRORAPd-03cnZx6kz_4DVJG0HNJijkzB3IipIRRwtXYWZ0qa6FsZyJTce9C9eHq7uV4v-xXt_gZQ
+--- frame: https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/rokig/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto&cpfb=Csfe05sFC2YTSk_PWERo2jsrJfjLVF16ldbecTL9Ffs0atPkcaGHGHnweTo_suKbpJPm0VP6cKsLfyDnpRUneiF_mpTgqYTCbcQVo5jaIN-aDgFxrFFgdAcFpM9IBC0Eo3N-Zcf6863LjUx58_kgpu7jgyKaArtYNAAI-sS4j-ArIPNW

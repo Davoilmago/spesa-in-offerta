@@ -1,10 +1,4 @@
-Catene previste per oggi: carrefour, conad, crai, deco, dpiu, elite, ins, lidl, md, pam, tigre, todis
-    apro https://www.todis.it/volantini/lazio/
-[ok] todis_lazio: pulsante trovato (testo 'Scarica il volantino in PDF')
-    elemento: tag=A title=None aria-label=None testo='Scarica il volantino in PDF' box={'x': 474, 'y': 994.59375, 'width': 191, 'height': 18}
-    indirizzo del pulsante: https://www.todis.it/wp-content/uploads/2026/03/OS_26_2026_BASE_RM_LZ.pdf?x78542
-    PDF scaricato direttamente dall'indirizzo
-[salvato] lazio/anzio/todis.pdf (volantino Lazio)
+Catene previste per oggi: carrefour, conad, pam
     apro https://www.conad.it/volantini/Spazio-Conad-Fascia2?anacanId=008625
     altri indirizzi 'volantini' nella pagina (6):
       https://www.conad.it/volantini/Spazio-Conad-Fascia2-Bis?anacanId=008625
@@ -14,7 +8,7 @@ Catene previste per oggi: carrefour, conad, crai, deco, dpiu, elite, ins, lidl, 
       https://www.conad.it/volantini/Spazio-Befana-Lazio?anacanId=008625
       https://www.conad.it/volantini/Offerte-Catalogo-Fieradelbianco-Spazio?anacanId=008625
 [ok] conad_008625_Spazio-Conad-Fascia2: pulsante trovato (testo 'Download PDF')
-    elemento: tag=SPAN title=None aria-label=None testo='Download PDF' box={'x': 1133.84375, 'y': 188, 'width': 160.15625, 'height': 36}
+    elemento: tag=SPAN title=None aria-label=None testo='Download PDF' box={'x': 1134, 'y': 188, 'width': 160, 'height': 36}
     indirizzo del pulsante: https://viewer-whitelabel.shopfully.cloud/flyer/1778272/1?language=it_it&propertyId=5b3b8d85-e7f4-442b-9e52-2046ac1f5264&storeId=008625&originURL=https%3A%2F%2Fwww.conad.it%2Fvolantini%2FSpazio-Conad-
     l'indirizzo non e' un PDF (stato 200)
     clic normale: eseguito
@@ -57,257 +51,6 @@ Catene previste per oggi: carrefour, conad, crai, deco, dpiu, elite, ins, lidl, 
     download partito con: clic normale
 [salvato] lazio/anzio/conad_3.pdf (Conad Superstore, Via delle Fonderie (Lo Zodiaco))
 [salvato] lazio/anzio/conad_4.pdf (Conad Superstore, Via delle Fonderie (Lo Zodiaco))
-  == pagina iniziale: https://www.1leadermarketing.it/volantino/
-    testo: '1 / 44 ▦ 1 / 44 © MD Anzio ‹ › ☎ PDF PDF SCARICA 🍽️ ACCETTIAMO BUONI PASTO'
-    frame: https://www.1leadermarketing.it/volantino/
-    link utili (1/3): [['https://www.1leadermarketing.it/volantino/volantino.pdf', 'PDF\nPDF\nSCARICA']]
-  == dopo la scelta: https://www.1leadermarketing.it/volantino/
-    testo: '1 / 44 ▦ 1 / 44 © MD Anzio ‹ › ☎ PDF PDF SCARICA 🍽️ ACCETTIAMO BUONI PASTO'
-    frame: https://www.1leadermarketing.it/volantino/
-    link utili (1/3): [['https://www.1leadermarketing.it/volantino/volantino.pdf', 'PDF\nPDF\nSCARICA']]
-[ok] md_unico: https://www.1leadermarketing.it/volantino/volantino.pdf (25637 KB)
-[salvato] lazio/anzio/md.pdf (MD Via Goldoni 62)
-    PDF: https://insmercato-cdn.it/insmercato/volantino/26/asdfgh/pdf/volantino-A.pdf
-    date non trovate nella copertina: 'fan > S =  . an hd q ‘ALTROCONSUMO )\nfe fae .\newes = & Ye. rey\nwe Lav : u a a <5 be\n'
-[ok] ins_anzio: PDF scaricato (11687 KB)
-[salvato] lazio/anzio/ins.pdf (iN's Mercato Via di Villa Claudia 7)
-    viewer: https://deco.volantinopiu.com/ws/pv003499.php
-    testo viewer: '0 \xa0 \xa0 \xa0 \xa0'
-    cartella pagine: https://resources.volantinopiu.it/flyer/3/0/1/1/0; richieste viste: [('https://deco.volantinopiu.com/ws/pre003499.php', 301), ('https://deco.volantinopiu.com/ws/thumb.php?refer=/ws/pre003499.php', 302), ('https://resources.volantinopiu.it/flyer/3/0/1/1/0/pagine/1.webp', 200), ('https://deco.volantinopiu.com/ws/pv003499.php', 301), ('https://deco.volantinopiu.com/ws/redirect.php?refer=/ws/pv003499.php', 302), ('https://deco.volantinopiu.com/volantino3011000pv695.html', 200), ('https://deco.volantinopiu.com//public/fontawesome/css/solid.min.css', 200), ('https://deco.volantinopiu.com//public/image/close_nav.webp', 200)]
-    pagine scaricate: 48 (15036 KB)
-    dimensione pagina: [1240, 1695]; jpeg totale 20740 KB
-[ok] deco_unico: 48 pagine unite in PDF (15586 KB)
-[salvato] lazio/anzio/deco.pdf (Decò Via di Valle Schioia 67)
-    volantini nella pagina: [['A27_2026', 'https://www.calameo.com/read/0019400021c3a30d607ec', 'Tigre Amico - Anzio Valido fino al 31 dicembre 2026 Sfoglia volantino'], ['6° pacchetto buoni e fissi 2026', 'https://www.calameo.com/read/0019400029923ca8fe266', 'Tigre Amico - Anzio Valido fino al 31 dicembre 2026 Sfoglia volantino']]
-    libro 0019400021c3a30d607ec: pagine=16 key=261209120008-2c59a8915369a0b72f62734608a3c69a svgz visti=8
-    token: _token_=exp=1798231536~acl=%2F261209120008-2c59a8915369a0b72f62734608a3c69a%2F%2A~hmac=22d8b6690868cec522502ab5af146fa249057bafedc906a105da944bdaa96abd
-    pagine SVG scaricate: 16 (5519 KB)
-    inizio svg 1: b'<svg viewBox="0 0 1282 1600" version="1.1" preserveAspectRatio="xMinYMin meet" text-rendering="geometricPrecision" class="p1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><defs><style type="text/css">text{white-space:pre;font-size:16px;font-weight:normal;font-style:normal;fill:none;unicode-bidi:bidi-override}</style></defs><image width="1282" height="1600" preserveAspectRatio="none" xlink:href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBw'
-    href esterni svg 1: 0; immagini incorporate: 1
-    PDF tigre-6507_d607ec.pdf: 16 pagine, 3958 KB
-[ok] tigre_6507: 1 volantino/i
-[salvato] lazio/anzio/tigre.pdf (Tigre Amico Via Matteotti 18)
-  == pagina iniziale: https://crai.it/negozi-e-volantini/2049-crai-anzio
-    testo: 'Salta al contenuto principale Contatti Associati a CRAI Lavora con noi Spesa online \u200b \u200b Trova il tuo negozio CartaPiù Negozi e Volantini CRAI Energy Crai per te I Prodotti CRAI Sostenibilità Chi Siamo Home / CRAI ANZIO CRAI ANZIO Centro di distribuzione Crai Tirreno VIA DELLE CINQUE MIGLIA 58/60 - Fondi 06/9819599 041166@pdv.craitirreno.com Oggi: 08:00-21:00 Vedi tutti gli orari Le nostre offerte NATALE CHE CONVIENE Leggi il volantino Condividi Scarica Orari di apertura Lunedi: 08:00-21:00 Martedi: 08:00-21:00 Mercoledi: 08:00-21:00 Giovedi: 08:00-21:00 Venerdi: 08:00-21:00 Sabato: 08:00-21:00 Domenica: 08:00-21:00 Indicazioni stradali Scorciatoie da tastiera Dati mappa ©2026 Google Termini Segnala un errore nella mappa Servizi Carta Fedeltà Bancomat Carta di Credito Parcheggio Reparti Macelleria Pescheria Ortofrutta Panetteria Salumi e Formaggi Gastronomia Crai per la comunità Ci dedichiamo con cura alle persone, al territorio e all’ambiente, promuovendo iniziative sociali Scopri cosa facciamo Filiera garantita Mettiamo in primo piano i prodotti di stagione e assicuriamo che ogni fase della filiera rispetti i nostri standard di qualità Scopri la filiera garantita CRAI Comunicati stampa Storie, iniziative e approfondimenti sui progetti, le persone e i valori che rendono CRAI una grande famiglia Leggi i nostri comunicati Copyright @ 2025 CRAI Secom S.p.A. P.IVA 12641600155 - Via Monfalcone 22 - 20132 Milano MI. Tel: +39 02 21.01.091 - Fax: +39 02 210.804.01 Se ci vuoi nel tuo feed Conosci già la nostra app? La spesa smart su misura per te Linee CRAI Piaceri Italiani Crai Sport Crai Proteico Linea Bio Linea Eco Linea In Armonia Linea In Armonia corpo e capelli Filiera Ortofrutta Filiera Carni Valori CRAI La nostra storia Identità e valori Bilancio di sostenibilità Il nost'
-    frame: https://crai.it/negozi-e-volantini/2049-crai-anzio
-    link utili (14/133): [['https://crai.it/negozi-e-volantini/2049-crai-anzio#main-content', 'Salta al contenuto principale'], ['https://crai.it/negozi-e-volantini', 'Trova il tuo negozio'], ['https://crai.it/negozi-e-volantini', 'Negozi e Volantini'], ['https://crai.it/negozi-e-volantini', 'Trova il tuo negozio'], ['https://strapi.crai.it/uploads/LR_AP_28_EXTRA_BASE_TIRRENO_2d046593cd.pdf', 'Leggi il volantino'], ['https://crai.it/negozi-e-volantini/2049-crai-anzio', 'Condividi'], ['https://crai.it/negozi-e-volantini/2049-crai-anzio', 'Scarica'], ['https://strapi.crai.it/uploads/Company_Profile_CRAI_14_8x14_8_20250823_2_d73833faef.pdf', 'Company profile'], ['https://crai.it/negozi-e-volantini', 'Negozi e Volantini'], ['https://strapi.crai.it/uploads/50x70_prontuario_aic_2026_crai_7251d21150.pdf', 'Prontuario'], ['https://strapi.crai.it/uploads/Company_Profile_CRAI_14_8x14_8_20250823_2_d73833faef.pdf', 'Company profile'], ['https://crai.it/negozi-e-volantini', 'Negozi e Volantini'], ['https://strapi.crai.it/uploads/50x70_prontuario_aic_2026_crai_7251d21150.pdf', 'Prontuario'], ['https://strapi.crai.it/uploads/codice_etico_f73500bebf.pdf', 'Codice etico']]
-    frame: about:srcdoc
-    link utili (0/0): []
-    frame: about:blank
-    link utili (0/0): []
-    cliccato 'Volantino' -> https://crai.it/negozi-e-volantini/2049-crai-anzio
-  == dopo clic 'Volantino': https://crai.it/negozi-e-volantini/2049-crai-anzio
-    testo: 'Salta al contenuto principale Contatti Associati a CRAI Lavora con noi Spesa online \u200b \u200b Trova il tuo negozio CartaPiù Negozi e Volantini CRAI Energy Crai per te I Prodotti CRAI Sostenibilità Chi Siamo Home / CRAI ANZIO CRAI ANZIO Centro di distribuzione Crai Tirreno VIA DELLE CINQUE MIGLIA 58/60 - Fondi 06/9819599 041166@pdv.craitirreno.com Oggi: 08:00-21:00 Vedi tutti gli orari Le nostre offerte NATALE CHE CONVIENE Leggi il volantino Condividi Scarica Orari di apertura Lunedi: 08:00-21:00 Martedi: 08:00-21:00 Mercoledi: 08:00-21:00 Giovedi: 08:00-21:00 Venerdi: 08:00-21:00 Sabato: 08:00-21:00 Domenica: 08:00-21:00 Indicazioni stradali Scorciatoie da tastiera Dati mappa ©2026 Google Termini Segnala un errore nella mappa Servizi Carta Fedeltà Bancomat Carta di Credito Parcheggio Reparti Macelleria Pescheria Ortofrutta Panetteria Salumi e Formaggi Gastronomia Crai per la comunità Ci dedichiamo con cura alle persone, al territorio e all’ambiente, promuovendo iniziative sociali Scopri cosa facciamo Filiera garantita Mettiamo in primo piano i prodotti di stagione e assicuriamo che ogni fase della filiera rispetti i nostri standard di qualità Scopri la filiera garantita CRAI Comunicati stampa Storie, iniziative e approfondimenti sui progetti, le persone e i valori che rendono CRAI una grande famiglia Leggi i nostri comunicati Copyright @ 2025 CRAI Secom S.p.A. P.IVA 12641600155 - Via Monfalcone 22 - 20132 Milano MI. Tel: +39 02 21.01.091 - Fax: +39 02 210.804.01 Se ci vuoi nel tuo feed Conosci già la nostra app? La spesa smart su misura per te Linee CRAI Piaceri Italiani Crai Sport Crai Proteico Linea Bio Linea Eco Linea In Armonia Linea In Armonia corpo e capelli Filiera Ortofrutta Filiera Carni Valori CRAI La nostra storia Identità e valori Bilancio di sostenibilità Il nost'
-    frame: https://crai.it/negozi-e-volantini/2049-crai-anzio
-    link utili (14/133): [['https://crai.it/negozi-e-volantini/2049-crai-anzio#main-content', 'Salta al contenuto principale'], ['https://crai.it/negozi-e-volantini', 'Trova il tuo negozio'], ['https://crai.it/negozi-e-volantini', 'Negozi e Volantini'], ['https://crai.it/negozi-e-volantini', 'Trova il tuo negozio'], ['https://strapi.crai.it/uploads/LR_AP_28_EXTRA_BASE_TIRRENO_2d046593cd.pdf', 'Leggi il volantino'], ['https://crai.it/negozi-e-volantini/2049-crai-anzio', 'Condividi'], ['https://crai.it/negozi-e-volantini/2049-crai-anzio', 'Scarica'], ['https://strapi.crai.it/uploads/Company_Profile_CRAI_14_8x14_8_20250823_2_d73833faef.pdf', 'Company profile'], ['https://crai.it/negozi-e-volantini', 'Negozi e Volantini'], ['https://strapi.crai.it/uploads/50x70_prontuario_aic_2026_crai_7251d21150.pdf', 'Prontuario'], ['https://strapi.crai.it/uploads/Company_Profile_CRAI_14_8x14_8_20250823_2_d73833faef.pdf', 'Company profile'], ['https://crai.it/negozi-e-volantini', 'Negozi e Volantini'], ['https://strapi.crai.it/uploads/50x70_prontuario_aic_2026_crai_7251d21150.pdf', 'Prontuario'], ['https://strapi.crai.it/uploads/codice_etico_f73500bebf.pdf', 'Codice etico']]
-    frame: about:srcdoc
-    link utili (0/0): []
-    frame: about:blank
-    link utili (0/0): []
-    API https://crai.it/api/store-locator/all?filters=%5B%22volantino%22%5D: stato 200, tipo dict
-    NEGOZIO: {"id": "456", "slug": "2049-crai-anzio", "nomeCommerciale": "CRAI ANZIO", "ragioneSociale": "IPERBON ANZIO", "location": {"coordinates": {"lat": "41.513591", "lng": "12.606097"}}, "indirizzo": "VIA DELLE CINQUE MIGLIA 58/60", "comune": "Fondi", "cap": "04022", "cedis": {"data": [{"titolo": "Crai Tirreno"}]}, "orari": {"id": "29872", "inizioOrarioInvernale": "01/10", "fineOrarioInvernale": "31/03", "inizioOrarioEstivo": "01/04", "fineOrarioEstivo": "30/09", "orarioInverno": {"lunedi": "08:00-21:00", "martedi": "08:00-21:00", "mercoledi": "08:00-21:00", "giovedi": "08:00-21:00", "venerdi": "08:00-21:00", "sabato": "08:00-21:00", "domenica": "08:00-21:00"}, "orarioEstate": {"lunedi": "08:00-22:00", "martedi": "08:00-22:00", "mercoledi": "08:00-22:00", "giovedi": "08:00-22:00", "venerdi": "08:00-22:00", "sabato": "08:00-22:00", "domenica": "08:00-22:00"}}}
-    NEGOZIO: {"id": "3027", "slug": "6333-crai-extra-squinzano-raffaello-sanzio", "nomeCommerciale": "CRAI EXTRA SQUINZANO  RAFFAELLO SANZIO", "ragioneSociale": "SUPERGEST.DUE SRL", "location": {"coordinates": {"lat": "40.435319", "lng": "18.031415"}}, "indirizzo": "VIA RAFFAELLO SANZIO 124", "comune": "Squinzano", "cap": "73018", "cedis": {"data": [{"titolo": "Crai Supercentro"}]}, "orari": {"id": "31727", "inizioOrarioInvernale": "15/09", "fineOrarioInvernale": "03/05", "inizioOrarioEstivo": "04/05", "fineOrarioEstivo": "14/09", "orarioInverno": {"lunedi": "8:00-20:00", "martedi": "8:00-20:00", "mercoledi": "8:00-20:00", "giovedi": "8:00-20:00", "venerdi": "8:00-20:00", "sabato": "8:00-20:00", "domenica": "8:00-13:00"}, "orarioEstate": {"lunedi": "8:00-20:30", "martedi": "8:00-20:30", "mercoledi": "8:00-20:30", "giovedi": "8:00-20:30", "venerdi": "8:00-20:30", "sabato": "8:00-20:30", "domenica": "8:00-13:00"}}}
-    negozi nell'elenco: 676
-    API https://crai.it/api/store-locator/all: stato 200, tipo dict
-    NEGOZIO: {"id": "356", "slug": "3212-crai-parco-della-gallinara", "nomeCommerciale": "CRAI PARCO DELLA GALLINARA", "ragioneSociale": "COA SOC. COOP", "location": {"coordinates": {"lat": "41.531369", "lng": "12.561778"}}, "indirizzo": "VIA VECCHIARELLI N°2", "comune": "Anzio", "cap": "00042", "cedis": {"data": [{"titolo": "Crai Tirreno"}]}, "orari": {"id": "29319", "inizioOrarioInvernale": "01/01", "fineOrarioInvernale": "31/12", "inizioOrarioEstivo": "01/01", "fineOrarioEstivo": "31/12", "orarioInverno": {"lunedi": "8:30-12:30/15:00-19:00", "martedi": "8:30-12:30/15:00-19:00", "mercoledi": "8:30-12:30/15:00-19:00", "giovedi": "8:30-12:30/15:00-19:00", "venerdi": "8:30-12:30/15:00-19:00", "sabato": "8:30-12:30/15:00-19:00", "domenica": "8:30-12:30/15:00-19:00"}, "orarioEstate": {"lunedi": "8:30-12:30/15:00-19:00", "martedi": "8:30-12:30/15:00-19:00", "mercoledi": "8:30-12:30/15:00-19:00", "giovedi": "8:30-12:30/15:00-19:00", "venerdi": "8:30-12:30/15:00-19:00", "sabato": "8:30-12:30/15:00-19:00", "domenica": "8:30-12:30/15:00-19:00"}}}
-    NEGOZIO: {"id": "3027", "slug": "6333-crai-extra-squinzano-raffaello-sanzio", "nomeCommerciale": "CRAI EXTRA SQUINZANO  RAFFAELLO SANZIO", "ragioneSociale": "SUPERGEST.DUE SRL", "location": {"coordinates": {"lat": "40.435319", "lng": "18.031415"}}, "indirizzo": "VIA RAFFAELLO SANZIO 124", "comune": "Squinzano", "cap": "73018", "cedis": {"data": [{"titolo": "Crai Supercentro"}]}, "orari": {"id": "31727", "inizioOrarioInvernale": "15/09", "fineOrarioInvernale": "03/05", "inizioOrarioEstivo": "04/05", "fineOrarioEstivo": "14/09", "orarioInverno": {"lunedi": "8:00-20:00", "martedi": "8:00-20:00", "mercoledi": "8:00-20:00", "giovedi": "8:00-20:00", "venerdi": "8:00-20:00", "sabato": "8:00-20:00", "domenica": "8:00-13:00"}, "orarioEstate": {"lunedi": "8:00-20:30", "martedi": "8:00-20:30", "mercoledi": "8:00-20:30", "giovedi": "8:00-20:30", "venerdi": "8:00-20:30", "sabato": "8:00-20:30", "domenica": "8:00-13:00"}}}
-    NEGOZIO: {"id": "456", "slug": "2049-crai-anzio", "nomeCommerciale": "CRAI ANZIO", "ragioneSociale": "IPERBON ANZIO", "location": {"coordinates": {"lat": "41.513591", "lng": "12.606097"}}, "indirizzo": "VIA DELLE CINQUE MIGLIA 58/60", "comune": "Fondi", "cap": "04022", "cedis": {"data": [{"titolo": "Crai Tirreno"}]}, "orari": {"id": "29872", "inizioOrarioInvernale": "01/10", "fineOrarioInvernale": "31/03", "inizioOrarioEstivo": "01/04", "fineOrarioEstivo": "30/09", "orarioInverno": {"lunedi": "08:00-21:00", "martedi": "08:00-21:00", "mercoledi": "08:00-21:00", "giovedi": "08:00-21:00", "venerdi": "08:00-21:00", "sabato": "08:00-21:00", "domenica": "08:00-21:00"}, "orarioEstate": {"lunedi": "08:00-22:00", "martedi": "08:00-22:00", "mercoledi": "08:00-22:00", "giovedi": "08:00-22:00", "venerdi": "08:00-22:00", "sabato": "08:00-22:00", "domenica": "08:00-22:00"}}}
-    negozi nell'elenco: 988
-    PDF visti dalla rete: []
-[ok] crai_unico: https://strapi.crai.it/uploads/LR_AP_28_EXTRA_BASE_TIRRENO_2d046593cd.pdf (6336 KB)
-[salvato] lazio/anzio/crai.pdf (Crai Via delle Cinque Miglia 58/60)
-    provo il volantino Lidl dal 24/12 al 30/12: https://www.lidl.it/l/it/volantini/offerte-valide-dal-24-12-al-30-12-volantino-settimanale-NAZ/view/flyer/page/1
-    pagina aperta: https://www.lidl.it/l/it/volantini/offerte-valide-dal-24-12-al-30-12-volantino-settimanale-NAZ/view/flyer/page/1  titolo: 'Lidl Italia - lidl.it'
-    il lettore dice: pagina non trovata
-    panoramica: https://www.lidl.it/c/volantino-lidl/s10018048
-    collegamento: https://www.lidl.it/
-    collegamento: https://www.lidl.it/c/volantino-lidl/s10018048
-    collegamento: https://www.lidl.it/mla/
-    collegamento: https://www.google.com/chrome/
-    collegamento: https://www.mozilla.org/firefox
-    collegamento: https://www.apple.com/safari/
-    collegamento: https://www.microsoft.com/windows/microsoft-edge
-    collegamento: https://www.lidl.it/c/volantino-lidl/s10018048#
-    collegamento: https://www.lidl.it/c/cibo-e-bevande/s10068374
-    collegamento: https://www.lidl.it/c/cucina-e-casalinghi/s10068166
-    collegamento: https://www.lidl.it/c/fai-da-te-e-giardino/s10068222
-    collegamento: https://www.lidl.it/c/sport-e-tempo-libero/s10068226
-    collegamento: https://www.lidl.it/c/casa-e-arredo/s10068371
-    collegamento: https://www.lidl.it/c/moda-e-accessori/s10068373
-    collegamento: https://www.lidl.it/c/bambini-e-giocattoli/s10068225
-    collegamento: https://www.lidl.it/c/articoli-per-animali/s10100091
-    collegamento: https://www.lidl.it/c/cos-e-lidl-plus/s10019368
-    collegamento: https://www.lidl.it/c/qualita-lidl-2026/s10089244
-    collegamento: https://www.lidl.it/c/vini-lidl/s10040572
-    collegamento: https://www.lidl.it/c/lidl-trek/s10042207
-    collegamento: https://www.lidl.it/c/parkside/s10019452
-    collegamento: https://ricette.lidl.it/
-    collegamento: https://www.lidlviaggi.it/?utm_source=lidlitalia&utm_medium=referral
-    collegamento: https://www.lidl.it/c/spesa-online/s10019285
-    collegamento: https://www.lidl.it/c/punti-vendita-e-orari/s10019838?pageId=10019838
-    collegamento: https://corporate.lidl.it/la-nostra-responsabilita
-    collegamento: https://corporate.lidl.it/
-    collegamento: https://www.lidl.it/c/informazioni/s10018371
-    collegamento: https://lavoro.lidl.it/
-    collegamento: https://www.lidl.it/c/immobili/s10102722
-    collegamento: https://assistenza-clienti.lidl.it/SelfServiceIT/s/
-    collegamento: https://www.lidl.it/h/frutta-e-verdura/h10071012
-    collegamento: https://www.lidl.it/h/carne-e-pollame/h10095752
-    collegamento: https://www.lidl.it/h/pesce-e-frutti-di-mare/h10071050
-    collegamento: https://www.lidl.it/h/formaggi-latticini-e-uova/h10095761
-    collegamento: https://www.lidl.it/h/panetteria/h10096086
-    collegamento: https://www.lidl.it/h/dispensa/h10096095
-    collegamento: https://www.lidl.it/h/olio-salse-e-condimenti/h10096110
-    collegamento: https://www.lidl.it/h/piatti-pronti/h10071020
-    collegamento: https://www.lidl.it/h/cereali-e-creme-spalmabili/h10096153
-    collegamento: https://www.lidl.it/h/cibo-congelato-cibo-congelato/h10071049
-    collegamento: https://www.lidl.it/h/dolci-e-snack/h10096205
-    collegamento: https://www.lidl.it/h/vini-birre-liquori/h10096268
-    collegamento: https://www.lidl.it/h/cura-della-persona/h10096275
-    collegamento: https://www.lidl.it/h/cibo-per-animali/h10071025
-    collegamento: https://www.lidl.it/h/fiori-e-piante/h10071024
-    collegamento: https://www.lidl.it/h/macchine-per-cucire-e-accessori/h10067530
-    collegamento: https://www.lidl.it/h/lavaggio-e-stiratura/h10067528
-    collegamento: https://www.lidl.it/h/pulizia-della-casa/h10067527
-    collegamento: https://www.lidl.it/h/cucina-e-cottura/h10067523
-    collegamento: https://www.lidl.it/h/conservazione-e-organizzazione/h10067526
-    collegamento: https://www.lidl.it/h/allestimento-della-tavola-e-stoviglie/h10067524
-    collegamento: https://www.lidl.it/h/cucina-monsieur/h10067521
-    collegamento: https://www.lidl.it/h/elettrodomestici-da-cucina/h10067522
-    collegamento: https://www.lidl.it/h/officina-e-ferramenta/h10067534
-    collegamento: https://www.lidl.it/h/abbigliamento-da-lavoro/h10067537
-    collegamento: https://www.lidl.it/h/utensili-manuali/h10067535
-    collegamento: https://www.lidl.it/h/strumenti-a-batteria/h10067531
-    collegamento: https://www.lidl.it/h/utensili-elettrici/h10067532
-    collegamento: https://www.lidl.it/h/divertimento-e-sport-di-squadra/h10067548
-    collegamento: https://www.lidl.it/h/fitness/h10067543
-    collegamento: https://www.lidl.it/h/campeggio-e-outdoor/h10067542
-    collegamento: https://www.lidl.it/h/riscaldamento-e-raffreddamento/h10067566
-    collegamento: https://www.lidl.it/h/multimedia-e-tecnologia/h10067564
-    collegamento: https://www.lidl.it/h/illuminazione/h10067561
-    collegamento: https://www.lidl.it/h/corridoio-e-ripostiglio/h10067560
-    collegamento: https://www.lidl.it/h/cucina-e-sala-da-pranzo/h10067556
-    collegamento: https://www.lidl.it/h/giardino-e-balcone/h10067558
-    collegamento: https://www.lidl.it/h/soggiorno/h10067554
-    collegamento: https://www.lidl.it/h/camera-da-letto/h10067552
-    collegamento: https://www.lidl.it/h/bagno/h10067553
-    collegamento: https://www.lidl.it/h/moda-donna/h10067567
-    collegamento: https://www.lidl.it/h/abbigliamento-maschile/h10067568
-    collegamento: https://www.lidl.it/h/scuola-e-creativita/h10067577
-    collegamento: https://www.lidl.it/h/prodotti-per-cani/h10104080
-    collegamento: https://www.lidl.it/h/articoli-per-gatti/h10103149
-    collegamento: https://www.lidl.it/c/lidl-plus-lidl-points/s10092303
-    collegamento: https://www.lidl.it/c/come-usare-lidl-plus/s10018445
-    collegamento: https://www.lidl.it/c/vantaggi-dei-partner-lidl-plus/s10040095
-    collegamento: https://www.lidl.it/c/informazioni-lidl-plus/s10019369
-    collegamento: https://www.lidl.it/c/parole-di-qualita-italiamo/s10104350
-    collegamento: https://www.lidl.it/c/firmato-dagli-agricoltori-italiani-qualita/s10019736
-    collegamento: https://www.lidl.it/c/frutta-e-verdura-firmato-dagli-agricoltori-italiani/s10066735
-    collegamento: https://www.lidl.it/c/i-nostri-igp-qualita/s10019499
-    collegamento: https://www.lidl.it/c/premi-lidl/s10063095
-    collegamento: https://www.lidl.it/c/italiamo/s10018507
-    collegamento: https://www.lidl.it/c/latteria/s10018508
-    collegamento: https://www.lidl.it/c/nastrecce/s10018509
-    collegamento: https://www.lidl.it/c/realforno/s10018510
-    collegamento: https://www.lidl.it/c/certossa/s10018511
-    collegamento: https://www.lidl.it/c/dal-salumiere/s10019001
-    collegamento: https://www.lidl.it/c/nonna-mia/s10019006
-    collegamento: https://www.lidl.it/c/freshona/s10019007
-    collegamento: https://www.lidl.it/c/vallericca/s10019008
-    collegamento: https://www.lidl.it/c/nostro-pane/s10019013
-    collegamento: https://www.lidl.it/c/gelatelli/s10019014
-    collegamento: https://www.lidl.it/c/alesto/s10019015
-    collegamento: https://www.lidl.it/c/gastronomia-di-mare/s10019016
-    collegamento: https://www.lidl.it/c/lupilu/s10019017
-    collegamento: https://www.lidl.it/c/cien/s10019018
-    collegamento: https://www.lidl.it/s/it-IT/ricerca-negozio/
-    collegamento: https://www.lidl.it/s/it-IT/nuove-aperture/
-    collegamento: https://www.lidl.it/c/assistenza-clienti-e-garanzie/s10018355
-    collegamento: https://www.lidl.it/c/concorsi-e-operazioni-a-premio/s10019291
-    collegamento: https://www.lidl.it/c/carta-regalo/s10018390
-    collegamento: https://www.lidl.it/c/sicurezza-delle-informazioni/s10018357
-    collegamento: https://www.lidl.it/c/compliance-e-segnalazione-di-violazioni/s10019252
-    collegamento: https://www.lidl.it/c/informazioni-legali/s10018358
-    collegamento: https://www.lidl.it/c/i-nostri-indirizzi/s10018359
-    collegamento: https://www.lidl.it/c/punti-vendita-e-orari/s10019838?pageId=10018371/10019838
-    collegamento: https://www.lidl.it/c/fattura-elettronica/s10018361
-    collegamento: https://www.lidl.it/c/lidl-size-calculator/s10050970
-    collegamento: https://www.lidl.it/l/it/volantini/ispirazioni-idee-e-novita-godersi-il-natale-vale-davvero/ar/0
-    collegamento: https://www.lidl.it/l/it/volantini/i-viaggi-del-mese-lidl-viaggi-728e17/ar/0
-    collegamento: https://www.lidl.it/l/it/volantini/wellness-lidl-viaggi/ar/0
-    collegamento: https://www.lidl.it/c/spesa-online/s10019285?=forcerefresh
-    collegamento: https://www.lidlviaggi.it/index.php?page=newsletter&utm_source=lidlitalia&utm_medium=referral&utm_campaign=newsletter
-    collegamento: https://www.lidl.it/c/newsletter/s10017039
-    collegamento: https://www.lidl.it/c/esperienza-d-acquisto/s10019284
-    collegamento: https://www.lidl.it/c/assistenza-clienti-e-garanzie/s10018355#10080075
-    collegamento: https://lavoro.lidl.it/life-at-lidl/lidl-top-employer
-    collegamento: https://app.adjust.com/bdpzu2q?campaign=sito&adgroup=footer&engagement_type=fallback_click
-    collegamento: https://www.youtube.com/user/LIDLitalia
-    collegamento: https://www.instagram.com/lidlitalia/
-    collegamento: https://www.facebook.com/lidlitalia
-    collegamento: https://www.tiktok.com/@lidlitalia
-    collegamento: https://www.linkedin.com/company/lidl-italia-srl
-    collegamento: https://www.lidl.it/c/informativa-privacy-clienti/s10018369
-    collegamento: https://www.lidl.it/c/cookie-policy-clienti/s10018372
-    collegamento: https://www.lidl.it/c/modello-organizzativo-d-lgs-231-2001/s10019255
-    collegamento: https://www.lidl.it/c/dichiarazione-di-accessibilita/s10019280
-    collegamento: https://policies.google.com/privacy?hl=it&gl=it
-    collegamento: https://www.lidl.it/c/informativa-privacy-clienti/s10018369#10205869
-    collegamento: https://www.lidl.it/c/protezione-dei-dati-sui-nostri-siti/s10030013
-    collegamento: https://www.onetrust.com/solutions/consent-and-preferences/
-    cliccata scheda 'Volantino settimanale' -> https://www.lidl.it/c/volantino-lidl/s10018048
-    cliccata scheda 'Offerte valide dal' -> https://www.lidl.it/c/volantino-lidl/s10018048
-    date lette dalla scheda: dal 17/12 al 27/12
-    volantino scoperto dalla panoramica: dal 17/12 al 27/12
-    volantino scoperto dalla panoramica: dal 17/12 al 27/12
-    provo il volantino Lidl dal 24/12 al 30/12: https://www.lidl.it/l/it/volantini/offerte-valide-dal-24-12-al-30-12-volantino-settimanale-NAZ/view/flyer/page/1
-    pagina aperta: https://www.lidl.it/l/it/volantini/offerte-valide-dal-24-12-al-30-12-volantino-settimanale-NAZ/view/flyer/page/1  titolo: 'Lidl Italia - lidl.it'
-    il lettore dice: pagina non trovata
-    provo il volantino Lidl dal 24/12 al 30/12: https://www.lidl.it/l/it/volantini/offerte-valide-dal-24-12-al-30-12-volantino-settimanale/view/flyer/page/1
-    pagina aperta: https://www.lidl.it/l/it/volantini/offerte-valide-dal-24-12-al-30-12-volantino-settimanale/view/flyer/page/1  titolo: 'Lidl Italia - lidl.it'
-    il lettore dice: pagina non trovata
-    provo il volantino Lidl dal 31/12 al 06/01: https://www.lidl.it/l/it/volantini/offerte-valide-dal-31-12-al-06-01-volantino-settimanale-NAZ/view/flyer/page/1
-    pagina aperta: https://www.lidl.it/l/it/volantini/offerte-valide-dal-31-12-al-06-01-volantino-settimanale-NAZ/view/flyer/page/1  titolo: 'Lidl Italia - lidl.it'
-    il lettore dice: pagina non trovata
-    provo il volantino Lidl dal 31/12 al 06/01: https://www.lidl.it/l/it/volantini/offerte-valide-dal-31-12-al-6-1-volantino-settimanale-NAZ/view/flyer/page/1
-    pagina aperta: https://www.lidl.it/l/it/volantini/offerte-valide-dal-31-12-al-6-1-volantino-settimanale-NAZ/view/flyer/page/1  titolo: 'Lidl Italia - lidl.it'
-    il lettore dice: pagina non trovata
-    provo il volantino Lidl dal 31/12 al 06/01: https://www.lidl.it/l/it/volantini/offerte-valide-dal-31-12-al-6-1-volantino-settimanale/view/flyer/page/1
-    pagina aperta: https://www.lidl.it/l/it/volantini/offerte-valide-dal-31-12-al-6-1-volantino-settimanale/view/flyer/page/1  titolo: 'Lidl Italia - lidl.it'
-    il lettore dice: pagina non trovata
-    provo il volantino Lidl dal 17/12 al 23/12: https://www.lidl.it/l/it/volantini/offerte-valide-dal-17-12-al-23-12-volantino-settimanale-NAZ/view/flyer/page/1
-    pagina aperta: https://www.lidl.it/l/it/volantini/offerte-valide-dal-17-12-al-23-12-volantino-settimanale-NAZ/view/flyer/page/1  titolo: 'Lidl Italia - lidl.it'
-    il lettore dice: pagina non trovata
-    provo il volantino Lidl dal 17/12 al 23/12: https://www.lidl.it/l/it/volantini/offerte-valide-dal-17-12-al-23-12-volantino-settimanale-NAZ/view/flyer/page/1
-    pagina aperta: https://www.lidl.it/l/it/volantini/offerte-valide-dal-17-12-al-23-12-volantino-settimanale-NAZ/view/flyer/page/1  titolo: 'Lidl Italia - lidl.it'
-    il lettore dice: pagina non trovata
-    provo il volantino Lidl dal 17/12 al 23/12: https://www.lidl.it/l/it/volantini/offerte-valide-dal-17-12-al-23-12-volantino-settimanale/view/flyer/page/1
-    pagina aperta: https://www.lidl.it/l/it/volantini/offerte-valide-dal-17-12-al-23-12-volantino-settimanale/view/flyer/page/1  titolo: 'Lidl Italia - lidl.it'
-    il lettore dice: pagina non trovata
-    provo il volantino Lidl dal 17/12 al 27/12: https://www.lidl.it/l/it/volantini/offerte-valide-dal-17-12-al-27-12-volantino-settimanale-NAZ/view/flyer/page/1
-    pagina aperta: https://www.lidl.it/l/it/volantini/offerte-valide-dal-17-12-al-27-12-volantino-settimanale-NAZ/view/flyer/page/1  titolo: 'Lidl Italia - lidl.it'
-    il lettore dice: pagina non trovata
-    provo il volantino Lidl dal 17/12 al 27/12: https://www.lidl.it/l/it/volantini/offerte-valide-dal-17-12-al-27-12-volantino-settimanale/view/flyer/page/1
-    pagina aperta: https://www.lidl.it/l/it/volantini/offerte-valide-dal-17-12-al-27-12-volantino-settimanale/view/flyer/page/1  titolo: 'Lidl Italia - lidl.it'
-    il lettore dice: pagina non trovata
-[ERRORE] lidl_nazionale: pulsante di download non trovato
-    --- elementi visibili
-    tag=A title=None aria-label="Vai all'homepage" testo='' box={'x': 10, 'y': 4, 'width': 50, 'height': 50}
-    tag=A title=None aria-label='Esci, Ritorna alla panoramica' testo='Esci' box={'x': 1300, 'y': 0, 'width': 40, 'height': 58}
-    tag=BUTTON title=None aria-label='Menù' testo='Menù' box={'x': 1340, 'y': 0, 'width': 50, 'height': 58}
-    tag=A title=None aria-label='Ritorna alla panoramica' testo='RITORNA ALLA PANORAMICA' box={'x': 561, 'y': 506.828125, 'width': 278, 'height': 48}
-[condiviso] todis Latina: uso il volantino gia' scaricato (lazio)
-[salvato] lazio/latina/todis.pdf (volantino Lazio)
-  == pagina iniziale: https://www.1leadermarketing.it/volantino/
-    testo: '1 / 44 ▦ 1 / 44 © MD Anzio ‹ › ☎ PDF PDF SCARICA 🍽️ ACCETTIAMO BUONI PASTO'
-    frame: https://www.1leadermarketing.it/volantino/
-    link utili (1/3): [['https://www.1leadermarketing.it/volantino/volantino.pdf', 'PDF\nPDF\nSCARICA']]
-  == dopo la scelta: https://www.1leadermarketing.it/volantino/
-    testo: '1 / 44 ▦ 1 / 44 © MD Anzio ‹ › ☎ PDF PDF SCARICA 🍽️ ACCETTIAMO BUONI PASTO'
-    frame: https://www.1leadermarketing.it/volantino/
-    link utili (1/3): [['https://www.1leadermarketing.it/volantino/volantino.pdf', 'PDF\nPDF\nSCARICA']]
-[ok] md_unico: https://www.1leadermarketing.it/volantino/volantino.pdf (25637 KB)
-[salvato] lazio/latina/md.pdf (MD Viale Le Corbusier snc)
     apro la scheda del negozio https://www.conad.it/ricerca-negozi/conad-city-via-flli-bandiera-15-04100-latina--001223
       indirizzo trovato: https://www.conad.it/volantini/Offerte26-City-Lazio?anacanId=001223
     apro https://www.conad.it/volantini/Offerte26-City-Lazio?anacanId=001223
@@ -547,9 +290,6 @@ Catene previste per oggi: carrefour, conad, crai, deco, dpiu, elite, ins, lidl, 
 [ERRORE] carrefour_3282: nessun volantino trovato nella pagina del negozio
     volantini alimentari trovati per 4336: []
 [ERRORE] carrefour_4336: nessun volantino trovato nella pagina del negozio
-    promozioni trovate: 1 (link totali 3): ['https://superelite.it/promozioni/spesa-difesa-selex-prezzi-bloccati-gennaio'] | ['https://superelite.it/promozioni/spesa-difesa-selex-prezzi-bloccati-gennaio', 'https://superelite.it/promozioni/spesa-difesa-selex-prezzi-bloccati-gennaio', 'https://superelite.it/promozioni/spesa-difesa-selex-prezzi-bloccati-gennaio']
-[ok] elite_latina_1: https://superelite.it/promozioni/spesa-difesa-selex-prezzi-bloccati-gennaio fino al 2026-12-31 (2694 KB)
-[salvato] lazio/latina/elite.pdf (Elite Via Priverno 28)
     volantini trovati per latina-latina: 0 (pagina: 'PAM Panorama - Qualità e Convenienza')
     volantini trovati per latina-latina-fiori: 0 (pagina: 'PAM Panorama - Qualità e Convenienza')
     volantini trovati per latina-latina-1: 0 (pagina: 'PAM Panorama - Qualità e Convenienza')
@@ -558,21 +298,6 @@ Catene previste per oggi: carrefour, conad, crai, deco, dpiu, elite, ins, lidl, 
     collegamenti dell'elenco con 'latina': []
     tutti i collegamenti punti-vendita (primi 15): ['https://www.pampanorama.it/punti-vendita/emilia-romagna', 'https://www.pampanorama.it/punti-vendita/friuli-venezia-giulia', 'https://www.pampanorama.it/punti-vendita/lazio', 'https://www.pampanorama.it/punti-vendita/liguria', 'https://www.pampanorama.it/punti-vendita/lombardia', 'https://www.pampanorama.it/punti-vendita/piemonte', 'https://www.pampanorama.it/punti-vendita/reggio-emilia', 'https://www.pampanorama.it/punti-vendita/toscana', 'https://www.pampanorama.it/punti-vendita/trentino-alto-adige', 'https://www.pampanorama.it/punti-vendita/umbria', 'https://www.pampanorama.it/punti-vendita/veneto']
 [ERRORE] pam_['latina-latina', 'latina-latina-fiori', 'latina-latina-1', 'roma-latina']: nessun link ai volantini nella pagina del negozio
-    pagina https://www.d-piu.com/: 'Funzionalità di accessibilità disponibili: premi Alt+0 per aprire Skip to content DPiù La tua spesa vale di più PUNTI VENDITA SFOGLIA IL VOLANTINO PRODOTTI INIZIATIVE AZIENDA LAVORA CON NOI GIFT CARD PRENOTA&RITIRA Prenota&Ritira Le offerte si fanno maxi Sfoglia il catalogo di prodotti per la casa e il tempo libero, seleziona il punto vendita e ritira lì il tuo ordine Scopri di più Cucinare con passione – Raccolta bollini La nuova raccolta bollini “Cucinare che passione” è qui! Scopri di più Vedi tutte le iniziative Cerca il punto vendita più vicino Vai alla mappa dei nostri punti vendita per '
-    PDF candidati: ['https://www.d-piu.com/wp-content/uploads/2026/11/Informativa_IA_visitatori.d-piu.com-.pdf', 'https://www.d-piu.com/flyer/flyer-1.pdf', 'https://www.d-piu.com/flyer/flyer-2.pdf', 'https://www.d-piu.com/flyer/flyer-3.pdf', 'https://www.d-piu.com/flyer/flyer-4.pdf', 'https://www.d-piu.com/flyer/flyer-5.pdf', 'https://www.d-piu.com/flyer/flyer-6.pdf', 'https://www.d-piu.com/flyer/flyer-7.pdf', 'https://www.d-piu.com/flyer/flyer-8.pdf']
-    salto https://www.d-piu.com/wp-content/uploads/2026/11/Informativa_IA_visitatori.d-piu.com-.pdf: non nomina ['Bortolotti', 'Migliara'] (dal None al None)
-[ok] dpiu_unico_2: https://www.d-piu.com/flyer/flyer-1.pdf dal 2026-12-14 al 2026-12-27 (4071 KB)
-    https://www.d-piu.com/flyer/flyer-2.pdf: non e' un PDF (stato 200)
-    https://www.d-piu.com/flyer/flyer-3.pdf: non e' un PDF (stato 200)
-    https://www.d-piu.com/flyer/flyer-4.pdf: non e' un PDF (stato 200)
-    https://www.d-piu.com/flyer/flyer-5.pdf: non e' un PDF (stato 200)
-    https://www.d-piu.com/flyer/flyer-6.pdf: non e' un PDF (stato 200)
-    https://www.d-piu.com/flyer/flyer-7.pdf: non e' un PDF (stato 200)
-    https://www.d-piu.com/flyer/flyer-8.pdf: non e' un PDF (stato 200)
-[salvato] lazio/latina/dpiu.pdf (Dpiù Borgo Sabotino, Via G. Bortolotti 3)
-[condiviso] lidl Nettuno: uso il volantino gia' scaricato (nazionale)
-[condiviso] todis Nettuno: uso il volantino gia' scaricato (lazio)
-[salvato] lazio/nettuno/todis.pdf (volantino Lazio)
     apro la scheda del negozio https://www.conad.it/ricerca-negozi/conad-via-carlo-cattaneo-22-00048-nettuno--010443
       indirizzo trovato: https://www.conad.it/volantini/Offerte26-Conad-Lazio?anacanId=010443
       indirizzo trovato: https://www.conad.it/volantini/Catalogo-Gourmet-Natale-Lazio?anacanId=010443
@@ -692,18 +417,5 @@ Catene previste per oggi: carrefour, conad, crai, deco, dpiu, elite, ins, lidl, 
 [ERRORE] pam_roma-nettuno: nessun link ai volantini nella pagina del negozio
     volantini alimentari trovati per 5208: []
 [ERRORE] carrefour_5208: nessun volantino trovato nella pagina del negozio
-    PDF: https://insmercato-cdn.it/insmercato/volantino/26/asdfgh/pdf/volantino-A.pdf
-    date non trovate nella copertina: 'fan > S =  . an hd q ‘ALTROCONSUMO )\nfe fae .\newes = & Ye. rey\nwe Lav : u a a <5 be\n'
-[ok] ins_nettuno: PDF scaricato (11687 KB)
-[salvato] lazio/nettuno/ins.pdf (iN's Mercato Via Ugo La Malfa 9)
-    promozioni trovate: 1 (link totali 3): ['https://superelite.it/promozioni/spesa-difesa-selex-prezzi-bloccati-gennaio'] | ['https://superelite.it/promozioni/spesa-difesa-selex-prezzi-bloccati-gennaio', 'https://superelite.it/promozioni/spesa-difesa-selex-prezzi-bloccati-gennaio', 'https://superelite.it/promozioni/spesa-difesa-selex-prezzi-bloccati-gennaio']
-[ok] elite_nettuno_1: https://superelite.it/promozioni/spesa-difesa-selex-prezzi-bloccati-gennaio fino al 2026-12-31 (2694 KB)
-[salvato] lazio/nettuno/elite.pdf (Elite Via De Gasperi 14)
-[rimosso] lazio/nettuno/conad_3.pdf (non piu' presente)
-[rimosso] lazio/latina/elite_2.pdf (non piu' presente)
-[rimosso] lazio/latina/elite_3.pdf (non piu' presente)
-[rimosso] lazio/latina/conad_5.pdf (non piu' presente)
-[rimosso] lazio/nettuno/elite_2.pdf (non piu' presente)
-[rimosso] lazio/anzio/conad_5.pdf (non piu' presente)
 
-Fatto: 23 file salvati, 11 errori.
+Fatto: 10 file salvati, 9 errori.
