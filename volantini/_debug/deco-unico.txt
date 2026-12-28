@@ -1,0 +1,17 @@
+--- frame: https://puntivenditadeco.multicedi.it/it/italia/roma/anzio
+0: tag=A title='Indietro' aria-label=None testo='Indietro' box={'x': 35, 'y': 40.203125, 'width': 49, 'height': 19.59375}
+1: tag=A title='Home' aria-label=None testo='Home' box={'x': 1328, 'y': 40.203125, 'width': 37, 'height': 19.59375}
+2: tag=A title=None aria-label=None testo='06 97846692' box={'x': 731.734375, 'y': 329.1875, 'width': 84, 'height': 19.59375}
+3: tag=BUTTON title=None aria-label=None testo='PORTAMI QUI' box={'x': 703.734375, 'y': 408.375, 'width': 133.5, 'height': 42}
+4: tag=A title=None aria-label=None testo='MAGGIORI INFORMAZIONI' box={'x': 112.5, 'y': 2117.875, 'width': 215, 'height': 45.59375}
+5: tag=A title=None aria-label=None testo='MAGGIORI INFORMAZIONI' box={'x': 436.5, 'y': 2117.875, 'width': 215, 'height': 45.59375}
+6: tag=A title=None aria-label=None testo='MAGGIORI INFORMAZIONI' box={'x': 760.5, 'y': 2117.875, 'width': 215, 'height': 45.59375}
+7: tag=A title=None aria-label=None testo='MAGGIORI INFORMAZIONI' box={'x': 1084.5, 'y': 2117.875, 'width': 215, 'height': 45.59375}
+8: tag=A title=None aria-label=None testo='MAGGIORI INFORMAZIONI' box={'x': 1408.5, 'y': 2117.875, 'width': 215, 'height': 45.59375}
+9: tag=A title=None aria-label=None testo='MAGGIORI INFORMAZIONI' box={'x': 1732.5, 'y': 2117.875, 'width': 215, 'height': 45.59375}
+10: tag=A title=None aria-label=None testo='MAGGIORI INFORMAZIONI' box={'x': 2056.5, 'y': 2117.875, 'width': 215, 'height': 45.59375}
+11: tag=A title=None aria-label=None testo='MAGGIORI INFORMAZIONI' box={'x': 2380.5, 'y': 2117.875, 'width': 215, 'height': 45.59375}
+12: tag=A title=None aria-label=None testo='MAGGIORI INFORMAZIONI' box={'x': 2704.5, 'y': 2117.875, 'width': 215, 'height': 45.59375}
+13: tag=A title=None aria-label=None testo='MAGGIORI INFORMAZIONI' box={'x': 3028.5, 'y': 2117.875, 'width': 215, 'height': 45.59375}
+14: tag=A title=None aria-label=None testo='MAGGIORI INFORMAZIONI' box={'x': 3352.5, 'y': 2117.875, 'width': 215, 'height': 45.59375}
+15: tag=A title=None aria-label=None testo='Powered by RetailTune srl' box={'x': 70, 'y': 2317.46875, 'width': 1260, 'height': 20.59375}
