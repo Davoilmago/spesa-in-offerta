@@ -56,7 +56,7 @@
     "negozio": "Crai Via delle Cinque Miglia 58/60",
     "sha256": "89a5180c66edd83e0993edfc848534b946f9cb3e1d9cce8c326839d4a23031ef",
     "byte": 5580989,
-    "scaricato_il": "2026-12-28T12:46:36",
+    "scaricato_il": "2026-12-31T11:51:13",
     "titolo": "Volantino Crai",
     "indirizzo": "https://strapi.crai.it/uploads/LR_AP_29_EXTRA_BASE_TIRRENO_722d2f00ec.pdf"
   },
@@ -67,9 +67,9 @@
     "cap": "00042",
     "catena": "deco",
     "negozio": "Decò Via di Valle Schioia 67",
-    "sha256": "b294b18a479e2072cba8862c509e8bced195bb16e977980c597601a6f7640d6a",
-    "byte": 15960341,
-    "scaricato_il": "2026-12-25T11:17:53",
+    "sha256": "fa8e34909b60001ae361bef2676e92a804e948040f8268e63a1f474e12bf1c82",
+    "byte": 21609543,
+    "scaricato_il": "2026-12-31T11:50:15",
     "titolo": "Volantino Decò",
     "indirizzo": "https://deco.volantinopiu.com/ws/pv003499.php"
   },
@@ -94,7 +94,7 @@
     "negozio": "MD Via Goldoni 62",
     "sha256": "5f86fdd34f3e9371c6f7e773cf193fb7fe670e6a6fa9b0ec11b00c07706cca8e",
     "byte": 26253008,
-    "scaricato_il": "2026-12-28T12:45:24",
+    "scaricato_il": "2026-12-31T11:49:18",
     "titolo": "Volantino MD",
     "indirizzo": "https://www.1leadermarketing.it/volantino/volantino.pdf"
   },
@@ -105,9 +105,9 @@
     "cap": "00042",
     "catena": "tigre",
     "negozio": "Tigre Amico Via Matteotti 18",
-    "sha256": "a60dfe56c1a70aef45cf9da2ea199dfee9eab89e6ad0672e357d70bad249b39a",
+    "sha256": "6ab27fdd3f8a4e12ef61644470dc3e5b8f8c4c5330b8fbfed962118a6df720a3",
     "byte": 4053114,
-    "scaricato_il": "2026-12-28T12:46:17",
+    "scaricato_il": "2026-12-31T11:50:54",
     "titolo": "Volantino Tigre Amico A27_2026",
     "indirizzo": "https://www.calameo.com/read/0019400021c3a30d607ec"
   },
@@ -261,7 +261,7 @@
     "negozio": "MD Viale Le Corbusier snc",
     "sha256": "5f86fdd34f3e9371c6f7e773cf193fb7fe670e6a6fa9b0ec11b00c07706cca8e",
     "byte": 26253008,
-    "scaricato_il": "2026-12-28T12:46:45",
+    "scaricato_il": "2026-12-31T11:53:25",
     "titolo": "Volantino MD",
     "indirizzo": "https://www.1leadermarketing.it/volantino/volantino.pdf"
   },
