@@ -1,0 +1,86 @@
+--- frame: https://www.conad.it/volantini/Spazio-Conad-Fascia2-Bis?anacanId=008625
+0: tag=BUTTON title=None aria-label='Salta al contenuto' testo='Salta al contenuto' box={'x': 16, 'y': -72, 'width': 211.609375, 'height': 56}
+1: tag=BUTTON title=None aria-label='Cerca' testo='' box={'x': 43, 'y': 43, 'width': 50, 'height': 50}
+2: tag=BUTTON title=None aria-label='Elimina' testo='' box={'x': 991, 'y': 60, 'width': 16, 'height': 16}
+3: tag=BUTTON title=None aria-label='Chiudi' testo='' box={'x': 1335.796875, 'y': 36, 'width': 24.203125, 'height': 24}
+4: tag=A title=None aria-label=None testo='Seleziona il punto vendita per scoprire ' box={'x': 68.203125, 'y': 15.421875, 'width': 278, 'height': 17.15625}
+5: tag=A title=None aria-label=None testo='' box=None
+6: tag=A title=None aria-label='Gestisci' testo='Gestisci' box=None
+7: tag=A title=None aria-label=None testo='Spesa Online' box={'x': 960.75, 'y': 15.515625, 'width': 119.8125, 'height': 16.953125}
+8: tag=A title='Assicurazioni' aria-label=None testo='Assicurazioni' box={'x': 1080.5625, 'y': 15.515625, 'width': 119.015625, 'height': 16.953125}
+9: tag=A title='Viaggi' aria-label=None testo='Viaggi' box={'x': 1199.578125, 'y': 15.515625, 'width': 79.609375, 'height': 16.953125}
+10: tag=A title=None aria-label=None testo='Sapori&' box={'x': 1279.1875, 'y': 15.515625, 'width': 80.8125, 'height': 16.953125}
+11: tag=BUTTON title=None aria-label='Menu' testo='' box=None
+12: tag=A title=None aria-label=None testo='' box={'x': 40, 'y': 72, 'width': 131, 'height': 40}
+13: tag=BUTTON title=None aria-label='Cerca' testo='' box={'x': 870.390625, 'y': 64, 'width': 24.203125, 'height': 56}
+14: tag=A title=None aria-label='Accedi' testo='Accedi' box={'x': 926.59375, 'y': 84, 'width': 56.203125, 'height': 16}
+15: tag=A title=None aria-label='Registrati' testo='Registrati' box={'x': 998.796875, 'y': 64, 'width': 140, 'height': 56}
+16: tag=A title=None aria-label=None testo='' box=None
+17: tag=BUTTON title=None aria-label='Vantaggi per te' testo='Vantaggi per te' box={'x': 1154.796875, 'y': 64, 'width': 205.203125, 'height': 56}
+18: tag=BUTTON title=None aria-label=None testo='Vantaggi per te' box=None
+19: tag=A title=None aria-label=None testo='Negozi e volantini' box={'x': 40, 'y': 144, 'width': 134.609375, 'height': 30}
+20: tag=A title=None aria-label=None testo='HeyConad' box={'x': 198.609375, 'y': 144, 'width': 80.609375, 'height': 30}
+21: tag=BUTTON title=None aria-label=None testo='Prodotti' box={'x': 303.21875, 'y': 144, 'width': 86.8125, 'height': 30}
+22: tag=BUTTON title=None aria-label=None testo='Carte e Premi' box={'x': 414.03125, 'y': 144, 'width': 128.8125, 'height': 30}
+23: tag=BUTTON title=None aria-label=None testo='Servizi' box={'x': 566.84375, 'y': 144, 'width': 73.609375, 'height': 30}
+24: tag=BUTTON title=None aria-label=None testo='Bene Insieme' box={'x': 664.453125, 'y': 144, 'width': 125.609375, 'height': 30}
+25: tag=A title=None aria-label=None testo='Contattaci' box={'x': 814.0625, 'y': 144, 'width': 82, 'height': 30}
+26: tag=A title=None aria-label=None testo='' box={'x': 303.21875, 'y': 210, 'width': 160.40625, 'height': 20}
+27: tag=A title=None aria-label=None testo='' box={'x': 303.21875, 'y': 257, 'width': 160.40625, 'height': 20}
+28: tag=A title=None aria-label=None testo='' box={'x': 303.21875, 'y': 304, 'width': 160.40625, 'height': 20}
+29: tag=A title=None aria-label=None testo='' box={'x': 303.21875, 'y': 351, 'width': 160.40625, 'height': 20}
+30: tag=A title=None aria-label=None testo='Prodotti Locali e Tradizioni Italiane' box=None
+31: tag=A title=None aria-label=None testo='Volersi bene ogni giorno' box=None
+32: tag=A title=None aria-label=None testo='Freschezza ed Eccellenza' box=None
+33: tag=A title=None aria-label=None testo="Viaggio nell'Eccellenza" box=None
+34: tag=A title=None aria-label=None testo='Per te che ami il sapore unico e origina' box=None
+35: tag=A title=None aria-label=None testo='Per chi ama le cose buone' box=None
+36: tag=A title=None aria-label=None testo='Per te che ami prenderti cura di te' box=None
+37: tag=A title=None aria-label=None testo='Per la tua spesa quotidiana e la dispens' box=None
+38: tag=A title=None aria-label=None testo='Per te che vuoi sentirti in forma con gu' box=None
+39: tag=A title=None aria-label=None testo='Per te che hai esigenze nutrizionali spe' box=None
+40: tag=A title=None aria-label=None testo='Con te per farlo crescere' box=None
+41: tag=A title=None aria-label=None testo='Per te che cerchi idee nuove e gusti ine' box=None
+42: tag=A title=None aria-label=None testo='Per chi ricerca nella birra il gusto e l' box=None
+43: tag=A title=None aria-label=None testo='Perchè tieni alla sua alimentazione' box=None
+44: tag=A title=None aria-label=None testo='' box={'x': 414.03125, 'y': 210, 'width': 194, 'height': 14}
+45: tag=A title=None aria-label=None testo='' box={'x': 414.03125, 'y': 248, 'width': 194, 'height': 14}
+46: tag=A title=None aria-label=None testo='' box={'x': 414.03125, 'y': 286, 'width': 194, 'height': 14}
+47: tag=A title=None aria-label=None testo='' box={'x': 414.03125, 'y': 324, 'width': 194, 'height': 14}
+48: tag=A title=None aria-label=None testo='' box={'x': 414.03125, 'y': 362, 'width': 194, 'height': 14}
+49: tag=A title=None aria-label=None testo='' box={'x': 642.03125, 'y': 224, 'width': 307, 'height': 132}
+50: tag=A title=None aria-label=None testo='' box={'x': 566.84375, 'y': 210, 'width': 194, 'height': 28}
+51: tag=A title=None aria-label=None testo='' box={'x': 566.84375, 'y': 262, 'width': 194, 'height': 28}
+52: tag=A title=None aria-label=None testo='' box={'x': 566.84375, 'y': 314, 'width': 194, 'height': 14}
+53: tag=A title=None aria-label=None testo='' box={'x': 794.84375, 'y': 244, 'width': 307, 'height': 132}
+54: tag=A title=None aria-label=None testo='' box={'x': 40, 'y': 208, 'width': 50.40625, 'height': 18}
+55: tag=A title=None aria-label=None testo='' box={'x': 40, 'y': 248, 'width': 111.703125, 'height': 20}
+56: tag=A title=None aria-label=None testo='' box={'x': 40, 'y': 284, 'width': 111.703125, 'height': 20}
+57: tag=A title=None aria-label=None testo='' box={'x': 40, 'y': 320, 'width': 111.703125, 'height': 20}
+58: tag=A title=None aria-label=None testo='' box={'x': 40, 'y': 356, 'width': 111.703125, 'height': 20}
+59: tag=A title=None aria-label=None testo='' box={'x': 181.703125, 'y': 248, 'width': 145, 'height': 20}
+60: tag=A title=None aria-label=None testo='' box={'x': 181.703125, 'y': 284, 'width': 145, 'height': 20}
+61: tag=A title=None aria-label=None testo='' box={'x': 181.703125, 'y': 320, 'width': 145, 'height': 20}
+62: tag=A title=None aria-label=None testo='' box={'x': 181.703125, 'y': 356, 'width': 145, 'height': 20}
+63: tag=A title=None aria-label=None testo='' box={'x': 365, 'y': 208, 'width': 55.609375, 'height': 18}
+64: tag=A title=None aria-label=None testo='' box={'x': 365, 'y': 248, 'width': 126.609375, 'height': 20}
+65: tag=A title=None aria-label=None testo='' box={'x': 365, 'y': 284, 'width': 126.609375, 'height': 20}
+66: tag=A title=None aria-label=None testo='' box={'x': 365, 'y': 320, 'width': 126.609375, 'height': 20}
+67: tag=A title=None aria-label=None testo='' box={'x': 365, 'y': 356, 'width': 126.609375, 'height': 20}
+68: tag=A title=None aria-label=None testo='' box={'x': 521.609375, 'y': 248, 'width': 145, 'height': 20}
+69: tag=A title=None aria-label=None testo='' box={'x': 521.609375, 'y': 284, 'width': 145, 'height': 40}
+70: tag=A title=None aria-label=None testo='' box={'x': 521.609375, 'y': 340, 'width': 145, 'height': 20}
+71: tag=A title=None aria-label=None testo='' box=None
+72: tag=BUTTON title=None aria-label='Chiudi' testo='' box=None
+73: tag=BUTTON title=None aria-label='Cerca' testo='' box=None
+74: tag=BUTTON title=None aria-label='Elimina' testo='' box=None
+75: tag=A title=None aria-label=None testo='Negozi e volantini' box=None
+76: tag=A title=None aria-label=None testo='HeyConad' box=None
+77: tag=A title=None aria-label=None testo='Prodotti' box=None
+78: tag=A title=None aria-label=None testo='Carte e Premi' box=None
+79: tag=A title=None aria-label=None testo='Servizi' box=None
+--- frame: about:srcdoc
+--- frame: https://www.google.com/recaptcha/enterprise/anchor?ar=1&k=6LeX2lQaAAAAAKDBeCJJrCx2rqMJMEt0gbbX657F&co=aHR0cHM6Ly93d3cuY29uYWQuaXQ6NDQz&hl=it&v=HzvUlBBhftrPtgXS-eyBM8Au&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=8gnnw0pwg4ra
+--- frame: about:blank
+--- frame: about:blank
+--- frame: about:blank

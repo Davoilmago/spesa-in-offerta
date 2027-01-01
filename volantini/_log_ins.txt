@@ -1,4 +1,6 @@
     PDF: https://insmercato-cdn.it/insmercato/volantino/1/iruhjg/pdf/volantino-A.pdf
-[ERRORE] ins_anzio: la risposta non e' un PDF (stato 200)
+    date non trovate nella copertina: 'IN’s —\nmercato\nES ar S Psst,\n| <gomsuegen © ee?\nnae ak ai 6.48\na” ae\nre TRE\n2 "y cae }\n\\ OR 5.\n| a\nF }\n'
+[ok] ins_anzio: PDF scaricato (7076 KB)
     PDF: https://insmercato-cdn.it/insmercato/volantino/1/iruhjg/pdf/volantino-A.pdf
-[ERRORE] ins_nettuno: la risposta non e' un PDF (stato 200)
+    date non trovate nella copertina: 'IN’s —\nmercato\nES ar S Psst,\n| <gomsuegen © ee?\nnae ak ai 6.48\na” ae\nre TRE\n2 "y cae }\n\\ OR 5.\n| a\nF }\n'
+[ok] ins_nettuno: PDF scaricato (7076 KB)

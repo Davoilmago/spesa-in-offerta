@@ -60,7 +60,7 @@
 58: tag=GMP-ADVANCED-MARKER title=None aria-label=None testo='' box={'x': 1034, 'y': 971.125, 'width': 0, 'height': 0}
 59: tag=BUTTON title='Attiva/disattiva vista schermo intero' aria-label='Attiva/disattiva vista schermo intero' testo='' box=None
 60: tag=A title='Visualizza questa zona in Google Maps (in una nuova finestra)' aria-label='Visualizza questa zona in Google Maps (in una nuova finestra)' testo='' box={'x': 701, 'y': 1220.125, 'width': 66, 'height': 26}
-61: tag=BUTTON title='Scorciatoie da tastiera' aria-label='Scorciatoie da tastiera' testo='Scorciatoie da tastiera' box={'x': 949, 'y': 1233.3125, 'width': 94, 'height': 14}
+61: tag=BUTTON title='Scorciatoie da tastiera' aria-label='Scorciatoie da tastiera' testo='Scorciatoie da tastiera' box={'x': 950, 'y': 1233.3125, 'width': 94, 'height': 14}
 62: tag=BUTTON title='Dati mappa' aria-label='Dati mappa' testo='Dati mappa' box=None
 63: tag=BUTTON title='Scala della mappa: 20 m = 45 pixel' aria-label='Scala della mappa: 20 m = 45 pixel' testo='20 m\xa0Fai clic per passare dal sistema me' box=None
 64: tag=A title=None aria-label='Termini (si apre in una nuova scheda)' testo='Termini' box={'x': 1189, 'y': 1233.3125, 'width': 34, 'height': 13}
