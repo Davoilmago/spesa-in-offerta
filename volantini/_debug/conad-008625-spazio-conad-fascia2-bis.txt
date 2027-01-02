@@ -79,8 +79,8 @@
 77: tag=A title=None aria-label=None testo='Prodotti' box=None
 78: tag=A title=None aria-label=None testo='Carte e Premi' box=None
 79: tag=A title=None aria-label=None testo='Servizi' box=None
+--- frame: https://www.google.com/recaptcha/enterprise/anchor?ar=1&k=6LeX2lQaAAAAAKDBeCJJrCx2rqMJMEt0gbbX657F&co=aHR0cHM6Ly93d3cuY29uYWQuaXQ6NDQz&hl=it&v=HzvUlBBhftrPtgXS-eyBM8Au&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=fqdziw9qgaz6
 --- frame: about:srcdoc
---- frame: https://www.google.com/recaptcha/enterprise/anchor?ar=1&k=6LeX2lQaAAAAAKDBeCJJrCx2rqMJMEt0gbbX657F&co=aHR0cHM6Ly93d3cuY29uYWQuaXQ6NDQz&hl=it&v=HzvUlBBhftrPtgXS-eyBM8Au&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=8gnnw0pwg4ra
 --- frame: about:blank
 --- frame: about:blank
 --- frame: about:blank
